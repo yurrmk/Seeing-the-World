@@ -20,11 +20,11 @@ const PHOTOS={
  },
  "cuba": {
   "alt": "A turquoise classic car on a colourful street in Havana",
-  "title": "Atardece en el campo",
-  "by": "Ivan2010",
-  "lic": "CC BY-SA 3.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Atardece_en_el_campo.JPG",
+  "title": "Cuba Havana",
+  "by": "Falkenpost",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Cuba_Havana.jpg",
   "wide": true
  },
  "barbados": {
@@ -199,12 +199,12 @@ const PHOTOS={
   "wide": true
  },
  "greece": {
-  "alt": "A whitewashed chapel with blue domes in Santorini, Greece",
-  "title": "Chapel near Megalochori at the crater rim - Santorini - Greece - 03",
-  "by": "Norbert Nagel",
-  "lic": "CC BY-SA 3.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Chapel_near_Megalochori_at_the_crater_rim_-_Santorini_-_Greece_-_03.jpg",
+  "alt": "White and gold houses above the sea in Oia, Santorini, Greece",
+  "title": "Oia - afternoon view",
+  "by": "Hardscarf",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Oia_-_afternoon_view.jpg",
   "wide": true
  },
  "south-africa": {
@@ -224,6 +224,213 @@ const PHOTOS={
   "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Bir-Hakeim_bridge,_Paris_24_June_2021.jpg",
   "wide": true
+ },
+ "maldives": {
+  "alt": "Overwater villas in a turquoise lagoon, Maldives",
+  "title": "Maldivian seascape22",
+  "by": "www.travellife.blog",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Maldivian_seascape22.jpg",
+  "wide": true
+ },
+ "nepal": {
+  "alt": "A dog in the snow below prayer flags at Annapurna Base Camp, Nepal",
+  "title": "Annapurna 2018 2",
+  "by": "Fpoylo",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Annapurna_2018_2.jpg",
+  "wide": true
+ },
+ "spain": {
+  "alt": "The Court of the Myrtles reflected in its pool, Alhambra, Granada",
+  "title": "\"Ein Meisterwerk maurischer Kunst und Architektur\". 18",
+  "by": "Holger Uwe Schmitt",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%22Ein_Meisterwerk_maurischer_Kunst_und_Architektur%22._18.jpg",
+  "wide": true
+ },
+ "the-bahamas": {
+  "alt": "White sand and thatched umbrellas in Nassau, The Bahamas",
+  "title": "Bahamas 1988 (159) New Providence Nassau (23718281755)",
+  "by": "Rüdiger Stehn from Kiel, Deutschland",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bahamas_1988_(159)_New_Providence_Nassau_(23718281755).jpg",
+  "wide": true
+ },
+ "morocco": {
+  "alt": "The earthen village of Aït Benhaddou, Morocco",
+  "title": "\"Hervorragendes Beispiel marokkanischer Lehmbauarchitektur\". 07",
+  "by": "Holger Uwe Schmitt",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%22Hervorragendes_Beispiel_marokkanischer_Lehmbauarchitektur%22._07.jpg",
+  "wide": true
+ },
+ "egypt": {
+  "alt": "The pyramids of Giza, Egypt",
+  "title": "All Gizah Pyramids",
+  "by": "Ricardo Liberato",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg",
+  "wide": true
+ },
+ "colombia": {
+  "alt": "Painted balconies on a street in Filandia, Colombia",
+  "title": "Calle 7, Filandia 02",
+  "by": "Bernard Gagnon",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Calle_7,_Filandia_02.jpg",
+  "wide": true
+ },
+ "vietnam": {
+  "alt": "Green rice terraces in Ha Giang, Vietnam",
+  "title": "Ha Giang rizieres bis",
+  "by": "Velvet",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ha_Giang_rizieres_bis.jpg",
+  "wide": true
+ },
+ "united-states": {
+  "alt": "Visitors at Mather Point, Grand Canyon, Arizona",
+  "title": "0059 Grand Canyon Mather Point Improvements (5373762649)",
+  "by": "Grand Canyon National Park",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:0059_Grand_Canyon_Mather_Point_Improvements_(5373762649).jpg",
+  "wide": true
+ },
+ "australia": {
+  "alt": "Sydney Opera House seen from the harbour, Australia",
+  "title": "Sydney (AU), Opera House -- 2019 -- 2130",
+  "by": "Dietmar Rabich",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Opera_House_--_2019_--_2130.jpg",
+  "wide": true
+ },
+ "new-zealand": {
+  "alt": "A red boat on still water among the mountains near Milford Sound, New Zealand",
+  "title": "Boat to Milford Sound - 2013.04 - panoramio",
+  "by": "rheins",
+  "lic": "CC BY 3.0",
+  "licurl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Boat_to_Milford_Sound_-_2013.04_-_panoramio.jpg",
+  "wide": true
+ },
+ "canada": {
+  "alt": "Moraine Lake below the Valley of the Ten Peaks, Canada",
+  "title": "Morainelake",
+  "by": "Saupra1984",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Morainelake.JPG",
+  "wide": true
+ },
+ "united-kingdom": {
+  "alt": "Tower Bridge and The Shard over the Thames, London",
+  "title": "The Shard Tower Bridge from Pool of London River Thames London England",
+  "by": "Acabashi",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Shard_Tower_Bridge_from_Pool_of_London_River_Thames_London_England.jpg",
+  "wide": true
+ },
+ "india": {
+  "alt": "The Taj Mahal and its reflecting pool, Agra, India",
+  "title": "Taj Mahal (16335027000)",
+  "by": "Sylvain Kalache from San Francisco, USA",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(16335027000).jpg",
+  "wide": true
+ },
+ "iceland": {
+  "alt": "Seljalandsfoss waterfall and green hills, Iceland",
+  "title": "+60 Meter hoch ist der Wasservorhang des Seljalandsfoss. 21",
+  "by": "Holger Uwe Schmitt",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%2B60_Meter_hoch_ist_der_Wasservorhang_des_Seljalandsfoss._21.jpg",
+  "wide": true
+ },
+ "south-korea": {
+  "alt": "Gyeongbokgung palace below the mountains in Seoul, South Korea",
+  "title": "Fullsizeoutput B (211939513)",
+  "by": "Phil Łaszkowicz",
+  "lic": "CC BY 3.0",
+  "licurl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fullsizeoutput_B_(211939513).jpeg",
+  "wide": true
+ },
+ "turkey": {
+  "alt": "Hot air balloons over the plains of Cappadocia, Turkey",
+  "title": "Aerial view of Cappadocia from hot air balloon 04",
+  "by": "Netha Hussain",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Cappadocia_from_hot_air_balloon_04.jpg",
+  "wide": true
+ },
+ "united-arab-emirates": {
+  "alt": "The Burj Al Arab behind the waterways of Madinat Jumeirah, Dubai",
+  "title": "Madinat Jumeirah-Dubai3286",
+  "by": "Diego Delso",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Madinat_Jumeirah-Dubai3286.JPG",
+  "wide": true
+ },
+ "argentina": {
+  "alt": "Blue ice of the Perito Moreno Glacier below snowy peaks, Argentina",
+  "title": "A quick visit to Perito Moreno Glacier - (25161001526)",
+  "by": "Murray Foubister",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_quick_visit_to_Perito_Moreno_Glacier_-_(25161001526).jpg",
+  "wide": true
+ },
+ "costa-rica": {
+  "alt": "Arenal Volcano above the rainforest, Costa Rica",
+  "title": "Arenal Volcano 02",
+  "by": "Bernard Gagnon",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Arenal_Volcano_02.jpg",
+  "wide": true
+ },
+ "croatia": {
+  "alt": "Red roofs and the sea from the city walls of Dubrovnik, Croatia",
+  "title": "29.12.16 Dubrovnik Old City Walls 103 (31814405502)",
+  "by": "donald judge",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:29.12.16_Dubrovnik_Old_City_Walls_103_(31814405502).jpg",
+  "wide": true
+ },
+ "mexico": {
+  "alt": "Maya ruins above the Caribbean Sea at Tulum, Mexico",
+  "title": "2023 - Tulum - 026",
+  "by": "Oleg Yunakov",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2023_-_Tulum_-_026.jpg",
+  "wide": true
+ },
+ "brazil": {
+  "alt": "Corcovado, Sugarloaf Mountain and the bay of Rio de Janeiro, Brazil",
+  "title": "20170825 Blick auf den Corcovado und den Pão de Açúcar",
+  "by": "Matthias Bethke",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:20170825_Blick_auf_den_Corcovado_und_den_P%C3%A3o_de_A%C3%A7%C3%BAcar.jpg",
+  "wide": true
  }
 };
-const HEROES=["st-lucia", "peru", "japan", "italy"];
+const HEROES=["st-lucia", "greece", "maldives", "peru"];

@@ -30,7 +30,7 @@ function render(keep){
 const route=current(),y=scrollY,after=()=>{if(keep===true)scrollTo(0,y);else{scrollTo(0,0);if(render.done)app.focus({preventScroll:true})}render.done=1};
 if(document.startViewTransition&&!calm&&keep!==true&&render.done){const v=document.startViewTransition(()=>{draw(route);after()});v.ready.catch(()=>{});v.finished.catch(()=>{})}else{draw(route);after()}
 }
-const refresh=()=>{const open=[...app.querySelectorAll("details")].map(d=>d.open);render(true);app.querySelectorAll("details").forEach((d,i)=>d.open=!!open[i]);app.querySelectorAll(".reveal").forEach(x=>x.classList.add("in"))};
+const refresh=()=>{const open=[...app.querySelectorAll("details")].map(d=>d.open),q="a,button,input,select,textarea,summary",at=[...app.querySelectorAll(q)].indexOf(document.activeElement);render(true);if(at>=0)app.querySelectorAll(q)[at]?.focus({preventScroll:true});app.querySelectorAll("details").forEach((d,i)=>d.open=!!open[i]);app.querySelectorAll(".reveal").forEach(x=>x.classList.add("in"))};
 let ticket=0;
 async function fill(fn){const id=++ticket,box=document.getElementById("results"),h=await fn();if(id===ticket&&box?.isConnected)box.innerHTML=h}
 function home(){
