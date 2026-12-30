@@ -3,80 +3,80 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<style>body{margin:0}[hidden]{display:none!important}</style>
 <title>Farway Travel</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap">
+<meta name="claude:search" content="A travel website called Farway Travel. Pick one of 26 countries, with St. Maarten and the Caribbean first, to see sights, local food, festivals and manners, then fill in a demo trip request. Illustrated travel guide and destination picker.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Paytone+One&family=Figtree:wght@500;700&display=swap">
 <style>
-/* Layout: destination picker, then a two-sided guide (visitor / local), then the trip request */
-:root{--bg:#eef4f3;--card:#fff;--ink:#10282c;--soft:#4c666a;--line:#c9dad8;--sea:#0b6e73;--on:#fff;--sun:#a8480f;
---display:"Bricolage Grotesque",system-ui,sans-serif;--body:Figtree,system-ui,sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1a1d;--card:#13262a;--ink:#e6f1ef;--soft:#9db7b8;--line:#28444a;--sea:#5cc6c3;--on:#062023;--sun:#f3a268;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0c1a1d;--card:#13262a;--ink:#e6f1ef;--soft:#9db7b8;--line:#28444a;--sea:#5cc6c3;--on:#062023;--sun:#f3a268;color-scheme:dark}
-/* Themes the visitor can pick. With none picked, the page follows the device's light or dark setting. */
-:root[data-look="ocean"]{--bg:#eef4f3;--card:#fff;--ink:#10282c;--soft:#4c666a;--line:#c9dad8;--sea:#0b6e73;--on:#fff;--sun:#a8480f;color-scheme:light}
-:root[data-look="night"]{--bg:#0c1a1d;--card:#13262a;--ink:#e6f1ef;--soft:#9db7b8;--line:#28444a;--sea:#5cc6c3;--on:#062023;--sun:#f3a268;color-scheme:dark}
-:root[data-look="sunset"]{--bg:#ffd9c2;--card:#fff5ee;--ink:#3b1430;--soft:#704058;--line:#e8a98c;--sea:#b3263f;--on:#fff;--sun:#7a3b8f;color-scheme:light}
-:root[data-look="rainforest"]{--bg:#d5e8c8;--card:#f7fbf2;--ink:#15301c;--soft:#43604a;--line:#a5c596;--sea:#1f6b3a;--on:#fff;--sun:#a03a12;color-scheme:light}
-:root[data-look="carnival"]{--bg:#3a0d5c;--card:#4f1878;--ink:#fff4fb;--soft:#dcc0ec;--line:#7d43a8;--sea:#ffd23f;--on:#33094f;--sun:#ff9ad0;color-scheme:dark}
-*{box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-main{max-width:920px;margin:0 auto;padding-block:28px 48px}
-h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;text-wrap:balance}
-h1{font-size:clamp(2rem,6vw,3.4rem);font-weight:800;margin:10px 0 8px}
-h2{font-size:2rem;font-weight:800} h3{font-size:1.2rem}
-.brand{font-family:var(--display);font-weight:800;color:var(--sea)}
-p{margin:0} .soft{color:var(--soft)}
-.picks{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
-.region{font-size:1.2rem;margin-top:20px}
-.warn{border:1.5px solid var(--sun);border-radius:8px;padding:10px 14px;margin-top:14px}
-button,input,select,textarea{font:inherit;color:inherit}
-button{cursor:pointer;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 15px}
-button[aria-pressed="true"],.go{background:var(--sea);border-color:var(--sea);color:var(--on);font-weight:600}
-:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-input,select,textarea{width:100%;background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:9px 11px}
-.head{border-top:2px solid var(--ink);margin-top:20px;padding-top:18px}
-.facts{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:10px}
-.sides{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:22px 0}
-.side{background:var(--card);border-radius:14px;padding:20px;min-width:0}
-.side h3{color:var(--sea)} .side.local h3{color:var(--sun)}
-ul{list-style:none;padding:0;margin:8px 0 0}
-li{padding:10px 0;border-top:1px solid var(--line)} li b{display:block}
-form{background:var(--card);border-radius:14px;padding:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:12px}
-label{display:block;font-weight:600;min-width:0}
-label input,label select,label textarea{font-weight:400;margin-top:4px}
-.wide{grid-column:1/-1}
-#ticket{border:2px dashed var(--sea);border-radius:14px;padding:18px;margin-top:16px;white-space:pre-line;overflow-wrap:anywhere}
-.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
-.top label{display:flex;align-items:center;gap:8px}
-.top select{width:auto;margin:0;background:var(--card)}
+:root{--display:"Paytone One",system-ui,sans-serif;--body:Figtree,system-ui,sans-serif;--r:22px;--ink:#063a4a;--bg:#fff;--hot:#e0234e;--onhot:#fff;--focus:#063a4a;--tile:#fff;--tileink:#063a4a;--c1:#ffd84a;--c1i:#063a4a;--c2:#e0234e;--c2i:#fff;--sky:#7fdcf5;--sun:#ffd84a;--far:#4cb8c9;--land:#1f9e6d;--land2:#137a55;--sea1:#12b5c9;--sea2:#0793b0;--sand:#ffe3a3;--foam:#ffffff;--leaf:#17a05e;--leaf2:#0b7a49;--trunk:#8a5230;--stone:#ffe9c4;--stone2:#e8bd85;--cloud:#ffffff;--wing:#cfe3ea}
+.k1{--sky:#ffc9b0;--sun:#ff7a59;--far:#e58a8f}.k2{--sky:#ffe58a;--sun:#ff9a3d;--far:#59bfae}.k3{--sky:#b9ecd9;--sun:#ffd84a;--far:#6cc2a8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;color-scheme:light;background:var(--bg);color:var(--ink);font:17px/1.5 var(--body);overflow-x:clip}
+h1,h2,h3{font-family:var(--display);font-weight:var(--dw,400);line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(2rem,5vw,3.1rem)} h3{font-size:1.6rem} p{margin:0} a{color:inherit}
+.band{padding:clamp(36px,5vw,68px) max(16px,calc((100vw - 1200px)/2),5vw)}
+.hero{position:relative;overflow:hidden;min-height:min(680px,92vh);display:flex;flex-direction:column;isolation:isolate}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding:16px max(16px,calc((100vw - 1200px)/2),5vw)}
+nav a{text-decoration:none;font-weight:700;padding:8px 0} nav .brand{margin-right:auto}
+.brand{font-family:var(--display);font-weight:var(--dw,400);font-size:1.5rem}
+.pitch{padding:clamp(12px,4vw,44px) max(16px,calc((100vw - 1200px)/2),5vw)}
+.pitch h1{font-size:clamp(2.5rem,7.4vw,5.2rem);max-width:11ch}
+.pitch p{font-size:1.2rem;font-weight:600;max-width:30ch;margin:14px 0 20px}
+.go{display:inline-block;border:0;background:var(--hot);color:var(--onhot);font:700 1.1rem var(--body);text-decoration:none;padding:14px 26px;border-radius:var(--r);cursor:pointer}
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:16px;margin-top:22px}
+.picks button{font:inherit;color:var(--tileink);background:var(--tile);border:0;padding:0;border-radius:var(--r);overflow:hidden;cursor:pointer;text-align:left;display:flex;flex-direction:column;transition:transform .15s}
+.picks button:hover{transform:translateY(-4px)}
+.picks span{padding:10px 14px 12px;font-weight:700;font-size:1.08rem;line-height:1.2;flex:1;display:flex;align-items:center}
+.picks button[aria-pressed=true]{background:var(--hot);color:var(--onhot);box-shadow:0 0 0 5px var(--hot)}
+.art{display:block;width:100%;aspect-ratio:3/2}
+:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+.lead{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(20px,4vw,48px);align-items:center}
+.pic{border-radius:var(--r);overflow:hidden}.lead h2{font-size:clamp(2.6rem,6.5vw,4.6rem)}
+.line{font-size:1.25rem;margin-top:10px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin:22px 0 0} dd{margin:0;font-weight:700;font-size:1.08rem}
+.warn{border:3px solid currentColor;border-radius:var(--r);padding:12px 16px;margin-top:18px}
+.sides{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:32px}
+.side{border-radius:var(--r);padding:clamp(20px,3vw,32px);background:var(--c1);color:var(--c1i)}.local{background:var(--c2);color:var(--c2i)}
+ul{list-style:none;margin:10px 0 0;padding:0} li{padding:11px 0;border-top:2px solid color-mix(in srgb,currentColor 28%,transparent)} li b{display:block;font-size:1.1rem}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px;margin-top:20px} .wide{grid-column:1/-1}
+label{font-weight:700} input,select,textarea{display:block;width:100%;margin-top:6px;font:500 1rem var(--body);min-height:48px;padding:10px 14px;border:2px solid var(--ink);border-radius:calc(var(--r)*.5);background:#fff;color:var(--ink)}
+#ticket{white-space:pre-line;overflow-wrap:anywhere;background:#fff;color:var(--ink);border:3px dashed var(--hot);border-radius:var(--r);padding:20px;margin-top:20px}
+footer{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between}
+@media(min-width:900px){#carib{grid-template-columns:repeat(4,1fr)}#picks{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:560px){nav a:not(.brand){font-size:.95rem}nav .brand{width:100%}.picks{grid-template-columns:1fr 1fr;gap:12px}.picks span{font-size:.98rem;padding:9px 11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.picks button{transition:none}}
+
+.one{background:#12b5c9;color:#063a4a}.two{background:#fff}.three{background:#ffd84a}.three .picks button[aria-pressed=false]{background:#fff}.four{background:#fff}footer{background:#063a4a;color:#fff}
+.hero{min-height:min(740px,96vh)}
 </style>
-<script>try{const t=localStorage.getItem("look");if(t)document.documentElement.dataset.look=t}catch(e){}</script>
 </head>
 <body>
+<header class="hero" id="top">
+<svg viewBox="0 0 1200 740" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="a" x2="0" y2="1"><stop stop-color="#38bfe8"/><stop offset="1" stop-color="#c9f4f7"/></linearGradient><linearGradient id="b" x2="0" y2="1"><stop stop-color="#0793b0"/><stop offset="1" stop-color="#4fe0d6"/></linearGradient></defs><rect width="1200" height="740" fill="url(#a)"/><circle cx="1040" cy="150" r="78" fill="#ffd84a"/><path transform="translate(840 250) scale(2.4)" d="M0 20Q-2 6 14 7 20-8 36-2 48-14 60 0 78-2 76 20z" fill="var(--cloud)"/><path transform="translate(60 380) scale(1.8)" d="M0 20Q-2 6 14 7 20-8 36-2 48-14 60 0 78-2 76 20z" fill="var(--cloud)"/><path d="M0 520Q120 440 260 494 380 430 520 520z" fill="#4cb8c9"/><path d="M700 520Q860 446 980 488 1100 440 1200 486V520z" fill="#37a89a"/><rect y="514" width="1200" height="226" fill="url(#b)"/><path d="M0 560q60-12 120 0t120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0" fill="none" stroke="#fff" stroke-width="5" opacity=".55"/><path d="M0 640Q420 570 1200 636V740H0z" fill="#fff"/><path d="M0 656Q420 588 1200 652V740H0z" fill="#ffe3a3"/><path d="M560 640q160-16 330 4 -160 18-330-4z" fill="#d9b56e"/><g transform="translate(560 430) rotate(-5) scale(2)"><path d="M172-6 214-66h26l-14 66z" fill="var(--hot)"/><path d="M98 4 150-26h22L128 6z" fill="var(--wing)"/><path d="M-26 6Q-18-20 22-22H190Q232-18 246-4 214 16 170 20H16Q-22 20-26 6z" fill="#fff"/><path d="M-26 6Q-10 12 30 12H226Q200 20 170 20H16Q-22 20-26 6z" fill="var(--wing)"/><path d="M-14-8Q-6-16 8-17v9z" fill="var(--ink)"/><rect x="28" y="-12" width="6" height="8" rx="3" fill="var(--ink)"/><rect x="40" y="-12" width="6" height="8" rx="3" fill="var(--ink)"/><rect x="52" y="-12" width="6" height="8" rx="3" fill="var(--ink)"/><rect x="64" y="-12" width="6" height="8" rx="3" fill="var(--ink)"/><rect x="76" y="-12" width="6" height="8" rx="3" fill="var(--ink)"/><rect x="88" y="-12" width="6" height="8" rx="3" fill="var(--ink)"/><rect x="100" y="-12" width="6" height="8" rx="3" fill="var(--ink)"/><rect x="112" y="-12" width="6" height="8" rx="3" fill="var(--ink)"/><rect x="124" y="-12" width="6" height="8" rx="3" fill="var(--ink)"/><rect x="136" y="-12" width="6" height="8" rx="3" fill="var(--ink)"/><rect x="148" y="-12" width="6" height="8" rx="3" fill="var(--ink)"/><rect x="160" y="-12" width="6" height="8" rx="3" fill="var(--ink)"/><rect x="172" y="-12" width="6" height="8" rx="3" fill="var(--ink)"/><path d="M84 8h46L188 54h-24z" fill="var(--wing)"/><path d="M84 8h46l6 5H92z" fill="#fff"/><rect x="92" y="22" width="38" height="17" rx="8" fill="var(--hot)"/><path d="M200-2h36l26 16h-18z" fill="var(--wing)"/><path d="M20 20v14M118 38v10M136 38v10" stroke="var(--ink)" stroke-width="4"/><circle cx="20" cy="37" r="5" fill="var(--ink)"/><circle cx="118" cy="50" r="6" fill="var(--ink)"/><circle cx="136" cy="50" r="6" fill="var(--ink)"/></g><g transform="translate(1120 750) scale(-3 3)"><path d="M-4 0Q2-50 14-96l7 3Q10-48 8 0z" fill="var(--trunk)"/><path d="M18-96Q-41 -131 -66 -66Q-22 -104 18-96z" fill="var(--leaf2)"/><path d="M18-96Q-33 -143 -58 -112Q-14 -116 18-96z" fill="var(--leaf)"/><path d="M18-96Q-21 -127 -14 -146Q-2 -100 18-96z" fill="var(--leaf2)"/><path d="M18-96Q17 -149 52 -142Q36 -122 18-96z" fill="var(--leaf)"/><path d="M18-96Q55 -145 92 -104Q74 -118 18-96z" fill="var(--leaf2)"/><path d="M18-96Q55 -123 74 -58Q74 -96 18-96z" fill="var(--leaf)"/><circle cx="15" cy="-90" r="5" fill="var(--trunk)"/><circle cx="24" cy="-89" r="5" fill="var(--trunk)"/></g><g><path d="M150 690q60-70 130 0z" fill="#e0234e"/><path d="M193 690q22-68 44 0z" fill="#fff"/><path d="M213 656v66" stroke="#8a5230" stroke-width="6"/><path d="M286 716h92l26-26" fill="none" stroke="#063a4a" stroke-width="9" stroke-linecap="round"/></g></svg>
+<nav aria-label="Main"><a class="brand" href="#top">Farway Travel</a><a href="#caribh">Caribbean</a><a href="#worldh">World</a><a href="#planh">Plan a trip</a></nav>
+<div class="pitch"><h1>Fly in low over the beach</h1><p>Start in St. Maarten, then see 25 more places the way locals do.</p><a class="go" href="#guide">See St. Maarten</a></div>
+</header>
 <main>
-<div class="top"><div class="brand">Farway Travel</div>
-<label>Theme<select id="look"><option value="">Match my device</option><option value="ocean">Ocean</option><option value="night">Night</option><option value="sunset">Sunset</option><option value="rainforest">Rainforest</option><option value="carnival">Carnival</option></select></label></div>
-<h1>Where would you like to go?</h1>
-<p class="soft">Choose a country to see what visitors come for and how locals live.</p>
-<h2 class="region" id="caribh">Caribbean</h2>
-<div class="picks" id="carib" role="group" aria-labelledby="caribh"></div>
-<h2 class="region" id="worldh">Around the world</h2>
-<div class="picks" id="picks" role="group" aria-labelledby="worldh"></div>
-<section id="guide" aria-live="polite"></section>
-
-<h2 style="margin-top:36px" id="planh">Plan your trip</h2>
-<p class="soft">This is a demo. Nothing is sent, booked or charged.</p>
+<section class="band one"><h2 id="caribh">Caribbean</h2>
+<div class="picks" id="carib" role="group" aria-labelledby="caribh"></div></section>
+<section class="band two" id="guide" aria-live="polite"></section>
+<section class="band three"><h2 id="worldh">Around the world</h2>
+<div class="picks" id="picks" role="group" aria-labelledby="worldh"></div></section>
+<section class="band four"><h2 id="planh">Plan your trip</h2>
+<p>This is a demo. Nothing is sent, booked or charged.</p>
 <form id="form">
 <label>Your name<input id="name" required autocomplete="name"></label>
 <label>Leaving on<input id="date" type="date" required></label>
 <label>Nights<input id="nights" type="number" min="1" max="60" value="7" required></label>
 <label>Travellers<input id="people" type="number" min="1" max="20" value="2" required></label>
-<label>Trip style<select id="style"><option>A mix of both</option><option>Mostly sightseeing</option><option>Mostly local life</option></select></label>
+<label class="wide">Trip style<select id="style"><option>A mix of both</option><option>Mostly sightseeing</option><option>Mostly local life</option></select></label>
 <label class="wide">Anything else?<textarea id="notes" rows="3"></textarea></label>
 <div class="wide"><button class="go" type="submit" id="submit">Preview trip request</button></div>
 </form>
-<div id="ticket" hidden></div>
+<div id="ticket" hidden></div></section>
 </main>
+<footer class="band"><b class="brand">Farway Travel</b><span>A demo travel guide. Check official advice before you travel.</span><a href="#top">Back to top</a></footer>
 <script>
 const D={
 Japan:["Tokyo","Japanese yen","Japanese","March to May, October to November",
@@ -187,33 +187,56 @@ Jamaica:["Kingston","Jamaican dollar","English, with Patois widely spoken","Dece
 [["Food","Doubles, roti, and bake and shark."],["Daily life","Liming, which means relaxing with friends."],["Festivals","Carnival, the Monday and Tuesday before Ash Wednesday."],["Good manners","Leave camouflage at home. It's illegal to wear."]],
 "Some governments, including the US, currently advise people to reconsider travel here because of crime."]};
 Object.assign(D,CARIB);
+// Artwork: every country gets a small scene, drawn from these shapes and coloured by the page's palette
+const palm=(x,y,h,f=1)=>`<g transform="translate(${x} ${y}) scale(${f*h/100} ${h/100})"><path d="M-4 0Q2-50 14-96l7 3Q10-48 8 0z" fill="var(--trunk)"/>${[[-66,-66,-34,-122],[-58,-112,-26,-134],[-14,-146,-14,-118],[52,-142,24,-140],[92,-104,62,-136],[74,-58,62,-114]].map(([a,b,c,d],i)=>`<path d="M18-96Q${c-7} ${d-9} ${a} ${b}Q${c+12} ${d+18} 18-96z" fill="var(--${i%2?"leaf":"leaf2"})"/>`).join("")}<circle cx="15" cy="-90" r="5" fill="var(--trunk)"/><circle cx="24" cy="-89" r="5" fill="var(--trunk)"/></g>`;
+const cloud=(x,y,s)=>`<path transform="translate(${x} ${y}) scale(${s})" d="M0 20Q-2 6 14 7 20-8 36-2 48-14 60 0 78-2 76 20z" fill="var(--cloud)"/>`;
+const plane=(x,y,s)=>`<g transform="translate(${x} ${y}) rotate(-5) scale(${s})"><path d="M172-6 214-66h26l-14 66z" fill="var(--hot)"/><path d="M98 4 150-26h22L128 6z" fill="var(--wing)"/><path d="M-26 6Q-18-20 22-22H190Q232-18 246-4 214 16 170 20H16Q-22 20-26 6z" fill="#fff"/><path d="M-26 6Q-10 12 30 12H226Q200 20 170 20H16Q-22 20-26 6z" fill="var(--wing)"/><path d="M-14-8Q-6-16 8-17v9z" fill="var(--ink)"/>${[...Array(13)].map((_,i)=>`<rect x="${28+i*12}" y="-12" width="6" height="8" rx="3" fill="var(--ink)"/>`).join("")}<path d="M84 8h46L188 54h-24z" fill="var(--wing)"/><path d="M84 8h46l6 5H92z" fill="#fff"/><rect x="92" y="22" width="38" height="17" rx="8" fill="var(--hot)"/><path d="M200-2h36l26 16h-18z" fill="var(--wing)"/><path d="M20 20v14M118 38v10M136 38v10" stroke="var(--ink)" stroke-width="4"/><circle cx="20" cy="37" r="5" fill="var(--ink)"/><circle cx="118" cy="50" r="6" fill="var(--ink)"/><circle cx="136" cy="50" r="6" fill="var(--ink)"/></g>`;
+const boat=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0-86V-8h-44Q-14-40 0-86z" fill="#fff"/><path d="M5-74Q38-40 44-8H5z" fill="var(--hot)"/><path d="M-50-3H54Q44 16 30 16H-32Q-46 12-50-3z" fill="var(--ink)"/></g>`;
+const sea=y=>`<rect y="${y}" width="300" height="${200-y}" fill="var(--sea1)"/><path d="M0 ${y+18}q38-8 75 0t75 0 75 0 75 0V200H0z" fill="var(--sea2)"/>`;
+const sand='<path d="M0 176Q90 146 300 168V200H0z" fill="var(--foam)"/><path d="M0 182Q90 153 300 175V200H0z" fill="var(--sand)"/>';
+const hills='<path d="M0 132Q44 76 96 108 146 52 204 104 250 78 300 118V200H0z" fill="var(--far)"/><path d="M0 156Q70 108 140 146 220 112 300 150V200H0z" fill="var(--land)"/>';
+const house=(x,w,h,c)=>`<path d="M${x} 158V${158-h}h${w*.2}l${w*.3}-${w*.42} ${w*.3} ${w*.42}h${w*.2}V158z" fill="${c}"/>${[0,1].map(i=>[0,1].map(j=>`<rect x="${x+w*(.2+i*.38)}" y="${166-h+j*28}" width="${w*.22}" height="17" fill="#fff"/>`).join("")).join("")}`;
+const SCENES={
+beach:()=>sea(112)+sand+palm(226,184,118)+palm(262,190,84,-1),
+sail:()=>`<path d="M0 118Q46 84 96 112 128 96 156 118z" fill="var(--far)"/>`+sea(114)+boat(196,150,1)+sand,
+plane:()=>sea(116)+sand+plane(62,66,.62)+palm(268,192,88,-1),
+peaks:()=>`<path d="M34 134Q72 104 96 34 112 24 122 46 146 104 172 134z" fill="var(--land)"/><path d="M104 28Q118 26 122 46 146 104 172 134H118Q126 70 104 28z" fill="var(--land2)"/><path d="M150 134Q186 108 206 62 218 52 228 70 246 108 278 134z" fill="var(--far)"/>`+sea(130)+boat(236,164,.5)+palm(30,204,92),
+volcano:()=>`<path d="M150 58q-18-18 2-30 -8-20 18-22 26-2 22 18 18 14-4 28z" fill="var(--cloud)"/><path d="M16 160Q104 128 140 58h38Q212 128 292 160z" fill="var(--far)"/><path d="M160 58h18Q212 128 292 160H190Q190 100 160 58z" fill="var(--land2)"/><path d="M0 164Q70 128 140 156 220 126 300 158V200H0z" fill="var(--land)"/>`+palm(52,196,74)+palm(250,200,86,-1),
+town:()=>house(18,50,74,"var(--hot)")+house(68,46,58,"var(--sun)")+house(114,56,84,"var(--sea2)")+house(170,48,64,"var(--leaf)")+house(218,62,78,"var(--far)")+sea(158),
+fort:()=>hills+`<path d="M92 118V76h12v8h12v-8h12v8h12v-8h12v8h12v-8h12v42z" fill="var(--stone)"/><path d="M176 122V52h10v9h10v-9h10v9h10v-9h10v70z" fill="var(--stone)"/><path d="M204 122V61h12v-9h10v70z" fill="var(--stone2)"/><path d="M200 52V24l26 9-26 9" fill="var(--hot)"/><path d="M128 118v-16q8-12 16 0v16z" fill="var(--ink)"/>`+palm(40,196,84),
+hills:()=>hills+`<path d="M150 200q-10-30 2-58h26q-6 28 10 58z" fill="var(--foam)"/>`+palm(56,200,112)+palm(276,202,86,-1),
+ibis:()=>hills+sea(158)+[[90,62,1],[150,44,.8],[206,72,1.15]].map(([x,y,s])=>`<path transform="translate(${x} ${y}) scale(${s})" d="M-34-12Q-14-18 0 0 14-20 36-14 16-6 8 8L0 12-22 16-6 4Q-14-8-34-12z" fill="var(--hot)"/>`).join(""),
+fuji:()=>`<path d="M10 152Q96 112 132 52h36Q204 112 290 152z" fill="var(--far)"/><path d="M132 52h36l20 32-16-6-12 14-12-14-14 12-20-8z" fill="#fff"/>`+sea(150)+`<g fill="var(--hot)"><path d="M84 92q66 14 132 0v13q-66 10-132 0zM98 118h104v9H98zM106 102h11l-4 80h-12zM183 102h11l5 80h-12z"/></g>`,
+ruins:()=>hills+`<path d="M66 164h168v10H58zM150 46l92 32H58z" fill="var(--stone)"/><path d="M62 78h176v12H62z" fill="var(--stone2)"/>${[0,1,2,3,4].map(i=>`<path d="M${72+i*35} 90h17v74h-17z" fill="var(--stone)"/><path d="M${83+i*35} 90h6v74h-6z" fill="var(--stone2)"/>`).join("")}`,
+domes:()=>sea(120)+`<path d="M0 200V128h44v-26h56v20h40v-30h64v46h96v62z" fill="#fff"/><path d="M100 122h18v78h-18zM204 138h20v62h-20z" fill="var(--wing)"/><path d="M142 92a30 30 0 0 1 60 0zM50 102a22 22 0 0 1 44 0z" fill="var(--sea2)"/><path d="M170 62v-14m-6 5h12" stroke="var(--sea2)" stroke-width="3"/><path d="M160 200v-46q12-16 24 0v46z" fill="var(--hot)"/>`,
+eiffel:()=>`<path d="M0 156Q80 130 150 150T300 146V200H0z" fill="var(--land)"/><path d="M147 18h6l5 58 14 50 26 48h-22Q166 146 150 146T124 174h-22l26-48 14-50z" fill="var(--ink)"/><path d="M136 76h28v7h-28zM122 122h56v8h-56z" fill="var(--hot)"/>`,
+dunes:()=>`<path d="M0 138Q80 84 156 128 226 92 300 124V200H0z" fill="var(--sand)"/><path d="M96 111Q130 112 156 128 120 146 84 200H0V160Q60 132 96 111z" fill="var(--stone2)"/><path d="M0 178Q120 134 300 168V200H0z" fill="var(--hot)"/>${palm(238,176,86)}`,
+savanna:()=>`<path d="M40 140Q110 116 134 82h40Q206 120 280 140z" fill="var(--far)"/><path d="M134 82h40l12 14-20-3-14 9-14-9-14 4z" fill="#fff"/><path d="M0 140Q150 126 300 140V200H0z" fill="var(--sand)"/><path d="M218 178q4-40-4-66l-24-20h10l18 14 4-18h8l0 20 22-16h9l-28 26q-6 28 2 60z" fill="var(--trunk)"/><path d="M158 94q8-26 42-24 22-18 50 0 32-2 38 24z" fill="var(--leaf2)"/>`,
+temple:()=>hills+`<path d="M150 20l7 52 22 22 14 42h-86l14-42 22-22z" fill="var(--sun)"/><path d="M150 20l7 52 22 22 14 42h-36z" fill="var(--sand)"/><path d="M92 136h116v12H92zM78 148h144v14H78z" fill="var(--hot)"/><path d="M84 162h132v24H84z" fill="var(--stone)"/>`+palm(38,200,88)+palm(266,200,78,-1),
+inca:()=>`<path d="M84 150Q150 116 176 32 192 20 202 44 226 116 290 150z" fill="var(--far)"/><path d="M186 26Q198 26 202 44 226 116 290 150H214Q214 80 186 26z" fill="var(--land2)"/>${[0,1,2,3].map(i=>`<path d="M0 ${134+i*17}h${130+i*50}l12 17H0z" fill="var(--${i%2?"land":"leaf"})"/>`).join("")}<path d="M22 134v-24l15-13 15 13v24zM64 134v-20l13-12 13 12v20z" fill="var(--stone)"/>`,
+pyramid:()=>`<path d="M0 156H300V200H0z" fill="var(--leaf)"/>${[0,1,2,3,4].map(i=>`<path d="M${52+i*18} ${166-i*22}h${196-i*36}l-9-22h-${178-i*36}z" fill="var(--${i%2?"stone2":"stone"})"/>`).join("")}<path d="M132 56V34h36v22z" fill="var(--stone)"/><path d="M138 166l6-110h12l6 110z" fill="var(--sand)"/>`+palm(28,196,76),
+rio:()=>`<path d="M10 140Q60 118 86 60 100 44 116 66 134 116 176 140z" fill="var(--land)"/><path d="M99 52V30m-13 5h26" stroke="#fff" stroke-width="5"/><path d="M166 140Q180 86 210 76 246 78 258 140z" fill="var(--far)"/>`+sea(136)+sand+palm(270,196,96,-1)};
+const ART={"St. Maarten":"plane","Antigua and Barbuda":"sail",Aruba:"beach","The Bahamas":"beach",Barbados:"beach",Cuba:"town","Curaçao":"town",Dominica:"volcano","Dominican Republic":"beach",Grenada:"sail",Haiti:"fort",Jamaica:"hills","St. Kitts and Nevis":"fort","St. Lucia":"peaks","St. Vincent and the Grenadines":"sail","Trinidad and Tobago":"ibis",Japan:"fuji",Italy:"ruins",France:"eiffel",Morocco:"dunes",Kenya:"savanna",Thailand:"temple",Peru:"inca",Mexico:"pyramid",Greece:"domes",Brazil:"rio"};
+const art=c=>{const k=Object.keys(ART).indexOf(c)%4;return `<svg class="art k${k}" viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="200" fill="var(--sky)"/><circle cx="${k%2?70:216}" cy="58" r="30" fill="var(--sun)"/>${k==2?"":cloud(k%2?170:26,34,.9)}${SCENES[ART[c]]()}</svg>`};
 const $=id=>document.getElementById(id);
 let cur="St. Maarten";
 try{const s=localStorage.getItem("c");if(D[s])cur=s}catch(e){}
 const list=a=>"<ul>"+a.map(x=>`<li><b>${x[0]}</b>${x[1]}</li>`).join("")+"</ul>";
 function show(c){
 cur=c;const [cap,money,lang,when,line,see,local,warn]=D[c];
-$("guide").innerHTML=`<div class="head"><h2>${c}</h2><p>${line}</p><div class="facts soft"><span>Capital: ${cap}</span><span>Money: ${money}</span><span>Language: ${lang}</span><span>Best time: ${when}</span></div>${warn?`<p class="warn"><b>Before you go:</b> ${warn} Check your government's latest travel advice.</p>`:""}</div><div class="sides"><div class="side"><h3>For visitors</h3>${list(see)}</div><div class="side local"><h3>Like a local</h3>${list(local)}</div></div>`;
+$("guide").innerHTML=`<div class="lead"><div class="pic">${art(c)}</div><div><h2>${c}</h2><p class="line">${line}</p><dl><div><dt>Capital</dt><dd>${cap}</dd></div><div><dt>Best time</dt><dd>${when}</dd></div><div><dt>Money</dt><dd>${money}</dd></div><div><dt>Language</dt><dd>${lang}</dd></div></dl>${warn?`<p class="warn"><b>Before you go:</b> ${warn} Check your government's latest travel advice.</p>`:""}</div></div><div class="sides"><div class="side"><h3>For visitors</h3>${list(see)}</div><div class="side local"><h3>Like a local</h3>${list(local)}</div></div>`;
 for(const b of document.querySelectorAll(".picks button"))b.setAttribute("aria-pressed",b.textContent===c);
 $("planh").textContent="Plan your trip to "+c;
 $("ticket").hidden=true;
 try{localStorage.setItem("c",c)}catch(e){}
 }
-for(const c of Object.keys(D)){const b=document.createElement("button");b.type="button";b.textContent=c;b.onclick=()=>show(c);$(c in CARIB?"carib":"picks").append(b)}
+for(const c of Object.keys(D)){const b=document.createElement("button");b.type="button";b.innerHTML=art(c)+`<span>${c}</span>`;b.onclick=()=>{show(c);$("guide").scrollIntoView()};$(c in CARIB?"carib":"picks").append(b)}
 const n=new Date();$("date").min=new Date(n-n.getTimezoneOffset()*6e4).toISOString().slice(0,10);
 $("form").onsubmit=e=>{
 e.preventDefault();
 const v=id=>$(id).value.trim();
 $("ticket").textContent=`Trip request preview (not sent)\n\nDestination: ${cur}\nName: ${v("name")}\nLeaving: ${v("date")}\nNights: ${v("nights")}\nTravellers: ${v("people")}\nStyle: ${v("style")}${v("notes")?"\nNotes: "+v("notes"):""}`;
 $("ticket").hidden=false;$("ticket").scrollIntoView({block:"nearest"});
-};
-const root=document.documentElement;
-$("look").value=root.dataset.look||"";
-if($("look").selectedIndex<0){$("look").value="";delete root.dataset.look}
-$("look").onchange=()=>{
-const t=$("look").value;
-if(t)root.dataset.look=t;else delete root.dataset.look;
-try{t?localStorage.setItem("look",t):localStorage.removeItem("look")}catch(e){}
 };
 show(cur);
 </script>
