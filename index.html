@@ -12,6 +12,12 @@
 --display:"Bricolage Grotesque",system-ui,sans-serif;--body:Figtree,system-ui,sans-serif}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1a1d;--card:#13262a;--ink:#e6f1ef;--soft:#9db7b8;--line:#28444a;--sea:#5cc6c3;--on:#062023;--sun:#f3a268;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#0c1a1d;--card:#13262a;--ink:#e6f1ef;--soft:#9db7b8;--line:#28444a;--sea:#5cc6c3;--on:#062023;--sun:#f3a268;color-scheme:dark}
+/* Themes the visitor can pick. With none picked, the page follows the device's light or dark setting. */
+:root[data-look="ocean"]{--bg:#eef4f3;--card:#fff;--ink:#10282c;--soft:#4c666a;--line:#c9dad8;--sea:#0b6e73;--on:#fff;--sun:#a8480f;color-scheme:light}
+:root[data-look="night"]{--bg:#0c1a1d;--card:#13262a;--ink:#e6f1ef;--soft:#9db7b8;--line:#28444a;--sea:#5cc6c3;--on:#062023;--sun:#f3a268;color-scheme:dark}
+:root[data-look="sunset"]{--bg:#ffd9c2;--card:#fff5ee;--ink:#3b1430;--soft:#704058;--line:#e8a98c;--sea:#b3263f;--on:#fff;--sun:#7a3b8f;color-scheme:light}
+:root[data-look="rainforest"]{--bg:#d5e8c8;--card:#f7fbf2;--ink:#15301c;--soft:#43604a;--line:#a5c596;--sea:#1f6b3a;--on:#fff;--sun:#a03a12;color-scheme:light}
+:root[data-look="carnival"]{--bg:#3a0d5c;--card:#4f1878;--ink:#fff4fb;--soft:#dcc0ec;--line:#7d43a8;--sea:#ffd23f;--on:#33094f;--sun:#ff9ad0;color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 main{max-width:920px;margin:0 auto;padding-block:28px 48px}
@@ -40,11 +46,16 @@ label{display:block;font-weight:600;min-width:0}
 label input,label select,label textarea{font-weight:400;margin-top:4px}
 .wide{grid-column:1/-1}
 #ticket{border:2px dashed var(--sea);border-radius:14px;padding:18px;margin-top:16px;white-space:pre-line;overflow-wrap:anywhere}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
+.top label{display:flex;align-items:center;gap:8px}
+.top select{width:auto;margin:0;background:var(--card)}
 </style>
+<script>try{const t=localStorage.getItem("look");if(t)document.documentElement.dataset.look=t}catch(e){}</script>
 </head>
 <body>
 <main>
-<div class="brand">Farway Travel</div>
+<div class="top"><div class="brand">Farway Travel</div>
+<label>Theme<select id="look"><option value="">Match my device</option><option value="ocean">Ocean</option><option value="night">Night</option><option value="sunset">Sunset</option><option value="rainforest">Rainforest</option><option value="carnival">Carnival</option></select></label></div>
 <h1>Where would you like to go?</h1>
 <p class="soft">Choose a country to see what visitors come for and how locals live.</p>
 <h2 class="region" id="caribh">Caribbean</h2>
@@ -195,6 +206,14 @@ e.preventDefault();
 const v=id=>$(id).value.trim();
 $("ticket").textContent=`Trip request preview (not sent)\n\nDestination: ${cur}\nName: ${v("name")}\nLeaving: ${v("date")}\nNights: ${v("nights")}\nTravellers: ${v("people")}\nStyle: ${v("style")}${v("notes")?"\nNotes: "+v("notes"):""}`;
 $("ticket").hidden=false;$("ticket").scrollIntoView({block:"nearest"});
+};
+const root=document.documentElement;
+$("look").value=root.dataset.look||"";
+if($("look").selectedIndex<0){$("look").value="";delete root.dataset.look}
+$("look").onchange=()=>{
+const t=$("look").value;
+if(t)root.dataset.look=t;else delete root.dataset.look;
+try{t?localStorage.setItem("look",t):localStorage.removeItem("look")}catch(e){}
 };
 show(cur);
 </script>
