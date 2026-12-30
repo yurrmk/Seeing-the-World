@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+<title>Farway Travel</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap">
+<style>
+/* Layout: destination picker, then a two-sided guide (visitor / local), then the trip request */
+:root{--bg:#eef4f3;--card:#fff;--ink:#10282c;--soft:#4c666a;--line:#c9dad8;--sea:#0b6e73;--on:#fff;--sun:#a8480f;
+--display:"Bricolage Grotesque",system-ui,sans-serif;--body:Figtree,system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1a1d;--card:#13262a;--ink:#e6f1ef;--soft:#9db7b8;--line:#28444a;--sea:#5cc6c3;--on:#062023;--sun:#f3a268;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1a1d;--card:#13262a;--ink:#e6f1ef;--soft:#9db7b8;--line:#28444a;--sea:#5cc6c3;--on:#062023;--sun:#f3a268;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:920px;margin:0 auto;padding-block:28px 48px}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,6vw,3.4rem);font-weight:800;margin:10px 0 8px}
+h2{font-size:2rem;font-weight:800} h3{font-size:1.2rem}
+.brand{font-family:var(--display);font-weight:800;color:var(--sea)}
+p{margin:0} .soft{color:var(--soft)}
+.picks{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 8px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 15px}
+button[aria-pressed="true"],.go{background:var(--sea);border-color:var(--sea);color:var(--on);font-weight:600}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+input,select,textarea{width:100%;background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:9px 11px}
+.head{border-top:2px solid var(--ink);margin-top:20px;padding-top:18px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:10px}
+.sides{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:22px 0}
+.side{background:var(--card);border-radius:14px;padding:20px;min-width:0}
+.side h3{color:var(--sea)} .side.local h3{color:var(--sun)}
+ul{list-style:none;padding:0;margin:8px 0 0}
+li{padding:10px 0;border-top:1px solid var(--line)} li b{display:block}
+form{background:var(--card);border-radius:14px;padding:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:12px}
+label{display:block;font-weight:600;min-width:0}
+label input,label select,label textarea{font-weight:400;margin-top:4px}
+.wide{grid-column:1/-1}
+#ticket{border:2px dashed var(--sea);border-radius:14px;padding:18px;margin-top:16px;white-space:pre-line;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<div class="brand">Farway Travel</div>
+<h1>Where would you like to go?</h1>
+<p class="soft">Choose a country to see what visitors come for and how locals live.</p>
+<div class="picks" id="picks" role="group" aria-label="Countries"></div>
+<section id="guide" aria-live="polite"></section>
+
+<h2 style="margin-top:36px" id="planh">Plan your trip</h2>
+<p class="soft">This is a demo. Nothing is sent, booked or charged.</p>
+<form id="form">
+<label>Your name<input id="name" required autocomplete="name"></label>
+<label>Leaving on<input id="date" type="date" required></label>
+<label>Nights<input id="nights" type="number" min="1" max="60" value="7" required></label>
+<label>Travellers<input id="people" type="number" min="1" max="20" value="2" required></label>
+<label>Trip style<select id="style"><option>A mix of both</option><option>Mostly sightseeing</option><option>Mostly local life</option></select></label>
+<label class="wide">Anything else?<textarea id="notes" rows="3"></textarea></label>
+<div class="wide"><button class="go" type="submit" id="submit">Preview trip request</button></div>
+</form>
+<div id="ticket" hidden></div>
+</main>
+<script>
+const D={
+Japan:["Tokyo","Japanese yen","Japanese","March to May, October to November",
+"Neon cities, quiet temples and very fast trains.",
+[["Fushimi Inari, Kyoto","Walk the trail of thousands of red gates."],["Mount Fuji and Hakone","Lake views and hot spring stays."],["Shibuya and Asakusa","Tokyo's famous crossing and its oldest temple."],["Nara Park","Friendly, bold deer around Todai-ji."]],
+[["Food","Ramen counters, izakaya pubs and convenience store snacks."],["Daily life","A soak at a neighbourhood sento bathhouse."],["Festivals","Summer matsuri with lanterns and fireworks."],["Good manners","Take shoes off indoors. Tipping isn't customary."]]],
+Italy:["Rome","Euro","Italian","April to June, September to October",
+"Ancient ruins, Renaissance art and long meals.",
+[["Colosseum and Forum","The heart of ancient Rome."],["Venice","Canals, St Mark's and island boat trips."],["Florence","The Uffizi and Brunelleschi's dome."],["Amalfi Coast","Cliff villages above the sea."]],
+[["Food","Regional pasta, market produce and gelato."],["Daily life","The evening passeggiata, a slow stroll before dinner."],["Festivals","Siena's Palio horse race in July and August."],["Good manners","Cover shoulders and knees in churches."]]],
+France:["Paris","Euro","French","April to June, September to October",
+"Grand museums, wine country and village markets.",
+[["Eiffel Tower and Louvre","The classic Paris pair."],["Mont Saint-Michel","An abbey on a tidal island."],["Loire Valley","Castles you can tour by bike."],["French Riviera","Beaches around Nice and Antibes."]],
+[["Food","Morning bakery runs, cheese shops and set lunches."],["Daily life","Outdoor markets and café terraces."],["Festivals","Fête de la Musique on 21 June."],["Good manners","Say bonjour when you walk into a shop."]]],
+Morocco:["Rabat","Moroccan dirham","Arabic and Amazigh, with French widely used","March to May, September to November",
+"Old medinas, mountain villages and desert nights.",
+[["Marrakech","Jemaa el-Fnaa square and Majorelle Garden."],["Fez medina","A maze of lanes and leather tanneries."],["Sahara at Merzouga","Camel rides and dune camps."],["Chefchaouen","The blue town in the Rif mountains."]],
+[["Food","Tagines, Friday couscous and mint tea."],["Daily life","A scrub at a public hammam."],["Festivals","The rose festival in Kelaat M'Gouna, usually May."],["Good manners","Dress modestly and ask before photographing people."]]],
+Kenya:["Nairobi","Kenyan shilling","Swahili and English","June to October, January to February",
+"Safaris, the Rift Valley and a warm Indian Ocean coast.",
+[["Maasai Mara","Big cats, and the wildebeest migration from about July."],["Amboseli","Elephants with Kilimanjaro behind them."],["Diani Beach","White sand and reef snorkelling."],["Lake Naivasha","Boat trips among hippos and birds."]],
+[["Food","Nyama choma (roast meat), ugali and chapati."],["Daily life","Matatu minibuses and busy craft markets."],["Culture","Swahili old town life in Lamu."],["Good manners","Greet people before asking for anything."]]],
+Thailand:["Bangkok","Thai baht","Thai","November to February",
+"Golden temples, street food and island beaches.",
+[["Grand Palace, Bangkok","With Wat Pho's reclining Buddha nearby."],["Chiang Mai","Hill temples and ethical elephant sanctuaries."],["Krabi and Phi Phi","Limestone cliffs and clear water."],["Ayutthaya","Ruins of a former royal capital."]],
+[["Food","Night market pad kra pao and mango sticky rice."],["Daily life","Morning alms giving to monks."],["Festivals","Songkran water festival in April."],["Good manners","Respect the monarchy. Don't touch heads."]]],
+Peru:["Lima","Peruvian sol","Spanish and Quechua","May to September",
+"Inca sites, the Andes and a celebrated food scene.",
+[["Machu Picchu","Book entry tickets well ahead."],["Cusco and Sacred Valley","Spend a few days adjusting to altitude."],["Rainbow Mountain","A high, striped ridge hike."],["Lake Titicaca","Boat visits to island communities."]],
+[["Food","Ceviche, lomo saltado and set lunch menus."],["Daily life","Juice stalls at San Pedro market in Cusco."],["Festivals","Inti Raymi in Cusco on 24 June."],["Good manners","Ask first, and often tip, for portraits."]]],
+Mexico:["Mexico City","Mexican peso","Spanish and many Indigenous languages","November to April",
+"Pyramids, colonial towns and two long coastlines.",
+[["Chichén Itzá","The great Maya pyramid in Yucatán."],["Teotihuacan","Giant pyramids near Mexico City."],["Cenotes","Swim in natural limestone pools."],["Oaxaca","Monte Albán ruins and craft villages."]],
+[["Food","Street tacos, tamales and mole."],["Daily life","Sunday strolls and music in town squares."],["Festivals","Day of the Dead, 1 and 2 November."],["Good manners","A friendly greeting comes before business."]]],
+Greece:["Athens","Euro","Greek","May to June, September to October",
+"Ancient sites and hundreds of islands.",
+[["Acropolis","Go early to avoid heat and crowds."],["Santorini","Clifftop villages and sunsets."],["Meteora","Monasteries on rock pillars."],["Crete","Knossos palace and long beaches."]],
+[["Food","Meze at a neighbourhood taverna."],["Daily life","Long coffees and late dinners."],["Festivals","Orthodox Easter and summer village feasts."],["Good manners","Dress modestly at monasteries."]]],
+Brazil:["Brasília","Brazilian real","Portuguese","April to June, August to October",
+"Rainforest, big cities, beaches and music.",
+[["Rio de Janeiro","Christ the Redeemer and Sugarloaf."],["Iguaçu Falls","Walkways beside huge waterfalls."],["Amazon from Manaus","River lodges and wildlife trips."],["Salvador","Colourful Pelourinho old town."]],
+[["Food","Feijoada, pão de queijo and açaí."],["Daily life","Beach football and samba nights."],["Festivals","Carnival, and Festa Junina in June."],["Good manners","Warm greetings and close conversation are normal."]]]};
+const $=id=>document.getElementById(id);
+let cur="Japan";
+try{const s=localStorage.getItem("c");if(D[s])cur=s}catch(e){}
+const list=a=>"<ul>"+a.map(x=>`<li><b>${x[0]}</b>${x[1]}</li>`).join("")+"</ul>";
+function show(c){
+cur=c;const [cap,money,lang,when,line,see,local]=D[c];
+$("guide").innerHTML=`<div class="head"><h2>${c}</h2><p>${line}</p><div class="facts soft"><span>Capital: ${cap}</span><span>Money: ${money}</span><span>Language: ${lang}</span><span>Best time: ${when}</span></div></div><div class="sides"><div class="side"><h3>For visitors</h3>${list(see)}</div><div class="side local"><h3>Like a local</h3>${list(local)}</div></div>`;
+for(const b of $("picks").children)b.setAttribute("aria-pressed",b.textContent===c);
+$("planh").textContent="Plan your trip to "+c;
+$("ticket").hidden=true;
+try{localStorage.setItem("c",c)}catch(e){}
+}
+for(const c of Object.keys(D)){const b=document.createElement("button");b.type="button";b.textContent=c;b.onclick=()=>show(c);$("picks").append(b)}
+const n=new Date();$("date").min=new Date(n-n.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+$("form").onsubmit=e=>{
+e.preventDefault();
+const v=id=>$(id).value.trim();
+$("ticket").textContent=`Trip request preview (not sent)\n\nDestination: ${cur}\nName: ${v("name")}\nLeaving: ${v("date")}\nNights: ${v("nights")}\nTravellers: ${v("people")}\nStyle: ${v("style")}${v("notes")?"\nNotes: "+v("notes"):""}`;
+$("ticket").hidden=false;$("ticket").scrollIntoView({block:"nearest"});
+};
+show(cur);
+</script>
+</body>
+</html>
