@@ -20,7 +20,9 @@ h1{font-size:clamp(2rem,6vw,3.4rem);font-weight:800;margin:10px 0 8px}
 h2{font-size:2rem;font-weight:800} h3{font-size:1.2rem}
 .brand{font-family:var(--display);font-weight:800;color:var(--sea)}
 p{margin:0} .soft{color:var(--soft)}
-.picks{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 8px}
+.picks{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.region{font-size:1.2rem;margin-top:20px}
+.warn{border:1.5px solid var(--sun);border-radius:8px;padding:10px 14px;margin-top:14px}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 15px}
 button[aria-pressed="true"],.go{background:var(--sea);border-color:var(--sea);color:var(--on);font-weight:600}
@@ -45,7 +47,10 @@ label input,label select,label textarea{font-weight:400;margin-top:4px}
 <div class="brand">Farway Travel</div>
 <h1>Where would you like to go?</h1>
 <p class="soft">Choose a country to see what visitors come for and how locals live.</p>
-<div class="picks" id="picks" role="group" aria-label="Countries"></div>
+<h2 class="region" id="caribh">Caribbean</h2>
+<div class="picks" id="carib" role="group" aria-labelledby="caribh"></div>
+<h2 class="region" id="worldh">Around the world</h2>
+<div class="picks" id="picks" role="group" aria-labelledby="worldh"></div>
 <section id="guide" aria-live="polite"></section>
 
 <h2 style="margin-top:36px" id="planh">Plan your trip</h2>
@@ -103,19 +108,87 @@ Brazil:["Brasília","Brazilian real","Portuguese","April to June, August to Octo
 "Rainforest, big cities, beaches and music.",
 [["Rio de Janeiro","Christ the Redeemer and Sugarloaf."],["Iguaçu Falls","Walkways beside huge waterfalls."],["Amazon from Manaus","River lodges and wildlife trips."],["Salvador","Colourful Pelourinho old town."]],
 [["Food","Feijoada, pão de queijo and açaí."],["Daily life","Beach football and samba nights."],["Festivals","Carnival, and Festa Junina in June."],["Good manners","Warm greetings and close conversation are normal."]]]};
+const CARIB={
+"St. Maarten":["Philipsburg","Caribbean guilder, US dollars widely accepted","Dutch and English","December to April",
+"One small island shared by two countries, known for beaches, food and an easygoing mix of cultures.",
+[["Maho Beach","Planes land low over the sand, right beside the airport."],["Philipsburg","Front Street shops and the Great Bay boardwalk."],["Fort Amsterdam","A 1631 Dutch fort between Great Bay and Little Bay."],["Mullet Bay and Cupecoy","Clear water, and cliffs at Cupecoy."],["The French side","Marigot's market, Fort Louis and Grand Case, with an open border."]],
+[["Food","Johnny cakes, saltfish and barbecue ribs."],["Daily life","A glass of guavaberry, the island's own liqueur."],["Festivals","Carnival in Philipsburg, from April into early May."],["Good manners","Say good morning or good afternoon before you ask for anything."]]],
+"Antigua and Barbuda":["St. John's","East Caribbean dollar","English","December to April",
+"Sheltered bays, sailing history and pink-tinged sand.",
+[["Nelson's Dockyard","A restored naval yard and World Heritage Site."],["Shirley Heights","Sunset views over English Harbour."],["Half Moon Bay","A wide curve of sand on Antigua's east coast."],["Barbuda","Quiet beaches and a large frigatebird colony."]],
+[["Food","Fungee and pepperpot, and sweet black pineapple."],["Daily life","Cricket, and market mornings in St. John's."],["Festivals","Antigua Carnival, ending in early August."],["Good manners","Leave camouflage at home. It's illegal to wear."]]],
+Aruba:["Oranjestad","Aruban florin","Dutch and Papiamento","January to August",
+"Steady trade winds, white beaches and a desert interior.",
+[["Eagle Beach","Soft white sand and wind-bent fofoti trees."],["Arikok National Park","Cacti, caves and rugged coast."],["California Lighthouse","Wide views from the northern tip."],["Oranjestad","Colourful Dutch-style buildings."]],
+[["Food","Keshi yena (stuffed cheese) and fresh fish."],["Daily life","Fried pastechi for breakfast."],["Festivals","Carnival, in the weeks before Ash Wednesday."],["Good manners","Try bon dia, good morning in Papiamento."]]],
+"The Bahamas":["Nassau","Bahamian dollar","English","December to April",
+"Hundreds of low islands in very clear water.",
+[["Nassau","Forts, the Queen's Staircase and old streets."],["Exuma Cays","Sandbars, boat trips and the swimming pigs."],["Harbour Island","A long pink sand beach."],["Andros","Blue holes and a huge barrier reef."]],
+[["Food","Conch salad, cracked conch and johnnycake."],["Daily life","The Friday or weekend fish fry."],["Festivals","Junkanoo parades on Boxing Day and New Year's Day."],["Good manners","Greet people when you walk into a room."]]],
+Barbados:["Bridgetown","Barbadian dollar","English","December to April",
+"Calm west coast beaches, east coast surf and rum.",
+[["Bridgetown and its Garrison","A World Heritage historic centre."],["Harrison's Cave","A tram ride through limestone caverns."],["Bathsheba","Big rocks and strong surf."],["Carlisle Bay","Snorkelling over shipwrecks."]],
+[["Food","Cou-cou and flying fish, and fish cakes."],["Daily life","Oistins fish fry on a Friday night."],["Festivals","Crop Over, ending in early August."],["Good manners","Leave camouflage at home. It's illegal to wear."]]],
+Cuba:["Havana","Cuban peso","Spanish","November to April",
+"Old Havana, live music and tobacco country.",
+[["Old Havana","Plazas, forts and faded grand buildings."],["Viñales","Limestone hills and tobacco farms."],["Trinidad","A well-kept colonial town."],["Varadero","A long white sand beach."]],
+[["Food","Ropa vieja, black beans and rice."],["Daily life","Evenings on Havana's Malecón sea wall."],["Festivals","Santiago de Cuba's carnival in July."],["Good manners","Ask before taking someone's photo."]]],
+"Curaçao":["Willemstad","Caribbean guilder","Papiamento, Dutch and English","January to September",
+"A bright waterfront city, small coves and easy diving.",
+[["Handelskade, Willemstad","The famous row of coloured waterfront houses."],["Queen Emma Bridge","A floating bridge that swings open for ships."],["Grote Knip","A bright blue cove in the west."],["Shete Boka National Park","Waves crashing into rocky inlets."]],
+[["Food","Stewed goat, keshi yena and funchi."],["Daily life","Lunch at Plasa Bieu, the old market hall."],["Festivals","Carnival, in the weeks before Ash Wednesday."],["Good manners","Say danki, thank you in Papiamento."]]],
+Dominica:["Roseau","East Caribbean dollar","English","December to April",
+"Rainforest, waterfalls and hot springs, with few big resorts.",
+[["Boiling Lake","A tough guided hike to a steaming lake."],["Trafalgar Falls","Twin waterfalls near Roseau."],["Champagne Reef","Snorkel through warm volcanic bubbles."],["Whale watching","Sperm whales live offshore all year."]],
+[["Food","Callaloo soup and fresh river-valley fruit."],["Daily life","Soaking in the sulphur springs at Wotten Waven."],["Festivals","Mas Domnik carnival before Ash Wednesday."],["Good manners","Leave camouflage at home. It's illegal to wear."]]],
+"Dominican Republic":["Santo Domingo","Dominican peso","Spanish","December to April",
+"Long beaches, high mountains and merengue.",
+[["Zona Colonial, Santo Domingo","The oldest European city in the Americas."],["Punta Cana","Palm beaches and large resorts."],["Samaná","Humpback whales from about January to March."],["Jarabacoa","Rafting and mountain waterfalls."]],
+[["Food","La bandera (rice, beans and meat) and mangú."],["Daily life","Baseball, dominoes and corner colmado shops."],["Festivals","Carnival parades every weekend in February."],["Good manners","Greet everyone when you join a group."]]],
+Grenada:["St. George's","East Caribbean dollar","English","December to April",
+"The Spice Isle, with nutmeg, cocoa and quiet beaches.",
+[["Grand Anse","Two miles of soft white sand."],["Underwater Sculpture Park","Snorkel or dive among statues."],["Grand Etang","A crater lake in the rainforest."],["Carriacou","A slower sister island with great beaches."]],
+[["Food","Oil down, a one-pot of breadfruit and coconut milk."],["Daily life","Buying spices at St. George's market."],["Festivals","Spicemas carnival in August."],["Good manners","Leave camouflage at home. It's illegal to wear."]]],
+Haiti:["Port-au-Prince","Haitian gourde","Haitian Creole and French","November to March",
+"The first Black republic, known for its art, music and history.",
+[["Citadelle Laferrière","A vast mountaintop fortress and World Heritage Site."],["Sans-Souci Palace","Royal ruins below the Citadelle."],["Jacmel","A southern port known for crafts."],["Bassin Bleu","Blue pools and waterfalls near Jacmel."]],
+[["Food","Griot (fried pork), pikliz and joumou soup."],["Daily life","Painted tap-tap buses and lively art."],["Festivals","Kanaval, before Ash Wednesday."],["Good manners","Greet people with bonjou or, after noon, bonswa."]],
+"Many governments, including the US, currently advise against all travel to Haiti."],
+Jamaica:["Kingston","Jamaican dollar","English, with Patois widely spoken","December to April",
+"Reggae, mountains, waterfalls and jerk smoke.",
+[["Dunn's River Falls","Climb the terraces near Ocho Rios."],["Blue Mountains","Coffee farms and a sunrise hike."],["Bob Marley Museum","The singer's former home in Kingston."],["Negril","Seven Mile Beach and cliffside sunsets."]],
+[["Food","Jerk chicken, ackee and saltfish, and patties."],["Daily life","Sound systems and roadside cook shops."],["Festivals","Reggae Sumfest in Montego Bay in July."],["Good manners","Leave camouflage at home. It's illegal to wear."]]],
+"St. Kitts and Nevis":["Basseterre","East Caribbean dollar","English","December to April",
+"Two green volcanic islands with a slow pace.",
+[["Brimstone Hill Fortress","A World Heritage fort with sea views."],["Scenic Railway","A tour on the old sugar train line."],["Nevis Peak","A steep guided climb through forest."],["Pinney's Beach","Nevis's long, easygoing beach."]],
+[["Food","Stewed saltfish, spicy plantains and coconut dumplings."],["Daily life","Beach bars on the Strip at Frigate Bay."],["Festivals","Sugar Mas, from December into January."],["Good manners","Cover up away from the beach."]]],
+"St. Lucia":["Castries","East Caribbean dollar","English, with Kwéyòl widely spoken","December to April",
+"Twin peaks, rainforest and a drive-in volcano.",
+[["The Pitons","Two peaks rising straight from the sea."],["Sulphur Springs","Mud baths beside a steaming crater."],["Pigeon Island","Fort ruins and easy walks."],["Marigot Bay","A sheltered, palm-lined harbour."]],
+[["Food","Green fig (banana) and saltfish."],["Daily life","The Friday night street party in Gros Islet."],["Festivals","Lucian Carnival in July."],["Good manners","Leave camouflage at home. It's illegal to wear."]]],
+"St. Vincent and the Grenadines":["Kingstown","East Caribbean dollar","English","December to April",
+"One volcanic main island and a chain of sailing islands.",
+[["Tobago Cays","Turtles and reefs in a marine park."],["La Soufrière","A guided hike up an active volcano."],["Bequia","Boatbuilding, small bays and good food."],["Kingstown Botanic Gardens","Among the oldest in the Americas."]],
+[["Food","Roasted breadfruit and fried jackfish."],["Daily life","Ferries linking the islands."],["Festivals","Vincy Mas, late June into early July."],["Good manners","Leave camouflage at home. It's illegal to wear."]]],
+"Trinidad and Tobago":["Port of Spain","Trinidad and Tobago dollar","English","January to May",
+"Carnival, steelpan and wildlife on two very different islands.",
+[["Queen's Park Savannah","Port of Spain's big green, ringed by grand houses."],["Caroni Swamp","Scarlet ibis flying in to roost at sunset."],["Maracas Bay","A mountain-backed beach with food stalls."],["Pigeon Point, Tobago","Calm water and the famous thatched jetty."]],
+[["Food","Doubles, roti, and bake and shark."],["Daily life","Liming, which means relaxing with friends."],["Festivals","Carnival, the Monday and Tuesday before Ash Wednesday."],["Good manners","Leave camouflage at home. It's illegal to wear."]],
+"Some governments, including the US, currently advise people to reconsider travel here because of crime."]};
+Object.assign(D,CARIB);
 const $=id=>document.getElementById(id);
-let cur="Japan";
+let cur="St. Maarten";
 try{const s=localStorage.getItem("c");if(D[s])cur=s}catch(e){}
 const list=a=>"<ul>"+a.map(x=>`<li><b>${x[0]}</b>${x[1]}</li>`).join("")+"</ul>";
 function show(c){
-cur=c;const [cap,money,lang,when,line,see,local]=D[c];
-$("guide").innerHTML=`<div class="head"><h2>${c}</h2><p>${line}</p><div class="facts soft"><span>Capital: ${cap}</span><span>Money: ${money}</span><span>Language: ${lang}</span><span>Best time: ${when}</span></div></div><div class="sides"><div class="side"><h3>For visitors</h3>${list(see)}</div><div class="side local"><h3>Like a local</h3>${list(local)}</div></div>`;
-for(const b of $("picks").children)b.setAttribute("aria-pressed",b.textContent===c);
+cur=c;const [cap,money,lang,when,line,see,local,warn]=D[c];
+$("guide").innerHTML=`<div class="head"><h2>${c}</h2><p>${line}</p><div class="facts soft"><span>Capital: ${cap}</span><span>Money: ${money}</span><span>Language: ${lang}</span><span>Best time: ${when}</span></div>${warn?`<p class="warn"><b>Before you go:</b> ${warn} Check your government's latest travel advice.</p>`:""}</div><div class="sides"><div class="side"><h3>For visitors</h3>${list(see)}</div><div class="side local"><h3>Like a local</h3>${list(local)}</div></div>`;
+for(const b of document.querySelectorAll(".picks button"))b.setAttribute("aria-pressed",b.textContent===c);
 $("planh").textContent="Plan your trip to "+c;
 $("ticket").hidden=true;
 try{localStorage.setItem("c",c)}catch(e){}
 }
-for(const c of Object.keys(D)){const b=document.createElement("button");b.type="button";b.textContent=c;b.onclick=()=>show(c);$("picks").append(b)}
+for(const c of Object.keys(D)){const b=document.createElement("button");b.type="button";b.textContent=c;b.onclick=()=>show(c);$(c in CARIB?"carib":"picks").append(b)}
 const n=new Date();$("date").min=new Date(n-n.getTimezoneOffset()*6e4).toISOString().slice(0,10);
 $("form").onsubmit=e=>{
 e.preventDefault();
