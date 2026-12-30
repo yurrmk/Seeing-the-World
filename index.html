@@ -3,64 +3,130 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<style>body{margin:0}[hidden]{display:none!important}</style>
 <title>Farway Travel</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap">
+<meta name="claude:search" content="A travel website called Farway Travel. Pick one of 35 countries, with St. Maarten and the Caribbean first, to see one mixed list of things to do, from sights and hikes to food and festivals, with ideas for three budgets, then build a trip with a dollar budget, sail through it stop by stop, collect passport stamps or write a travel buddy card. Illustrated travel guide and destination picker.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Limelight&family=Josefin+Sans:wght@500;700&display=swap">
 <style>
-/* Layout: destination picker, then a two-sided guide (visitor / local), then the trip request */
-:root{--bg:#eef4f3;--card:#fff;--ink:#10282c;--soft:#4c666a;--line:#c9dad8;--sea:#0b6e73;--on:#fff;--sun:#a8480f;
---display:"Bricolage Grotesque",system-ui,sans-serif;--body:Figtree,system-ui,sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1a1d;--card:#13262a;--ink:#e6f1ef;--soft:#9db7b8;--line:#28444a;--sea:#5cc6c3;--on:#062023;--sun:#f3a268;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0c1a1d;--card:#13262a;--ink:#e6f1ef;--soft:#9db7b8;--line:#28444a;--sea:#5cc6c3;--on:#062023;--sun:#f3a268;color-scheme:dark}
-*{box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-main{max-width:920px;margin:0 auto;padding-block:28px 48px}
-h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;text-wrap:balance}
-h1{font-size:clamp(2rem,6vw,3.4rem);font-weight:800;margin:10px 0 8px}
-h2{font-size:2rem;font-weight:800} h3{font-size:1.2rem}
-.brand{font-family:var(--display);font-weight:800;color:var(--sea)}
-p{margin:0} .soft{color:var(--soft)}
-.picks{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 8px}
-button,input,select,textarea{font:inherit;color:inherit}
-button{cursor:pointer;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 15px}
-button[aria-pressed="true"],.go{background:var(--sea);border-color:var(--sea);color:var(--on);font-weight:600}
-:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-input,select,textarea{width:100%;background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:9px 11px}
-.head{border-top:2px solid var(--ink);margin-top:20px;padding-top:18px}
-.facts{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:10px}
-.sides{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:22px 0}
-.side{background:var(--card);border-radius:14px;padding:20px;min-width:0}
-.side h3{color:var(--sea)} .side.local h3{color:var(--sun)}
-ul{list-style:none;padding:0;margin:8px 0 0}
-li{padding:10px 0;border-top:1px solid var(--line)} li b{display:block}
-form{background:var(--card);border-radius:14px;padding:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:12px}
-label{display:block;font-weight:600;min-width:0}
-label input,label select,label textarea{font-weight:400;margin-top:4px}
-.wide{grid-column:1/-1}
-#ticket{border:2px dashed var(--sea);border-radius:14px;padding:18px;margin-top:16px;white-space:pre-line;overflow-wrap:anywhere}
+:root{--display:Limelight,Georgia,serif;--body:"Josefin Sans",system-ui,sans-serif;--r:4px;--ink:#2c0d38;--bg:#ff8a47;--hot:#0b5f6e;--onhot:#fff;--focus:#2c0d38;--tile:#2c0d38;--tileink:#ffe9c9;--c1:#ff8a47;--c1i:#2c0d38;--c2:#0b5f6e;--c2i:#fff;--c3:#5b1f5e;--c3i:#ffe9c9;--sky:#ff9a4d;--sun:#ffe08a;--far:#c2496b;--land:#5b1f5e;--land2:#3d1248;--sea1:#0d8a8f;--sea2:#075f70;--sand:#ffcf8f;--foam:#ffe9c9;--leaf:#0f6b63;--leaf2:#084a4c;--trunk:#3d1248;--stone:#ffc27a;--stone2:#d9764f;--cloud:#ffc48a;--wing:#f3b48a}
+.k1{--sky:#f26a5c;--sun:#ffd27a;--far:#8f2f62}.k2{--sky:#ffc861;--sun:#fff0b8;--far:#dd6a4f}.k3{--sky:#4fb3a9;--sun:#ffe08a;--far:#2c7f86}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;color-scheme:light;background:var(--bg);color:var(--ink);font:17px/1.5 var(--body);overflow-x:clip}
+h1,h2,h3{font-family:var(--display);font-weight:var(--dw,400);line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(2rem,5vw,3.1rem)} h3{font-size:1.6rem} p{margin:0} a{color:inherit}
+.band{padding:clamp(36px,5vw,68px) max(16px,calc((100vw - 1200px)/2),5vw)}
+.hero{position:relative;overflow:hidden;min-height:min(680px,92vh);display:flex;flex-direction:column;isolation:isolate}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding:16px max(16px,calc((100vw - 1200px)/2),5vw)}
+nav a{text-decoration:none;font-weight:700;padding:8px 0} nav .brand{margin-right:auto}
+.brand{font-family:var(--display);font-weight:var(--dw,400);font-size:1.5rem}
+.pitch{padding:clamp(12px,4vw,44px) max(16px,calc((100vw - 1200px)/2),5vw)}
+.pitch h1{font-size:clamp(2.5rem,7.4vw,5.2rem);max-width:11ch}
+.pitch p{font-size:1.2rem;font-weight:600;max-width:30ch;margin:14px 0 20px}
+.go{display:inline-block;border:0;background:var(--hot);color:var(--onhot);font:700 1.1rem var(--body);text-decoration:none;padding:14px 26px;border-radius:var(--r);cursor:pointer}
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:16px;margin-top:22px}
+.picks button{font:inherit;color:var(--tileink);background:var(--tile);border:0;padding:0;border-radius:var(--r);overflow:hidden;cursor:pointer;text-align:left;display:flex;flex-direction:column;transition:transform .15s}
+.picks button:hover{transform:translateY(-4px)}
+.picks span{padding:10px 14px 12px;font-weight:700;font-size:1.08rem;line-height:1.2;flex:1;display:flex;align-items:center}
+.picks button[aria-pressed=true]{background:var(--hot);color:var(--onhot);box-shadow:0 0 0 5px var(--hot)}
+.art{display:block;width:100%;aspect-ratio:3/2}
+:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+.lead{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(20px,4vw,48px);align-items:center}
+.pic{border-radius:var(--r);overflow:hidden} .lead h2{font-size:clamp(2.6rem,6.5vw,4.6rem)}
+.line{font-size:1.25rem;margin-top:10px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin:22px 0 0} dd{margin:0;font-weight:700;font-size:1.08rem}
+.warn{border:3px solid currentColor;border-radius:var(--r);padding:12px 16px;margin-top:18px}
+.sides{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:32px}
+.side{border-radius:var(--r);padding:clamp(20px,3vw,32px);background:var(--c1);color:var(--c1i)}.local{background:var(--c2);color:var(--c2i)}
+ul{list-style:none;margin:10px 0 0;padding:0} li{padding:11px 0;border-top:2px solid color-mix(in srgb,currentColor 28%,transparent)} li b{display:block;font-size:1.1rem}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px;margin-top:20px} .wide{grid-column:1/-1}
+label{font-weight:700} input,select,textarea{display:block;width:100%;margin-top:6px;font:500 1rem var(--body);min-height:48px;padding:10px 14px;border:2px solid var(--ink);border-radius:calc(var(--r)*.5);background:#fff;color:var(--ink)}
+.note{white-space:pre-line;overflow-wrap:anywhere;background:#fff;color:var(--ink);border:3px dashed var(--hot);border-radius:var(--r);padding:20px;margin-top:20px}
+[hidden]{display:none!important}
+.do{margin-top:clamp(32px,4vw,52px)}.do h3,.how{font-size:clamp(1.7rem,3.6vw,2.4rem)}.how{margin-top:36px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.chips button{font:700 1rem var(--body);min-height:44px;padding:8px 18px;border:3px solid var(--ink);border-radius:99px;background:none;color:var(--ink);cursor:pointer}.chips button[aria-pressed=true]{background:var(--ink);color:#ffe9c9}
+.acts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,255px),1fr));gap:14px;margin-top:20px}
+.acts li{border:0;border-radius:var(--r);padding:16px 20px 20px;background:#ff8a47}.acts li b{font-size:1.25rem;line-height:1.2;margin:4px 0 6px}.acts small{font-size:.92rem;font-weight:700}
+.acts .eat{background:#5b1f5e;color:#ffe9c9}.acts .move{background:#0b5f6e;color:#fff}.acts .join{background:#f26a5c}
+.tip{border:3px solid var(--ink);border-radius:var(--r);padding:14px 20px;margin-top:20px}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px;margin-top:20px}.tiers>div{border:3px solid var(--ink);border-radius:var(--r);padding:clamp(18px,2.4vw,26px)}.tiers p{margin-top:8px}
+.solo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(20px,4vw,48px);margin-top:10px;align-items:start}.solo .side{margin-top:20px}
+footer{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between}
+@media(min-width:900px){#carib{grid-template-columns:repeat(4,1fr)}#picks{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:560px){nav a:not(.brand){font-size:.95rem}nav .brand{width:100%}.picks{grid-template-columns:1fr 1fr;gap:12px}.picks span{font-size:.98rem;padding:9px 11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.picks button{transition:none}}
+
+.acts li{display:flex;flex-direction:column;align-items:flex-start}.acts li button{margin-top:auto;min-height:44px;font:700 1rem var(--body);color:inherit;background:none;border:2px solid currentColor;border-radius:99px;padding:6px 16px;cursor:pointer}.acts li p{margin-bottom:14px}.acts li button[aria-pressed=true]{background:#ffe9c9;color:#2c0d38;border-color:#ffe9c9}
+.go.bar{background:#2c0d38;color:#ffe9c9;border:3px solid #ffe9c9;position:sticky;bottom:12px;margin-top:20px;z-index:2}
+.build{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(20px,4vw,48px);margin-top:24px;align-items:start}
+.knobs{display:grid;gap:20px}.knobs output{float:right}input[type=range]{accent-color:#0b5f6e;padding:0;border:0;background:none;min-height:44px}
+#tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}#tiers button{font:inherit;color:inherit;text-align:left;display:flex;flex-direction:column;background:none;border:3px solid var(--ink);border-radius:var(--r);padding:12px;cursor:pointer}#tiers strong{font:400 1.9rem/1.1 var(--display)}#tiers .how{font:500 .95rem/1.35 var(--body);margin-top:8px}#tiers button[aria-pressed=true]{background:#5b1f5e;color:#ffe9c9}
+.pass{background:#fff5e4;border:6px solid var(--ink);border-radius:18px;overflow:hidden}.stub{display:flex;justify-content:space-between;gap:12px;background:var(--ink);color:#ffe9c9;padding:12px 22px}.stub b{font-family:var(--display);font-weight:400}
+.face{padding:18px 22px;overflow-wrap:anywhere}.face small,.log small{display:block;font-weight:700}.face>b{display:block;font-size:1.3rem;margin-bottom:10px}.face h3{font-size:clamp(2rem,5vw,2.9rem);margin-bottom:8px}
+.cash{border-top:4px dashed var(--ink);padding:18px 22px}.cash strong{font:400 clamp(2rem,5vw,2.8rem)/1.1 var(--display);color:#a8323f}
+#split{margin:12px 0}#split div{display:grid;grid-template-columns:7.2em 1fr 4.6em;gap:10px;align-items:center}#split i{height:12px;background:#f3dcb8}#split u{display:block;height:100%;background:#0b5f6e}#split b{text-align:right}
+.acts2{display:flex;flex-wrap:wrap;gap:10px;padding:0 22px 22px}.go.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 3px var(--ink)}
+.voyage{margin-top:36px;border:6px solid var(--ink);background:#075f70;color:#fff;position:relative}#scene .art{aspect-ratio:auto;height:clamp(220px,38vw,440px)}
+.log{background:var(--ink);color:#ffe9c9;padding:18px 24px;min-height:140px}.log h3{font-size:clamp(1.6rem,3.6vw,2.3rem);margin:4px 0 6px}
+.route{position:relative;height:104px;margin:0 56px}.route:before{content:"";position:absolute;left:0;right:0;top:78px;border-top:4px dashed #ffcf8f}#ship{position:absolute;top:6px;width:70px;margin-left:-35px;transition:left .9s ease-in-out;pointer-events:none}
+#dots button{position:absolute;top:58px;width:24px;height:44px;margin-left:-12px;border:0;background:none;padding:0;cursor:pointer}#dots button:before{content:"";display:block;width:16px;height:16px;margin:auto;border-radius:50%;background:#ffcf8f}#dots [aria-current]:before{background:#ff8a47}
+.helm{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:6px 16px 22px}.helm .go{background:#ff8a47;color:#2c0d38}.go:disabled{opacity:.45;cursor:default}
+#stamps{display:flex;flex-wrap:wrap;gap:18px;padding:6px}#stamps li{width:128px;height:128px;border:4px double #a8323f;border-radius:50%;padding:0;overflow:hidden;position:relative;transform:rotate(-7deg);background:#fff5e4}#stamps .s1{transform:rotate(6deg);border-color:#0b5f6e}#stamps .s2{transform:rotate(-3deg);border-color:#5b1f5e}#stamps .s3{transform:rotate(10deg)}#stamps .art{height:62%}#stamps b{display:block;text-align:center;font-size:.86rem;line-height:1.05;padding:5px 14px;color:var(--ink)}
+@keyframes thud{0%{scale:2.2;opacity:0}70%{scale:.94;opacity:1}100%{scale:1}}#stamps .fresh{animation:thud .45s ease-out}
+@media(max-width:560px){#tiers{grid-template-columns:1fr}.route{margin:0 36px}.go{padding:13px 18px}#stamps li{width:112px;height:112px}}
+@media(prefers-reduced-motion:reduce){#ship{transition:none}#stamps .fresh{animation:none}}
+
+.pitch{text-align:center;padding-top:0}.pitch h1,.pitch p{max-width:none;margin-inline:auto}.pitch h1{font-size:clamp(2.5rem,7vw,5rem)}.pitch p{max-width:36ch}.hero .go{background:#2c0d38;color:#ffe9c9}
+.one{background:#075f70;color:#ffe9c9}.one .picks button[aria-pressed=true]{background:#ff8a47;color:#2c0d38;box-shadow:0 0 0 5px #ff8a47}.two{background:#ffcf8f}.pic,.picks button{border:6px solid #2c0d38}.three{background:#f26a5c}.four{background:#ffcf8f}.five{background:#075f70;color:#ffe9c9}.five .go{background:#ff8a47;color:#2c0d38}footer{background:#2c0d38;color:#ffe9c9}
+.hero{min-height:min(780px,98vh)}label,li{line-height:1.45}
 </style>
 </head>
 <body>
+<header class="hero" id="top">
+<svg viewBox="0 0 1200 780" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="a" x2="0" y2="1"><stop stop-color="#ffb347"/><stop offset=".62" stop-color="#ff7a4d"/><stop offset="1" stop-color="#e8476a"/></linearGradient></defs><rect width="1200" height="780" fill="url(#a)"/><g fill="#ffd27a" opacity=".38"><path d="M600 540L2098 461 2077 280z"/><path d="M600 540L2034 101 1970 -70z"/><path d="M600 540L1886 -233 1782 -383z"/><path d="M600 540L1661 -521 1523 -642z"/><path d="M600 540L1373 -746 1210 -830z"/><path d="M600 540L1039 -894 860 -937z"/><path d="M600 540L679 -958 495 -956z"/><path d="M600 540L314 -932 136 -887z"/><path d="M600 540L-34 -819 -195 -732z"/><path d="M600 540L-344 -626 -479 -502z"/><path d="M600 540L-598 -363 -699 -210z"/><path d="M600 540L-781 -46 -842 127z"/><path d="M600 540L-882 305 -899 488z"/></g><circle cx="600" cy="540" r="150" fill="#ffe08a"/><path d="M60 600Q190 540 262 380 300 340 336 392 400 530 500 600z" fill="#8f2f62"/><path d="M296 358Q322 362 336 392 400 530 500 600H350Q360 460 296 358z" fill="#6d2056"/><path d="M700 600Q830 540 896 330 938 284 978 344 1046 530 1190 600z" fill="#5b1f5e"/><path d="M930 306Q962 306 978 344 1046 530 1190 600H1000Q1010 420 930 306z" fill="#3d1248"/><rect y="596" width="1200" height="184" fill="#0d8a8f"/><path d="M470 596h260l60 40H400zM440 652h320l40 26H380z" fill="#ffe08a" opacity=".75"/><path d="M0 690q75-20 150 0t150 0 150 0 150 0 150 0 150 0 150 0 150 0V780H0z" fill="#075f70"/><g transform="translate(610 650) scale(1.9)"><path d="M0-86V-8h-44Q-14-40 0-86z" fill="#fff"/><path d="M5-74Q38-40 44-8H5z" fill="var(--hot)"/><path d="M-50-3H54Q44 16 30 16H-32Q-46 12-50-3z" fill="var(--ink)"/></g><g transform="translate(80 800) scale(4.3 4.3)"><path d="M-4 0Q2-50 14-96l7 3Q10-48 8 0z" fill="var(--trunk)"/><path d="M18-96Q-41 -131 -66 -66Q-22 -104 18-96z" fill="var(--leaf2)"/><path d="M18-96Q-33 -143 -58 -112Q-14 -116 18-96z" fill="var(--leaf)"/><path d="M18-96Q-21 -127 -14 -146Q-2 -100 18-96z" fill="var(--leaf2)"/><path d="M18-96Q17 -149 52 -142Q36 -122 18-96z" fill="var(--leaf)"/><path d="M18-96Q55 -145 92 -104Q74 -118 18-96z" fill="var(--leaf2)"/><path d="M18-96Q55 -123 74 -58Q74 -96 18-96z" fill="var(--leaf)"/><circle cx="15" cy="-90" r="5" fill="var(--trunk)"/><circle cx="24" cy="-89" r="5" fill="var(--trunk)"/></g><g transform="translate(1130 810) scale(-3.8 3.8)"><path d="M-4 0Q2-50 14-96l7 3Q10-48 8 0z" fill="var(--trunk)"/><path d="M18-96Q-41 -131 -66 -66Q-22 -104 18-96z" fill="var(--leaf2)"/><path d="M18-96Q-33 -143 -58 -112Q-14 -116 18-96z" fill="var(--leaf)"/><path d="M18-96Q-21 -127 -14 -146Q-2 -100 18-96z" fill="var(--leaf2)"/><path d="M18-96Q17 -149 52 -142Q36 -122 18-96z" fill="var(--leaf)"/><path d="M18-96Q55 -145 92 -104Q74 -118 18-96z" fill="var(--leaf2)"/><path d="M18-96Q55 -123 74 -58Q74 -96 18-96z" fill="var(--leaf)"/><circle cx="15" cy="-90" r="5" fill="var(--trunk)"/><circle cx="24" cy="-89" r="5" fill="var(--trunk)"/></g></svg>
+<nav aria-label="Main"><a class="brand" href="#top">Farway Travel</a><a href="#caribh">Caribbean</a><a href="#worldh">World</a><a href="#planh">Plan a trip</a><a href="#soloh">Solo travel</a></nav>
+<div class="pitch"><h1>Sail into the Caribbean</h1><p>Sixteen Caribbean countries and nineteen more, with plenty to do in each one.</p><a class="go" href="#guide">See St. Maarten</a></div>
+</header>
 <main>
-<div class="brand">Farway Travel</div>
-<h1>Where would you like to go?</h1>
-<p class="soft">Choose a country to see what visitors come for and how locals live.</p>
-<div class="picks" id="picks" role="group" aria-label="Countries"></div>
-<section id="guide" aria-live="polite"></section>
-
-<h2 style="margin-top:36px" id="planh">Plan your trip</h2>
-<p class="soft">This is a demo. Nothing is sent, booked or charged.</p>
-<form id="form">
-<label>Your name<input id="name" required autocomplete="name"></label>
-<label>Leaving on<input id="date" type="date" required></label>
-<label>Nights<input id="nights" type="number" min="1" max="60" value="7" required></label>
-<label>Travellers<input id="people" type="number" min="1" max="20" value="2" required></label>
-<label>Trip style<select id="style"><option>A mix of both</option><option>Mostly sightseeing</option><option>Mostly local life</option></select></label>
-<label class="wide">Anything else?<textarea id="notes" rows="3"></textarea></label>
-<div class="wide"><button class="go" type="submit" id="submit">Preview trip request</button></div>
+<section class="band one"><h2 id="caribh">Caribbean</h2>
+<div class="picks" id="carib" role="group" aria-labelledby="caribh"></div></section>
+<section class="band two" id="guide" aria-live="polite"></section>
+<section class="band three"><h2 id="worldh">Around the world</h2>
+<div class="picks" id="picks" role="group" aria-labelledby="worldh"></div></section>
+<section class="band four"><h2 id="planh">Build your trip</h2>
+<p>Play with the days, people and money, then sail through your plan. Nothing is booked or charged.</p>
+<div class="build"><div class="knobs">
+<label>Name on the boarding pass<input id="name" autocomplete="name" maxlength="40" placeholder="Island explorer"></label>
+<label>Leaving on<input id="date" type="date"></label>
+<label>How long? <output id="nightsv" for="nights"></output><input id="nights" type="range" min="1" max="30" value="7"></label>
+<label>How many of you? <output id="peoplev" for="people"></output><input id="people" type="range" min="1" max="12" value="2"></label>
+<div class="tierpick"><b id="tierh">What's your budget?</b><div id="tiers" role="group" aria-labelledby="tierh"></div></div>
+</div>
+<div class="pass"><div class="stub"><span>Boarding pass</span><b>Farway Travel</b></div>
+<div class="face"><small>Passenger</small><b id="pname"></b><small>Sailing to</small><h3 id="pdest"></h3><p id="pdate"></p><p id="pwho"></p></div>
+<div class="cash" aria-live="polite"><strong id="psum"></strong><p id="peach"></p><div id="split"></div><small>Rough estimate in US dollars, without flights. Prices change with season and choices.</small></div>
+<div class="acts2"><button type="button" class="go" id="surprise">Surprise me</button><button type="button" class="go alt" id="stampit"></button><button type="button" class="go alt" id="copy">Copy my trip</button></div></div></div>
+<div class="voyage"><div id="scene"></div><div class="log" aria-live="polite"><small id="vday"></small><h3 id="vwhat"></h3><p id="vmore"></p></div>
+<div class="route"><div id="dots"></div><svg id="ship" viewBox="-56 -92 116 112" aria-hidden="true"><path d="M0-86V-8h-44Q-14-40 0-86z" fill="#fff"/><path d="M5-74Q38-40 44-8H5z" fill="#ff8a47"/><path d="M-50-3H54Q44 16 30 16H-32Q-46 12-50-3z" fill="#2c0d38"/></svg></div>
+<div class="helm"><button type="button" class="go" id="back">Back</button><button type="button" class="go" id="play">Set sail</button><button type="button" class="go" id="next">Next</button></div></div>
+<h3 class="how">Your passport</h3><p id="count"></p><ul id="stamps"></ul>
+</section>
+<section class="band five"><h2 id="soloh">Going solo? Find your people</h2>
+<p>Write a travel buddy card to copy into a group you trust. This site doesn't match or message people yet.</p>
+<div class="solo"><div><form id="buddy">
+<label>First name or nickname<input id="bname" required></label>
+<label>When<input id="bwhen" placeholder="e.g. mid June" required></label>
+<label class="wide">I enjoy<select id="binterest"><option>Hiking and adventure</option><option>Food and markets</option><option>Culture and history</option><option>Beaches and nightlife</option></select></label>
+<div class="wide"><button class="go" type="submit" id="bsubmit">Make my card</button></div>
 </form>
-<div id="ticket" hidden></div>
+<div id="card" class="note" hidden></div></div>
+<div class="side"><h3>Meet safely</h3><ul>
+<li>Meet in a busy public place first.</li>
+<li>Tell someone at home where you'll be.</li>
+<li>Arrange your own room and transport until you trust them.</li>
+<li>Never send money to someone you've just met.</li></ul></div></div></section>
 </main>
+<footer class="band"><b class="brand">Farway Travel</b><span>A demo travel guide. Check official advice before you travel.</span><a href="#top">Back to top</a></footer>
 <script>
 const D={
 Japan:["Tokyo","Japanese yen","Japanese","March to May, October to November",
@@ -102,26 +168,309 @@ Greece:["Athens","Euro","Greek","May to June, September to October",
 Brazil:["Brasília","Brazilian real","Portuguese","April to June, August to October",
 "Rainforest, big cities, beaches and music.",
 [["Rio de Janeiro","Christ the Redeemer and Sugarloaf."],["Iguaçu Falls","Walkways beside huge waterfalls."],["Amazon from Manaus","River lodges and wildlife trips."],["Salvador","Colourful Pelourinho old town."]],
-[["Food","Feijoada, pão de queijo and açaí."],["Daily life","Beach football and samba nights."],["Festivals","Carnival, and Festa Junina in June."],["Good manners","Warm greetings and close conversation are normal."]]]};
+[["Food","Feijoada, pão de queijo and açaí."],["Daily life","Beach football and samba nights."],["Festivals","Carnival, and Festa Junina in June."],["Good manners","Warm greetings and close conversation are normal."]]],
+"Spain":["Madrid", "Euro", "Spanish, plus regional languages such as Catalan", "April to June, September to October", "Bold architecture, late nights and sunny coasts.", [["Sagrada Família", "Gaudí's basilica in Barcelona."], ["Alhambra", "The Moorish palace in Granada."], ["Seville", "The cathedral and Alcázar."], ["Madrid", "The Prado and Retiro Park."]], [["Food", "Tapas, paella in Valencia and market stalls."], ["Daily life", "Late dinners and evening plaza life."], ["Festivals", "Las Fallas in Valencia in March."], ["Good manners", "Greet people with a friendly hola."]]],
+"Portugal":["Lisbon", "Euro", "Portuguese", "April to June, September to October", "Tiled cities, port wine and Atlantic beaches.", [["Lisbon", "Belém Tower and the Alfama lanes."], ["Sintra", "Hilltop palaces."], ["Porto", "Riverside port cellars."], ["Algarve", "Sea cliffs and coves."]], [["Food", "Custard tarts, grilled sardines and bacalhau."], ["Daily life", "Coffee at the counter of a local café."], ["Festivals", "Lisbon's Santo António street parties in June."], ["Good manners", "Say bom dia or boa tarde."]]],
+"Vietnam":["Hanoi", "Vietnamese dong", "Vietnamese", "February to April, though it varies by region", "Limestone bays, lantern towns and great street food.", [["Ha Long Bay", "Boat trips among limestone islands."], ["Hoi An", "A lantern-lit old town."], ["Hue", "The imperial citadel."], ["Ho Chi Minh City", "Markets and history museums."]], [["Food", "Pho, banh mi and egg coffee."], ["Daily life", "Low stools at pavement cafés."], ["Festivals", "Tet, the Lunar New Year."], ["Good manners", "Dress modestly at temples."]]],
+"Indonesia":["Jakarta (a new capital, Nusantara, is being built)", "Indonesian rupiah", "Indonesian", "May to September", "Thousands of islands, volcanoes and temples.", [["Bali", "Temples and rice terraces."], ["Borobudur", "A vast Buddhist monument."], ["Komodo National Park", "See Komodo dragons with a ranger."], ["Yogyakarta", "Javanese arts and palace."]], [["Food", "Nasi goreng, satay and warung meals."], ["Daily life", "Small daily offerings in Bali."], ["Festivals", "Nyepi, Bali's day of silence."], ["Good manners", "Use your right hand to give and receive."]]],
+"Australia":["Canberra", "Australian dollar", "English", "September to November, March to May", "Reefs, red desert and easygoing cities.", [["Sydney", "The Opera House and harbour."], ["Great Barrier Reef", "Reef trips from Cairns."], ["Uluru", "A sacred landmark in the outback."], ["Great Ocean Road", "A dramatic coastal drive."]], [["Food", "Flat whites, meat pies and barbecues."], ["Daily life", "Beach swims between the flags."], ["Festivals", "Vivid Sydney light festival in winter."], ["Good manners", "Don't climb Uluru. It's banned."]]],
+"New Zealand":["Wellington", "New Zealand dollar", "English and Māori", "December to March", "Mountains, fiords and outdoor thrills.", [["Milford Sound", "Cruise a deep fiord."], ["Rotorua", "Geysers and Māori culture."], ["Queenstown", "Lake and mountain views."], ["Tongariro", "Volcanic landscapes."]], [["Food", "Fish and chips, hāngī and farmers' markets."], ["Daily life", "Weekend walks and coffee culture."], ["Festivals", "Matariki, the Māori New Year, in winter."], ["Good manners", "Remove shoes before entering a marae meeting house."]]],
+"South Africa":["Pretoria, Cape Town and Bloemfontein", "South African rand", "12 official languages, including English", "May to September for safari", "Wildlife, wine country and wild coastline.", [["Table Mountain", "Views over Cape Town."], ["Kruger National Park", "Self-drive or guided safari."], ["Cape Winelands", "Vineyards near Stellenbosch."], ["Robben Island", "Where Mandela was held."]], [["Food", "Braai, bunny chow and biltong."], ["Daily life", "Weekend braais with friends."], ["Festivals", "National Arts Festival in Makhanda."], ["Good manners", "Take local advice on safety, especially after dark."]]],
+"Egypt":["Cairo", "Egyptian pound", "Arabic", "October to April", "Pharaohs, the Nile and Red Sea reefs.", [["Pyramids of Giza", "With the Great Sphinx."], ["Luxor", "Karnak and the Valley of the Kings."], ["Abu Simbel", "Colossal rock temples."], ["Grand Egyptian Museum", "Tutankhamun's treasures."]], [["Food", "Koshari, ful and fresh juices."], ["Daily life", "Evening tea at street cafés."], ["Festivals", "Festive nights during Ramadan."], ["Good manners", "Dress modestly and agree prices first."]]],
+"Colombia":["Bogotá", "Colombian peso", "Spanish", "December to March", "Coffee hills, Caribbean coast and lively cities.", [["Cartagena", "A walled colonial city."], ["Coffee Region", "Farms and tall wax palms."], ["Medellín", "Cable cars and street art."], ["Tayrona", "Jungle beside beaches."]], [["Food", "Arepas, bandeja paisa and tropical fruit."], ["Daily life", "Salsa dancing and strong small coffees."], ["Festivals", "Medellín's Flower Festival in August."], ["Good manners", "Check current safety advice before rural travel."]]]};
+const CARIB={
+"St. Maarten":["Philipsburg","Caribbean guilder, US dollars widely accepted","Dutch and English","December to April",
+"One small island shared by two countries, known for beaches, food and an easygoing mix of cultures.",
+[],
+[["Good manners","Say good morning or good afternoon before you ask for anything."]]],
+"Antigua and Barbuda":["St. John's","East Caribbean dollar","English","December to April",
+"Sheltered bays, sailing history and pink-tinged sand.",
+[["Nelson's Dockyard","A restored naval yard and World Heritage Site."],["Shirley Heights","Sunset views over English Harbour."],["Half Moon Bay","A wide curve of sand on Antigua's east coast."],["Barbuda","Quiet beaches and a large frigatebird colony."]],
+[["Food","Fungee and pepperpot, and sweet black pineapple."],["Daily life","Cricket, and market mornings in St. John's."],["Festivals","Antigua Carnival, ending in early August."],["Good manners","Leave camouflage at home. It's illegal to wear."]]],
+Aruba:["Oranjestad","Aruban florin","Dutch and Papiamento","January to August",
+"Steady trade winds, white beaches and a desert interior.",
+[["Eagle Beach","Soft white sand and wind-bent fofoti trees."],["Arikok National Park","Cacti, caves and rugged coast."],["California Lighthouse","Wide views from the northern tip."],["Oranjestad","Colourful Dutch-style buildings."]],
+[["Food","Keshi yena (stuffed cheese) and fresh fish."],["Daily life","Fried pastechi for breakfast."],["Festivals","Carnival, in the weeks before Ash Wednesday."],["Good manners","Try bon dia, good morning in Papiamento."]]],
+"The Bahamas":["Nassau","Bahamian dollar","English","December to April",
+"Hundreds of low islands in very clear water.",
+[["Nassau","Forts, the Queen's Staircase and old streets."],["Exuma Cays","Sandbars, boat trips and the swimming pigs."],["Harbour Island","A long pink sand beach."],["Andros","Blue holes and a huge barrier reef."]],
+[["Food","Conch salad, cracked conch and johnnycake."],["Daily life","The Friday or weekend fish fry."],["Festivals","Junkanoo parades on Boxing Day and New Year's Day."],["Good manners","Greet people when you walk into a room."]]],
+Barbados:["Bridgetown","Barbadian dollar","English","December to April",
+"Calm west coast beaches, east coast surf and rum.",
+[["Bridgetown and its Garrison","A World Heritage historic centre."],["Harrison's Cave","A tram ride through limestone caverns."],["Bathsheba","Big rocks and strong surf."],["Carlisle Bay","Snorkelling over shipwrecks."]],
+[["Food","Cou-cou and flying fish, and fish cakes."],["Daily life","Oistins fish fry on a Friday night."],["Festivals","Crop Over, ending in early August."],["Good manners","Leave camouflage at home. It's illegal to wear."]]],
+Cuba:["Havana","Cuban peso","Spanish","November to April",
+"Old Havana, live music and tobacco country.",
+[["Old Havana","Plazas, forts and faded grand buildings."],["Viñales","Limestone hills and tobacco farms."],["Trinidad","A well-kept colonial town."],["Varadero","A long white sand beach."]],
+[["Food","Ropa vieja, black beans and rice."],["Daily life","Evenings on Havana's Malecón sea wall."],["Festivals","Santiago de Cuba's carnival in July."],["Good manners","Ask before taking someone's photo."]]],
+"Curaçao":["Willemstad","Caribbean guilder","Papiamento, Dutch and English","January to September",
+"A bright waterfront city, small coves and easy diving.",
+[["Handelskade, Willemstad","The famous row of coloured waterfront houses."],["Queen Emma Bridge","A floating bridge that swings open for ships."],["Grote Knip","A bright blue cove in the west."],["Shete Boka National Park","Waves crashing into rocky inlets."]],
+[["Food","Stewed goat, keshi yena and funchi."],["Daily life","Lunch at Plasa Bieu, the old market hall."],["Festivals","Carnival, in the weeks before Ash Wednesday."],["Good manners","Say danki, thank you in Papiamento."]]],
+Dominica:["Roseau","East Caribbean dollar","English","December to April",
+"Rainforest, waterfalls and hot springs, with few big resorts.",
+[["Boiling Lake","A tough guided hike to a steaming lake."],["Trafalgar Falls","Twin waterfalls near Roseau."],["Champagne Reef","Snorkel through warm volcanic bubbles."],["Whale watching","Sperm whales live offshore all year."]],
+[["Food","Callaloo soup and fresh river-valley fruit."],["Daily life","Soaking in the sulphur springs at Wotten Waven."],["Festivals","Mas Domnik carnival before Ash Wednesday."],["Good manners","Leave camouflage at home. It's illegal to wear."]]],
+"Dominican Republic":["Santo Domingo","Dominican peso","Spanish","December to April",
+"Long beaches, high mountains and merengue.",
+[["Zona Colonial, Santo Domingo","The oldest European city in the Americas."],["Punta Cana","Palm beaches and large resorts."],["Samaná","Humpback whales from about January to March."],["Jarabacoa","Rafting and mountain waterfalls."]],
+[["Food","La bandera (rice, beans and meat) and mangú."],["Daily life","Baseball, dominoes and corner colmado shops."],["Festivals","Carnival parades every weekend in February."],["Good manners","Greet everyone when you join a group."]]],
+Grenada:["St. George's","East Caribbean dollar","English","December to April",
+"The Spice Isle, with nutmeg, cocoa and quiet beaches.",
+[["Grand Anse","Two miles of soft white sand."],["Underwater Sculpture Park","Snorkel or dive among statues."],["Grand Etang","A crater lake in the rainforest."],["Carriacou","A slower sister island with great beaches."]],
+[["Food","Oil down, a one-pot of breadfruit and coconut milk."],["Daily life","Buying spices at St. George's market."],["Festivals","Spicemas carnival in August."],["Good manners","Leave camouflage at home. It's illegal to wear."]]],
+Haiti:["Port-au-Prince","Haitian gourde","Haitian Creole and French","November to March",
+"The first Black republic, known for its art, music and history.",
+[["Citadelle Laferrière","A vast mountaintop fortress and World Heritage Site."],["Sans-Souci Palace","Royal ruins below the Citadelle."],["Jacmel","A southern port known for crafts."],["Bassin Bleu","Blue pools and waterfalls near Jacmel."]],
+[["Food","Griot (fried pork), pikliz and joumou soup."],["Daily life","Painted tap-tap buses and lively art."],["Festivals","Kanaval, before Ash Wednesday."],["Good manners","Greet people with bonjou or, after noon, bonswa."]],
+"Many governments, including the US, currently advise against all travel to Haiti."],
+Jamaica:["Kingston","Jamaican dollar","English, with Patois widely spoken","December to April",
+"Reggae, mountains, waterfalls and jerk smoke.",
+[["Dunn's River Falls","Climb the terraces near Ocho Rios."],["Blue Mountains","Coffee farms and a sunrise hike."],["Bob Marley Museum","The singer's former home in Kingston."],["Negril","Seven Mile Beach and cliffside sunsets."]],
+[["Food","Jerk chicken, ackee and saltfish, and patties."],["Daily life","Sound systems and roadside cook shops."],["Festivals","Reggae Sumfest in Montego Bay in July."],["Good manners","Leave camouflage at home. It's illegal to wear."]]],
+"St. Kitts and Nevis":["Basseterre","East Caribbean dollar","English","December to April",
+"Two green volcanic islands with a slow pace.",
+[["Brimstone Hill Fortress","A World Heritage fort with sea views."],["Scenic Railway","A tour on the old sugar train line."],["Nevis Peak","A steep guided climb through forest."],["Pinney's Beach","Nevis's long, easygoing beach."]],
+[["Food","Stewed saltfish, spicy plantains and coconut dumplings."],["Daily life","Beach bars on the Strip at Frigate Bay."],["Festivals","Sugar Mas, from December into January."],["Good manners","Cover up away from the beach."]]],
+"St. Lucia":["Castries","East Caribbean dollar","English, with Kwéyòl widely spoken","December to April",
+"Twin peaks, rainforest and a drive-in volcano.",
+[["The Pitons","Two peaks rising straight from the sea."],["Sulphur Springs","Mud baths beside a steaming crater."],["Pigeon Island","Fort ruins and easy walks."],["Marigot Bay","A sheltered, palm-lined harbour."]],
+[["Food","Green fig (banana) and saltfish."],["Daily life","The Friday night street party in Gros Islet."],["Festivals","Lucian Carnival in July."],["Good manners","Leave camouflage at home. It's illegal to wear."]]],
+"St. Vincent and the Grenadines":["Kingstown","East Caribbean dollar","English","December to April",
+"One volcanic main island and a chain of sailing islands.",
+[["Tobago Cays","Turtles and reefs in a marine park."],["La Soufrière","A guided hike up an active volcano."],["Bequia","Boatbuilding, small bays and good food."],["Kingstown Botanic Gardens","Among the oldest in the Americas."]],
+[["Food","Roasted breadfruit and fried jackfish."],["Daily life","Ferries linking the islands."],["Festivals","Vincy Mas, late June into early July."],["Good manners","Leave camouflage at home. It's illegal to wear."]]],
+"Trinidad and Tobago":["Port of Spain","Trinidad and Tobago dollar","English","January to May",
+"Carnival, steelpan and wildlife on two very different islands.",
+[["Queen's Park Savannah","Port of Spain's big green, ringed by grand houses."],["Caroni Swamp","Scarlet ibis flying in to roost at sunset."],["Maracas Bay","A mountain-backed beach with food stalls."],["Pigeon Point, Tobago","Calm water and the famous thatched jetty."]],
+[["Food","Doubles, roti, and bake and shark."],["Daily life","Liming, which means relaxing with friends."],["Festivals","Carnival, the Monday and Tuesday before Ash Wednesday."],["Good manners","Leave camouflage at home. It's illegal to wear."]],
+"Some governments, including the US, currently advise people to reconsider travel here because of crime."]};
+// Adventures, then backpacker, comfort and luxury notes
+const X={"Japan": [["Hike the Nakasendo trail", "Cycle the Shimanami Kaido", "Climb Mount Fuji in summer"], "Hostels, capsule hotels and overnight buses.", "Business hotels, rail passes where they pay off.", "A ryokan with private hot spring and kaiseki dinners."],
+"Italy": [["Walk the Cinque Terre paths", "Hike in the Dolomites", "Sea kayak in Sardinia"], "Hostels, regional trains and bakery lunches.", "Family-run guesthouses and fast trains.", "A Tuscan villa or an Amalfi cliff hotel."],
+"France": [["Hike around Mont Blanc", "Kayak the Verdon Gorge", "Cycle the Loire Valley"], "Hostels, campsites and picnic lunches.", "Small hotels and high-speed trains.", "A château stay and private wine tasting."],
+"Morocco": [["Trek to Mount Toubkal with a guide", "Surf at Taghazout", "Sleep in a desert camp"], "Hostels, shared taxis and buses.", "A riad guesthouse in the medina.", "A boutique riad and private desert camp."],
+"Kenya": [["Hike in Hell's Gate National Park", "Trek Mount Kenya with a guide", "Snorkel at Watamu"], "Hostels and shared group camping safaris.", "Tented camps and a small group safari.", "A private conservancy lodge with fly-in safari."],
+"Thailand": [["Rock climb at Railay", "Dive at Koh Tao", "Trek the northern hills"], "Hostels, night trains and street food.", "Boutique hotels and short flights.", "A private pool villa by the sea."],
+"Peru": [["Hike the Inca Trail (permit needed)", "Trek to Salkantay", "Sandboard at Huacachina"], "Hostels and long-distance buses.", "Guesthouses and scenic trains.", "The Belmond Hiram Bingham train and top lodges."],
+"Mexico": [["Snorkel off Cozumel", "Surf at Puerto Escondido", "Hike in the Copper Canyon"], "Hostels and intercity buses.", "A hacienda or boutique hotel.", "A beachfront resort and private cenote tour."],
+"Greece": [["Hike the Samariá Gorge in season", "Climb at Kalymnos", "Sail between islands"], "Hostels and deck-class ferries.", "Family hotels and fast ferries.", "A caldera-view suite and private sailing."],
+"Brazil": [["Hike in Chapada Diamantina", "Explore Lençóis Maranhenses", "Hang glide over Rio"], "Hostels and overnight buses.", "Pousadas (guesthouses) and domestic flights.", "A luxury jungle lodge or beach retreat."],
+"Spain": [["Walk the Camino de Santiago", "Hike in the Picos de Europa", "Surf on the north coast"], "Hostels, pilgrim albergues and buses.", "Small hotels and fast trains.", "A historic parador and private tours."],
+"Portugal": [["Hike the Rota Vicentina", "Surf at Ericeira", "Walk Madeira's levada trails"], "Hostels and intercity buses.", "Guesthouses and trains.", "A Douro wine estate stay."],
+"Vietnam": [["Ride the Ha Giang Loop with a licensed driver", "Trek around Sapa", "Explore caves in Phong Nha"], "Hostels and sleeper buses.", "Boutique hotels and short flights.", "A private bay cruise and resort stay."],
+"Indonesia": [["Hike Mount Rinjani with a guide", "Dive in Raja Ampat", "Surf in Lombok"], "Hostels, homestays and ferries.", "Boutique villas and domestic flights.", "A private liveaboard or cliff resort."],
+"Australia": [["Walk the Overland Track", "Dive on the reef", "Road trip the west coast"], "Hostels and campervans.", "Hotels and domestic flights.", "An island or outback lodge."],
+"New Zealand": [["Hike the Tongariro Alpine Crossing", "Bungy jump in Queenstown", "Walk the Milford Track"], "Hostels and campervans.", "Motels, lodges and a hire car.", "A private lodge and scenic flights."],
+"South Africa": [["Hike the Drakensberg", "Walk the Otter Trail", "Kayak with seals in Cape Town"], "Hostels and hop-on buses.", "Guesthouses and a hire car.", "A private game reserve lodge."],
+"Egypt": [["Snorkel at Marsa Alam", "Climb Mount Sinai with a guide", "Sail the Nile on a felucca"], "Hostels and night trains.", "Hotels and a Nile cruise.", "A luxury Nile boat and private guide."],
+"Colombia": [["Trek to the Lost City with a guide", "Paraglide near Bucaramanga", "Dive off Providencia"], "Hostels and long-distance buses.", "Boutique hotels and short flights.", "A restored coffee hacienda or island resort."]};
+Object.assign(X,{
+"St. Maarten":[[],"Guesthouses, shared minibuses and roadside barbecue.","Small hotels near Simpson Bay and a hire car.","A private villa with a pool and a yacht day trip."],
+"Antigua and Barbuda":[["Hike up to Shirley Heights","Kitesurf at Jabberwock Beach","Sail around the island"],"Guesthouses and local buses.","Small beach hotels and a hire car.","A private-bay resort or a yacht charter."],
+Aruba:[["Windsurf at Fisherman's Huts","Hike in Arikok National Park","Dive the Antilla shipwreck"],"Guesthouses in town and public buses.","Low-rise beach hotels and a hire car.","A beachfront suite and a sunset catamaran."],
+"The Bahamas":[["Kayak the Exuma Cays","Snorkel Thunderball Grotto","Dive the Andros barrier reef"],"Guesthouses, jitney buses and mail boats.","Small hotels and island ferries.","A private island stay with seaplane transfers."],
+Barbados:[["Surf the Soup Bowl at Bathsheba","Snorkel the wrecks in Carlisle Bay","Walk the rugged east coast"],"Guesthouses, local buses and rum shop lunches.","South coast hotels and a hire car.","A west coast villa or resort."],
+Cuba:[["Cycle through Viñales valley","Hike at Topes de Collantes","Dive the Bay of Pigs"],"Family-run casas particulares and shared taxis.","Boutique casas and private drivers.","A restored Havana mansion and private guide."],
+"Curaçao":[["Climb Christoffelberg early in the day","Dive the Mushroom Forest","Snorkel the sunken tugboat"],"Guesthouses, buses and snack truck dinners.","Boutique hotels in Willemstad and a hire car.","A beach resort and private boat to Klein Curaçao."],
+Dominica:[["Walk part of the Waitukubuli National Trail","Go canyoning with a guide","Dive at Scotts Head"],"Guesthouses and shared minibuses.","Rainforest cottages and a hire car.","A clifftop eco-resort and private guide."],
+"Dominican Republic":[["Climb Pico Duarte with a guide","Raft the Yaque del Norte","Kitesurf at Cabarete"],"Hostels and intercity buses.","Small hotels and domestic tours.","A beach resort with golf and a private boat."],
+Grenada:[["Hike to Seven Sisters Falls","Dive the Bianca C wreck","Go river tubing"],"Guesthouses and local minibuses.","Small hotels near Grand Anse and a hire car.","A boutique beach resort and private sailing."],
+Haiti:[["Climb to the Citadelle with a guide","Swim at Bassin Bleu","Hike in La Visite National Park"],"Simple guesthouses and local food.","Established hotels and a trusted driver.","The best hotels, with private guide and transport."],
+Jamaica:[["Hike to Blue Mountain Peak", "Raft the Rio Grande", "Snorkel at Montego Bay"], "Guesthouses and shared route taxis.", "Small hotels and private transfers.", "A villa with staff or a beach resort."],
+"St. Kitts and Nevis":[["Hike Mount Liamuiga with a guide","Climb Nevis Peak with a guide","Cycle around Nevis"],"Guesthouses, minibuses and the Nevis ferry.","Small hotels and a hire car.","A restored plantation inn or beach resort."],
+"St. Lucia":[["Climb Gros Piton with a guide","Walk the Tet Paul trail","Snorkel at Anse Chastanet"],"Guesthouses and local minibuses.","Small hotels and boat transfers.","A Piton-view suite with a private pool."],
+"St. Vincent and the Grenadines":[["Hike La Soufrière with a guide","Snorkel with turtles in the Tobago Cays","Sail between the islands"],"Guesthouses and inter-island ferries.","Small hotels on Bequia and day sails.","A private island resort or crewed yacht."],
+"Trinidad and Tobago":[["Walk to Argyle Falls in Tobago","Dive at Speyside","Watch nesting turtles with a local guide"],"Guesthouses, maxi taxis and street food.","Small hotels and the inter-island ferry.","A Tobago villa and private nature guide."]});
+Object.assign(D,CARIB);
+// Extra activities. Kinds: see = Explore, eat = Eat and drink, move = Get moving, join = Join in
+const MORE={
+"St. Maarten":[
+["see","Watch the planes at Maho Beach","Jets come in low over the sand. Stay clear of the fence and the jet blast."],
+["see","Wander Philipsburg","Front Street shops, the old courthouse and the Great Bay boardwalk."],
+["see","Climb up to Fort Louis","A short climb above Marigot, with views all the way round."],
+["see","Find Fort Amsterdam","Ruins of a 1631 Dutch fort between Great Bay and Little Bay."],
+["see","Hop over to Anguilla or St. Barths","Both are a boat ride away. Bring your passport."],
+["eat","Eat at a lolo in Grand Case","Ribs, grilled lobster and johnny cakes from open-air barbecue spots."],
+["eat","Tour a rum distillery","Topper's in Cole Bay pours tastings as you go."],
+["eat","Sip guavaberry","The island's own liqueur, made with a wild local berry."],
+["eat","Shop Marigot's morning market","Fruit, spices and crafts, with fresh fish on Wednesdays and Saturdays."],
+["move","Ride the Flying Dutchman","A very steep zip line down from Sentry Hill."],
+["move","Hike to Pic Paradis","The island's highest point, reached by a steep forest trail."],
+["move","Crew a racing yacht","Work the winches in a 12 Metre race off Simpson Bay, no experience needed."],
+["move","Snorkel at Pinel Island","Take the five-minute boat from Cul-de-Sac, or kayak across."],
+["move","Walk to the natural pool","A hot, rocky coastal hike from Guana Bay to Pointe Blanche. Go only in calm seas."],
+["move","Dive Man of War Shoal","A marine park with wrecks, reefs, turtles and rays."],
+["join","Dance through Carnival","Parades and music in Philipsburg from April into early May."],
+["join","Stroll Grand Case on a Tuesday","In late winter the street closes for crafts, food and bands."],
+["join","Cheer on the Heineken Regatta","Sailing by day and parties by night in early March."],
+["join","Spend a slow day at Mullet Bay","Clear water and shade, then sunset by the cliffs at Cupecoy."],
+["join","Hear live music by the water","Beach bars around Simpson Bay and Grand Case fill up after dark."]],
+"Antigua and Barbuda":[["eat","Try a roadside roti","Curried filling in soft flatbread, best eaten straight away."],["move","Snorkel Cades Reef","A long reef off Antigua's south-west coast."],["move","Wade with stingrays","Guided boat trips visit a shallow sandbar."],["join","Party at Shirley Heights on a Sunday","Steelpan, barbecue and the sunset."],["join","Watch Antigua Sailing Week","Yachts race off English Harbour in spring."]],
+Aruba:[["see","See the Casibari rock formations","Climb the giant boulders for a view across the island."],["eat","Eat fresh catch by the pier","Simple waterside kitchens fry fish to order."],["move","Snorkel at Mangel Halto","Mangroves and reef close to shore."],["move","Paddleboard at sunrise","The sea is often calmest early."],["join","See the Bon Bini Festival","Music and dance, held weekly in Oranjestad."]],
+"The Bahamas":[["see","Walk Nassau's Queen's Staircase","Steps cut by hand into solid limestone."],["eat","Watch conch salad being made","Chopped fresh with lime, onion and hot pepper."],["move","Fish the flats for bonefish","Local guides pole you through the shallows."],["move","Dive with a local crew","Walls, wrecks and blue holes across the islands."],["join","Learn about Junkanoo costumes","See the crêpe-paper craft behind the parades."]],
+Barbados:[["see","Visit St. Nicholas Abbey","A Jacobean plantation house that still makes rum."],["eat","Tour the Mount Gay distillery","One of the oldest rum makers in the world."],["eat","Order a cutter","Fish, ham or cheese in a salt bread roll."],["move","Swim with turtles","Boat trips run along the calm west coast."],["join","Catch a cricket match","Kensington Oval, or any village green."]],
+Cuba:[["see","Ride in a classic car","A slow lap of Havana in a 1950s convertible."],["eat","Have a daiquiri in Old Havana","Rum, lime and sugar, where the drink became famous."],["eat","Eat at a paladar","Small private restaurants, often in family homes."],["move","Take a salsa lesson","Then try it out the same night."],["join","Listen at a Casa de la Trova","Live traditional music in towns such as Santiago."]],
+"Curaçao":[["see","Tour the Hato Caves","Limestone chambers and old rock drawings."],["eat","Taste blue curaçao at the source","See how the orange liqueur is made at Landhuis Chobolobo."],["move","Swim at Playa Lagun","A small cove between cliffs, good for turtles."],["move","Kayak the Spanish Water","A sheltered bay on the south-east coast."],["join","Hunt for street art in Otrobanda","Murals fill the lanes across the bridge."]],
+Dominica:[["see","Float through Titou Gorge","Swim a narrow canyon to a hidden waterfall."],["see","Row up the Indian River","A quiet boat ride under huge tree roots."],["eat","Eat fresh bakes and saltfish","A filling local breakfast."],["move","Swim at Emerald Pool","A short forest walk to a green pool and falls."],["join","Visit the Kalinago Territory","Meet craftspeople from the island's Indigenous community."]],
+"Dominican Republic":[["see","Jump in at 27 Waterfalls","Slide and swim down the Damajagua falls with a guide."],["eat","Follow cacao from tree to bar","Farm visits end with a tasting."],["eat","Try mamajuana","Rum, red wine and honey steeped with bark and herbs."],["move","Surf at Playa Encuentro","A favourite break near Cabarete."],["join","Dance merengue and bachata","Both began here, and you'll hear them everywhere."]],
+Grenada:[["see","See Annandale Falls","An easy waterfall stop in the hills."],["eat","Tour a chocolate estate","See cocoa beans dried, roasted and turned into bars."],["eat","Taste rum at River Antoine","A distillery with a working water wheel."],["move","Join a Hash run or walk","A friendly weekly outing through the countryside."],["join","Go to Fish Friday in Gouyave","Street stalls cook the day's catch."]],
+Haiti:[["see","See the Iron Market","Port-au-Prince's landmark hall of food and crafts."],["eat","Drink Rhum Barbancourt","Haiti's best-known rum, made from cane juice."],["eat","Share soup joumou","Pumpkin soup eaten each 1 January to mark independence."],["move","Swim off the Côte des Arcadins","Beaches north of the capital."],["join","Hear rara and kompa","Street horns in the weeks before Easter, dance bands all year."]],
+Jamaica:[["see","Visit the Blue Hole near Ocho Rios","Pools and small falls to jump into with a guide."],["see","Drift through the Luminous Lagoon","Night boats near Falmouth stir up glowing water."],["eat","Eat jerk at Boston Bay","The Portland beach where jerk made its name."],["move","Swim at Frenchman's Cove","A cool river meets the sea."],["join","Go to a street dance in Kingston","Sound systems, new steps and a very late night."]],
+"St. Kitts and Nevis":[["see","Browse Caribelle Batik","Watch cloth being waxed and dyed at Romney Manor."],["eat","Order a goat water stew","A rich national favourite, served with bread."],["move","Snorkel around Shitten Bay","A sheltered spot usually reached by boat."],["move","Soak in the Bath hot springs","Simple warm pools near Charlestown, Nevis."],["join","Celebrate Culturama on Nevis","Music, food and parades around early August."]],
+"St. Lucia":[["see","Walk the Diamond Botanical Gardens","Bright flowers and a mineral-stained waterfall."],["eat","Make your own chocolate","Cocoa estates near Soufrière run hands-on classes."],["eat","Browse Castries Market","Spices, hot sauce and lunch stalls."],["move","Zip line through the rainforest","Several parks run canopy tours."],["join","Fish Friday in Anse La Raye","Grilled seafood and music in the street."]],
+"St. Vincent and the Grenadines":[["see","See Dark View Falls","Twin falls reached over a bamboo bridge."],["see","Meet turtles on Bequia","A small sanctuary raises hatchlings."],["eat","Eat lobster on the beach","In season, grilled in the Tobago Cays."],["move","Kitesurf off Union Island","Steady wind over a shallow lagoon."],["join","Watch model boats being made","A proud craft on Bequia."]],
+"Trinidad and Tobago":[["see","Visit Asa Wright Nature Centre","Hummingbirds and forest trails in the Northern Range."],["see","Walk on the Pitch Lake","The world's largest natural asphalt lake, with a guide."],["eat","Eat crab and dumplings in Tobago","A messy, much-loved beach lunch at Store Bay."],["move","Snorkel Buccoo Reef","Boats also stop at the shallow Nylon Pool."],["join","Hear a steelpan yard rehearse","Bands practise at night in the weeks before Carnival."]]};
+// Mixes a country's sights, food, adventures and everyday life into one list
+const KINDS={see:"Explore",eat:"Eat and drink",move:"Get moving",join:"Join in"};
+const WORDS={Food:["eat","Taste your way around"],"Daily life":["join","Slow down"],Festivals:["join","Catch a celebration"],Culture:["join","Soak up the culture"]};
+function activities(c){
+const by={see:[],eat:[],move:[],join:[]};
+for(const [t,d] of D[c][5])by.see.push([t,d]);
+for(const [t,d] of D[c][6])if(WORDS[t])by[WORDS[t][0]].push([WORDS[t][1],d]);
+for(const t of X[c][0])by.move.push([t,""]);
+for(const [k,t,d] of MORE[c]||[])by[k].push([t,d]);
+const out=[];
+for(let i=0;Object.values(by).some(a=>a[i]);i++)for(let j=0;j<4;j++){const k=Object.keys(by)[(i+j)%4];if(by[k][i])out.push([k,...by[k][i]])}
+return out;
+}
+// Artwork: every country gets a small scene, drawn from these shapes and coloured by the page's palette
+const palm=(x,y,h,f=1)=>`<g transform="translate(${x} ${y}) scale(${f*h/100} ${h/100})"><path d="M-4 0Q2-50 14-96l7 3Q10-48 8 0z" fill="var(--trunk)"/>${[[-66,-66,-34,-122],[-58,-112,-26,-134],[-14,-146,-14,-118],[52,-142,24,-140],[92,-104,62,-136],[74,-58,62,-114]].map(([a,b,c,d],i)=>`<path d="M18-96Q${c-7} ${d-9} ${a} ${b}Q${c+12} ${d+18} 18-96z" fill="var(--${i%2?"leaf":"leaf2"})"/>`).join("")}<circle cx="15" cy="-90" r="5" fill="var(--trunk)"/><circle cx="24" cy="-89" r="5" fill="var(--trunk)"/></g>`;
+const cloud=(x,y,s)=>`<path transform="translate(${x} ${y}) scale(${s})" d="M0 20Q-2 6 14 7 20-8 36-2 48-14 60 0 78-2 76 20z" fill="var(--cloud)"/>`;
+const plane=(x,y,s)=>`<g transform="translate(${x} ${y}) rotate(-5) scale(${s})"><path d="M172-6 214-66h26l-14 66z" fill="var(--hot)"/><path d="M98 4 150-26h22L128 6z" fill="var(--wing)"/><path d="M-26 6Q-18-20 22-22H190Q232-18 246-4 214 16 170 20H16Q-22 20-26 6z" fill="#fff"/><path d="M-26 6Q-10 12 30 12H226Q200 20 170 20H16Q-22 20-26 6z" fill="var(--wing)"/><path d="M-14-8Q-6-16 8-17v9z" fill="var(--ink)"/>${[...Array(13)].map((_,i)=>`<rect x="${28+i*12}" y="-12" width="6" height="8" rx="3" fill="var(--ink)"/>`).join("")}<path d="M84 8h46L188 54h-24z" fill="var(--wing)"/><path d="M84 8h46l6 5H92z" fill="#fff"/><rect x="92" y="22" width="38" height="17" rx="8" fill="var(--hot)"/><path d="M200-2h36l26 16h-18z" fill="var(--wing)"/><path d="M20 20v14M118 38v10M136 38v10" stroke="var(--ink)" stroke-width="4"/><circle cx="20" cy="37" r="5" fill="var(--ink)"/><circle cx="118" cy="50" r="6" fill="var(--ink)"/><circle cx="136" cy="50" r="6" fill="var(--ink)"/></g>`;
+const boat=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0-86V-8h-44Q-14-40 0-86z" fill="#fff"/><path d="M5-74Q38-40 44-8H5z" fill="var(--hot)"/><path d="M-50-3H54Q44 16 30 16H-32Q-46 12-50-3z" fill="var(--ink)"/></g>`;
+const sea=y=>`<rect y="${y}" width="300" height="${200-y}" fill="var(--sea1)"/><path d="M0 ${y+18}q38-8 75 0t75 0 75 0 75 0V200H0z" fill="var(--sea2)"/>`;
+const sand='<path d="M0 176Q90 146 300 168V200H0z" fill="var(--foam)"/><path d="M0 182Q90 153 300 175V200H0z" fill="var(--sand)"/>';
+const hills='<path d="M0 132Q44 76 96 108 146 52 204 104 250 78 300 118V200H0z" fill="var(--far)"/><path d="M0 156Q70 108 140 146 220 112 300 150V200H0z" fill="var(--land)"/>';
+const house=(x,w,h,c)=>`<path d="M${x} 158V${158-h}h${w*.2}l${w*.3}-${w*.42} ${w*.3} ${w*.42}h${w*.2}V158z" fill="${c}"/>${[0,1].map(i=>[0,1].map(j=>`<rect x="${x+w*(.2+i*.38)}" y="${166-h+j*28}" width="${w*.22}" height="17" fill="#fff"/>`).join("")).join("")}`;
+const SCENES={
+beach:()=>sea(112)+sand+palm(226,184,118)+palm(262,190,84,-1),
+sail:()=>`<path d="M0 118Q46 84 96 112 128 96 156 118z" fill="var(--far)"/>`+sea(114)+boat(196,150,1)+sand,
+plane:()=>sea(116)+sand+plane(62,66,.62)+palm(268,192,88,-1),
+peaks:()=>`<path d="M34 134Q72 104 96 34 112 24 122 46 146 104 172 134z" fill="var(--land)"/><path d="M104 28Q118 26 122 46 146 104 172 134H118Q126 70 104 28z" fill="var(--land2)"/><path d="M150 134Q186 108 206 62 218 52 228 70 246 108 278 134z" fill="var(--far)"/>`+sea(130)+boat(236,164,.5)+palm(30,204,92),
+volcano:()=>`<path d="M150 58q-18-18 2-30 -8-20 18-22 26-2 22 18 18 14-4 28z" fill="var(--cloud)"/><path d="M16 160Q104 128 140 58h38Q212 128 292 160z" fill="var(--far)"/><path d="M160 58h18Q212 128 292 160H190Q190 100 160 58z" fill="var(--land2)"/><path d="M0 164Q70 128 140 156 220 126 300 158V200H0z" fill="var(--land)"/>`+palm(52,196,74)+palm(250,200,86,-1),
+town:()=>house(18,50,74,"var(--hot)")+house(68,46,58,"var(--sun)")+house(114,56,84,"var(--sea2)")+house(170,48,64,"var(--leaf)")+house(218,62,78,"var(--far)")+sea(158),
+fort:()=>hills+`<path d="M92 118V76h12v8h12v-8h12v8h12v-8h12v8h12v-8h12v42z" fill="var(--stone)"/><path d="M176 122V52h10v9h10v-9h10v9h10v-9h10v70z" fill="var(--stone)"/><path d="M204 122V61h12v-9h10v70z" fill="var(--stone2)"/><path d="M200 52V24l26 9-26 9" fill="var(--hot)"/><path d="M128 118v-16q8-12 16 0v16z" fill="var(--ink)"/>`+palm(40,196,84),
+hills:()=>hills+`<path d="M150 200q-10-30 2-58h26q-6 28 10 58z" fill="var(--foam)"/>`+palm(56,200,112)+palm(276,202,86,-1),
+ibis:()=>hills+sea(158)+[[90,62,1],[150,44,.8],[206,72,1.15]].map(([x,y,s])=>`<path transform="translate(${x} ${y}) scale(${s})" d="M-34-12Q-14-18 0 0 14-20 36-14 16-6 8 8L0 12-22 16-6 4Q-14-8-34-12z" fill="var(--hot)"/>`).join(""),
+fuji:()=>`<path d="M10 152Q96 112 132 52h36Q204 112 290 152z" fill="var(--far)"/><path d="M132 52h36l20 32-16-6-12 14-12-14-14 12-20-8z" fill="#fff"/>`+sea(150)+`<g fill="var(--hot)"><path d="M84 92q66 14 132 0v13q-66 10-132 0zM98 118h104v9H98zM106 102h11l-4 80h-12zM183 102h11l5 80h-12z"/></g>`,
+ruins:()=>hills+`<path d="M66 164h168v10H58zM150 46l92 32H58z" fill="var(--stone)"/><path d="M62 78h176v12H62z" fill="var(--stone2)"/>${[0,1,2,3,4].map(i=>`<path d="M${72+i*35} 90h17v74h-17z" fill="var(--stone)"/><path d="M${83+i*35} 90h6v74h-6z" fill="var(--stone2)"/>`).join("")}`,
+domes:()=>sea(120)+`<path d="M0 200V128h44v-26h56v20h40v-30h64v46h96v62z" fill="#fff"/><path d="M100 122h18v78h-18zM204 138h20v62h-20z" fill="var(--wing)"/><path d="M142 92a30 30 0 0 1 60 0zM50 102a22 22 0 0 1 44 0z" fill="var(--sea2)"/><path d="M170 62v-14m-6 5h12" stroke="var(--sea2)" stroke-width="3"/><path d="M160 200v-46q12-16 24 0v46z" fill="var(--hot)"/>`,
+eiffel:()=>`<path d="M0 156Q80 130 150 150T300 146V200H0z" fill="var(--land)"/><path d="M147 18h6l5 58 14 50 26 48h-22Q166 146 150 146T124 174h-22l26-48 14-50z" fill="var(--ink)"/><path d="M136 76h28v7h-28zM122 122h56v8h-56z" fill="var(--hot)"/>`,
+dunes:()=>`<path d="M0 138Q80 84 156 128 226 92 300 124V200H0z" fill="var(--sand)"/><path d="M96 111Q130 112 156 128 120 146 84 200H0V160Q60 132 96 111z" fill="var(--stone2)"/><path d="M0 178Q120 134 300 168V200H0z" fill="var(--hot)"/>${palm(238,176,86)}`,
+savanna:()=>`<path d="M40 140Q110 116 134 82h40Q206 120 280 140z" fill="var(--far)"/><path d="M134 82h40l12 14-20-3-14 9-14-9-14 4z" fill="#fff"/><path d="M0 140Q150 126 300 140V200H0z" fill="var(--sand)"/><path d="M218 178q4-40-4-66l-24-20h10l18 14 4-18h8l0 20 22-16h9l-28 26q-6 28 2 60z" fill="var(--trunk)"/><path d="M158 94q8-26 42-24 22-18 50 0 32-2 38 24z" fill="var(--leaf2)"/>`,
+temple:()=>hills+`<path d="M150 20l7 52 22 22 14 42h-86l14-42 22-22z" fill="var(--sun)"/><path d="M150 20l7 52 22 22 14 42h-36z" fill="var(--sand)"/><path d="M92 136h116v12H92zM78 148h144v14H78z" fill="var(--hot)"/><path d="M84 162h132v24H84z" fill="var(--stone)"/>`+palm(38,200,88)+palm(266,200,78,-1),
+inca:()=>`<path d="M84 150Q150 116 176 32 192 20 202 44 226 116 290 150z" fill="var(--far)"/><path d="M186 26Q198 26 202 44 226 116 290 150H214Q214 80 186 26z" fill="var(--land2)"/>${[0,1,2,3].map(i=>`<path d="M0 ${134+i*17}h${130+i*50}l12 17H0z" fill="var(--${i%2?"land":"leaf"})"/>`).join("")}<path d="M22 134v-24l15-13 15 13v24zM64 134v-20l13-12 13 12v20z" fill="var(--stone)"/>`,
+pyramid:()=>`<path d="M0 156H300V200H0z" fill="var(--leaf)"/>${[0,1,2,3,4].map(i=>`<path d="M${52+i*18} ${166-i*22}h${196-i*36}l-9-22h-${178-i*36}z" fill="var(--${i%2?"stone2":"stone"})"/>`).join("")}<path d="M132 56V34h36v22z" fill="var(--stone)"/><path d="M138 166l6-110h12l6 110z" fill="var(--sand)"/>`+palm(28,196,76),
+towers:()=>hills+[[92,60],[124,24],[158,24],[190,60]].map(([x,y])=>`<path d="M${x-13} 178Q${x-14} ${y+50} ${x} ${y}q14 50 13 ${178-y}z" fill="var(--stone)"/><path d="M${x} ${y}q14 50 13 ${178-y}h-9z" fill="var(--stone2)"/><circle cx="${x}" cy="${y}" r="6" fill="var(--hot)"/><path d="M${x-3} ${y+44}v20M${x-3} ${y+74}v20" stroke="var(--ink)" stroke-width="4"/>`).join("")+'<path d="M74 142h136v44H74z" fill="var(--stone)"/><path d="M126 186v-22q16-22 32 0v22z" fill="var(--ink)"/>',
+tram:()=>house(4,56,96,"var(--hot)")+house(62,50,76,"var(--sea2)")+house(190,52,88,"var(--leaf)")+house(244,56,70,"var(--far)")+`<path d="M0 158 300 148V200H0z" fill="var(--stone2)"/><path d="M98 96h112q10 0 10 12v62H88v-62q0-12 10-12z" fill="var(--sun)"/><path d="M94 142h120v12H94zM102 86h104v10H102z" fill="#fff"/>${[0,1,2,3].map(i=>`<rect x="${98+i*29}" y="106" width="22" height="26" rx="3" fill="var(--ink)"/>`).join("")}<circle cx="116" cy="172" r="10" fill="var(--ink)"/><circle cx="192" cy="172" r="10" fill="var(--ink)"/>`,
+bay:()=>'<path d="M24 134Q28 60 50 56 74 56 82 134zM226 134Q232 74 250 70 272 72 280 134z" fill="var(--far)"/>'+sea(126)+'<path d="M96 152Q98 44 126 36 156 36 164 152zM180 160Q184 88 204 82 228 84 234 160z" fill="var(--land)"/><path d="M126 36Q156 36 164 152H140Q146 80 126 36zM204 82Q228 84 234 160H214Q218 110 204 82z" fill="var(--land2)"/><path d="M34 172h64q-6 16-18 16H50q-12-2-16-16z" fill="var(--ink)"/><path d="M50 168V118q26 6 34 50z" fill="var(--hot)"/>',
+opera:()=>sea(128)+'<path d="M20 128Q150 24 280 128" fill="none" stroke="var(--ink)" stroke-width="6"/><path d="M36 128Q150 70 264 128" fill="none" stroke="var(--ink)" stroke-width="4"/><path d="M60 150h180v18H60z" fill="var(--stone2)"/><path d="M72 150Q74 100 112 84q14 34 4 66zM112 150Q116 84 164 62q16 46 2 88zM162 150Q166 98 204 82q14 36 2 68zM204 150q4-32 28-42 8 22 0 42z" fill="#fff"/><path d="M112 84q14 34 4 66h-14q18-34 10-66zM164 62q16 46 2 88h-16q24-46 14-88zM204 82q14 36 2 68h-14q20-36 12-68z" fill="var(--wing)"/>',
+fiord:()=>'<path d="M0 150V56Q30 40 48 70 76 90 104 150z" fill="var(--far)"/><path d="M96 150Q130 100 152 36 164 22 178 42 200 104 240 150z" fill="var(--land)"/><path d="M166 28Q174 32 178 42 200 104 240 150H190Q190 80 166 28z" fill="var(--land2)"/><path d="M152 36Q164 22 178 42l8 24-14-6-8 10-10-10-10 4z" fill="#fff"/><path d="M214 150Q236 84 262 66 286 58 300 66V150z" fill="var(--leaf)"/><path d="M262 70h7l6 80h-14z" fill="#fff"/>'+sea(148),
+table:()=>'<path d="M0 142Q36 126 54 78L66 60H232L248 82Q262 124 300 142z" fill="var(--far)"/><path d="M190 60h42l16 22q14 42 52 60H214Q214 100 190 60z" fill="var(--land2)"/><path d="M70 60q8-14 30-10 14-12 34-2 18-10 36 0 24-8 44 6l14 6z" fill="var(--cloud)"/>'+house(30,34,34,"var(--hot)")+house(66,34,28,"var(--sun)")+house(102,34,38,"var(--leaf)")+sea(156),
+giza:()=>'<path d="M0 142Q120 126 300 142V200H0z" fill="var(--sand)"/><path d="M34 158 110 48 186 158z" fill="var(--stone)"/><path d="M110 48 186 158h-54z" fill="var(--stone2)"/><path d="M158 162 214 86 270 162z" fill="var(--stone)"/><path d="M214 86 270 162h-40z" fill="var(--stone2)"/><path d="M0 178Q120 158 300 180V200H0z" fill="var(--sea1)"/>'+palm(34,196,64)+palm(276,196,70,-1),
+batik:()=>'<path d="M150 134Q196 110 220 60h26Q266 112 300 128V150H130z" fill="var(--far)"/>'+hills+'<path d="M104 190V96l-34 14v80zM124 190V96l34 14v80z" fill="var(--stone)"/><path d="M104 96v94H92v-90zM124 96l10 4v90h-10z" fill="var(--stone2)"/><path d="M70 110l8-16 10 8 4-18 12 12zM158 110l-8-16-10 8-4-18-12 12z" fill="var(--hot)"/>'+palm(236,200,96,-1),
+wax:()=>hills+palm(70,190,140)+palm(140,176,112)+palm(236,200,160,-1)+'<path d="M96 200V172h44v28z" fill="#fff"/><path d="M88 174l30-20 30 20z" fill="var(--hot)"/>',
+rio:()=>`<path d="M10 140Q60 118 86 60 100 44 116 66 134 116 176 140z" fill="var(--land)"/><path d="M99 52V30m-13 5h26" stroke="#fff" stroke-width="5"/><path d="M166 140Q180 86 210 76 246 78 258 140z" fill="var(--far)"/>`+sea(136)+sand+palm(270,196,96,-1)};
+const ART={"St. Maarten":"plane","Antigua and Barbuda":"sail",Aruba:"beach","The Bahamas":"beach",Barbados:"beach",Cuba:"town","Curaçao":"town",Dominica:"volcano","Dominican Republic":"beach",Grenada:"sail",Haiti:"fort",Jamaica:"hills","St. Kitts and Nevis":"fort","St. Lucia":"peaks","St. Vincent and the Grenadines":"sail","Trinidad and Tobago":"ibis",Japan:"fuji",Italy:"ruins",France:"eiffel",Morocco:"dunes",Kenya:"savanna",Thailand:"temple",Peru:"inca",Mexico:"pyramid",Greece:"domes",Brazil:"rio",Spain:"towers",Portugal:"tram",Vietnam:"bay",Indonesia:"batik",Australia:"opera","New Zealand":"fiord","South Africa":"table",Egypt:"giza",Colombia:"wax"};
+const art=(c,sky)=>{const k=sky??Object.keys(ART).indexOf(c)%4;return `<svg class="art k${k}" viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="200" fill="var(--sky)"/><circle cx="${k%2?70:216}" cy="58" r="30" fill="var(--sun)"/>${k==2?"":cloud(k%2?170:26,34,.9)}${SCENES[ART[c]]()}</svg>`};
+// Rough US dollars per person per day, without flights: backpacker, comfort, luxury
+const COST={"St. Maarten":[130,310,600],"Antigua and Barbuda":[130,300,650],Aruba:[115,240,520],"The Bahamas":[150,310,800],Barbados:[100,230,450],Cuba:[60,155,290],"Curaçao":[100,200,420],Dominica:[90,170,350],"Dominican Republic":[75,140,300],Grenada:[100,200,450],Haiti:[70,150,300],Jamaica:[80,160,380],"St. Kitts and Nevis":[110,270,600],"St. Lucia":[95,250,650],"St. Vincent and the Grenadines":[100,220,600],"Trinidad and Tobago":[75,160,330],
+Australia:[85,175,325],Brazil:[45,110,350],Colombia:[40,75,155],Egypt:[35,75,145],France:[85,160,285],Greece:[60,110,200],Indonesia:[35,75,165],Italy:[90,225,570],Japan:[60,150,385],Kenya:[90,245,555],Mexico:[45,90,180],Morocco:[40,95,185],"New Zealand":[95,190,345],Peru:[40,75,145],Portugal:[65,115,210],"South Africa":[40,110,350],Spain:[80,170,350],Thailand:[40,85,185],Vietnam:[30,70,150]};
+const TIERS=["Backpacker","Comfort","Luxury"],SPLIT=[["Stay",.48],["Eat",.26],["Get around",.1],["Things to do",.16]];
+// Trip builder: picks, dollar estimate, a voyage to play through, and passport stamps
+const usd=n=>"$"+Math.round(n).toLocaleString("en-US");
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const trips=load("trips",{}),stamps=load("stamps",[]);
+let tier=1,stop=0,timer=0;
+const picks=()=>{if(!Array.isArray(trips[cur]))trips[cur]=activities(cur).slice(0,4).map(a=>a[1]);return trips[cur]};
+const num=(id,lo,hi)=>Math.min(hi,Math.max(lo,Math.round(+$(id).value)||lo));
+const chosen=()=>activities(cur).filter(a=>picks().includes(a[1]));
+const total=()=>COST[cur][tier]*num("nights",1,30)*num("people",1,12);
+const dayOf=(i,n)=>Math.floor(i*(num("nights",1,30)+1)/n)+1;
+function toggle(t){const p=picks(),i=p.indexOf(t);i<0?p.push(t):p.splice(i,1);save("trips",trips);trip()}
+function dates(){
+if(!$("date").value)return"Any time you like";
+const a=new Date($("date").value+"T12:00"),b=new Date(a);b.setDate(b.getDate()+num("nights",1,30));
+const f=d=>d.toLocaleDateString("en-US",{month:"short",day:"numeric"});
+return f(a)+" to "+f(b)+", "+b.getFullYear();
+}
+function trip(){
+const list=chosen(),n=num("nights",1,30),p=num("people",1,12),sum=total(),plus=tier===2?"+":"";
+for(const li of document.querySelectorAll(".acts li")){const b=li.querySelector("button"),on=picks().includes(li.dataset.t);b.setAttribute("aria-pressed",on);b.textContent=on?"In my trip":"Add to my trip"}
+$("bar").textContent=`Your trip: ${list.length} ${list.length===1?"thing":"things"} to do, about ${usd(sum)}${plus}`;
+$("tiers").innerHTML=TIERS.map((t,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===tier}"><b>${t}</b><strong>${usd(COST[cur][i])}${i===2?"+":""}</strong><span>a day each</span><span class="how">${X[cur][i+1]}</span></button>`).join("");
+for(const b of $("tiers").children)b.onclick=()=>{const i=+b.dataset.i;tier=i;trip();$("tiers").children[i].focus()};
+$("nightsv").textContent=n+(n===1?" night":" nights");$("peoplev").textContent=p+(p===1?" traveller":" travellers");
+$("pname").textContent=$("name").value.trim()||"Island explorer";$("pdest").textContent=cur;$("pdate").textContent=dates();
+$("pwho").textContent=`${$("nightsv").textContent}, ${$("peoplev").textContent}`;
+$("psum").textContent="about "+usd(sum)+plus;$("peach").textContent=`${usd(sum/p)}${plus} each, ${TIERS[tier].toLowerCase()} style`;
+$("split").innerHTML=SPLIT.map(([k,s])=>`<div><span>${k}</span><i><u style="width:${s*200}%"></u></i><b>${usd(sum*s)}</b></div>`).join("");
+$("stampit").textContent=stamps.includes(cur)?"Passport stamped":"Stamp my passport";
+stop=Math.min(stop,Math.max(0,list.length-1));voyage();
+}
+function voyage(){
+const list=chosen(),a=list[stop];
+$("scene").innerHTML=art(cur,stop%4);
+$("vday").textContent=a?"Day "+dayOf(stop,list.length):"An empty map";
+$("vwhat").textContent=a?a[1]:"Pick something to do above, or tap Surprise me.";
+$("vmore").textContent=a?a[2]:"";
+$("ship").style.left=(list.length>1?stop/(list.length-1)*100:0)+"%";
+$("dots").innerHTML=list.map((x,i)=>`<button type="button" aria-label="Stop ${i+1}: ${x[1]}" ${i===stop?'aria-current="step"':""} style="left:${list.length>1?i/(list.length-1)*100:0}%"></button>`).join("");
+[...$("dots").children].forEach((b,i)=>b.onclick=()=>{halt();stop=i;voyage()});
+$("back").disabled=stop<=0;$("next").disabled=stop>=list.length-1;
+$("play").disabled=list.length<2;$("play").textContent=timer?"Pause":"Set sail";
+}
+function halt(){clearInterval(timer);timer=0}
+function step(d){stop=Math.max(0,Math.min(chosen().length-1,stop+d));voyage()}
+function passport(fresh){
+$("count").textContent=stamps.length?`${stamps.length} of ${Object.keys(D).length} countries stamped`:"No stamps yet. Build a trip and stamp your first page.";
+$("stamps").innerHTML=stamps.map((c,i)=>`<li class="s${i%4}${c===fresh?" fresh":""}">${art(c)}<b>${c}</b></li>`).join("");
+}
 const $=id=>document.getElementById(id);
-let cur="Japan";
+let cur="St. Maarten";
 try{const s=localStorage.getItem("c");if(D[s])cur=s}catch(e){}
-const list=a=>"<ul>"+a.map(x=>`<li><b>${x[0]}</b>${x[1]}</li>`).join("")+"</ul>";
+function filter(k){
+for(const b of document.querySelectorAll(".chips button"))b.setAttribute("aria-pressed",b.dataset.k===k);
+for(const li of document.querySelectorAll(".acts li"))li.hidden=!!k&&!li.classList.contains(k);
+}
 function show(c){
-cur=c;const [cap,money,lang,when,line,see,local]=D[c];
-$("guide").innerHTML=`<div class="head"><h2>${c}</h2><p>${line}</p><div class="facts soft"><span>Capital: ${cap}</span><span>Money: ${money}</span><span>Language: ${lang}</span><span>Best time: ${when}</span></div></div><div class="sides"><div class="side"><h3>For visitors</h3>${list(see)}</div><div class="side local"><h3>Like a local</h3>${list(local)}</div></div>`;
-for(const b of $("picks").children)b.setAttribute("aria-pressed",b.textContent===c);
-$("planh").textContent="Plan your trip to "+c;
-$("ticket").hidden=true;
+cur=c;const [cap,money,lang,when,line,,local,warn]=D[c];
+$("guide").innerHTML=`<div class="lead"><div class="pic">${art(c)}</div><div><h2>${c}</h2><p class="line">${line}</p><dl><div><dt>Capital</dt><dd>${cap}</dd></div><div><dt>Best time</dt><dd>${when}</dd></div><div><dt>Money</dt><dd>${money}</dd></div><div><dt>Language</dt><dd>${lang}</dd></div></dl>${warn?`<p class="warn"><b>Before you go:</b> ${warn} Check your government's latest travel advice.</p>`:""}</div></div><div class="do"><h3>Things to do in ${c}</h3><div class="chips" role="group" aria-label="Filter activities"><button type="button" data-k="">Everything</button>${Object.entries(KINDS).map(([k,t])=>`<button type="button" data-k="${k}">${t}</button>`).join("")}</div><ul class="acts">${activities(c).map(([k,t,d])=>`<li class="${k}" data-t="${t}"><small>${KINDS[k]}</small><b>${t}</b><p>${d}</p><button type="button">Add to my trip</button></li>`).join("")}</ul><p class="tip"><b>Good to know:</b> ${local.find(x=>x[0]==="Good manners")[1]}</p><a class="go bar" id="bar" href="#planh"></a></div>`;
+for(const b of document.querySelectorAll(".chips button"))b.onclick=()=>filter(b.dataset.k);
+filter("");
+for(const li of document.querySelectorAll(".acts li"))li.querySelector("button").onclick=()=>toggle(li.dataset.t);
+for(const b of document.querySelectorAll(".picks button"))b.setAttribute("aria-pressed",b.textContent===c);
+$("planh").textContent="Build your trip to "+c;
+$("card").hidden=true;
+halt();stop=0;trip();
 try{localStorage.setItem("c",c)}catch(e){}
 }
-for(const c of Object.keys(D)){const b=document.createElement("button");b.type="button";b.textContent=c;b.onclick=()=>show(c);$("picks").append(b)}
+for(const c of [...Object.keys(CARIB),...Object.keys(D).filter(c=>!(c in CARIB)).sort()]){const b=document.createElement("button");b.type="button";b.innerHTML=art(c)+`<span>${c}</span>`;b.onclick=()=>{show(c);$("guide").scrollIntoView()};$(c in CARIB?"carib":"picks").append(b)}
 const n=new Date();$("date").min=new Date(n-n.getTimezoneOffset()*6e4).toISOString().slice(0,10);
-$("form").onsubmit=e=>{
+for(const id of ["name","date","nights","people"])$(id).oninput=trip;
+$("back").onclick=()=>{halt();step(-1)};$("next").onclick=()=>{halt();step(1)};
+$("play").onclick=()=>{
+if(timer){halt();return voyage()}
+if(stop>=chosen().length-1)stop=0;
+timer=setInterval(()=>{if(stop>=chosen().length-1)halt();else stop++;voyage()},2800);voyage();
+};
+$("surprise").onclick=()=>{
+const all=activities(cur).map(a=>a[1]).sort(()=>Math.random()-.5);
+trips[cur]=all.slice(0,Math.min(all.length,Math.max(3,num("nights",1,30))));save("trips",trips);halt();stop=0;trip();
+};
+$("stampit").onclick=()=>{if(!stamps.includes(cur)){stamps.push(cur);save("stamps",stamps);passport(cur);trip()}$("stamps").scrollIntoView({block:"center"})};
+$("copy").onclick=async()=>{
+const l=chosen(),t=`My trip to ${cur}\n${dates()}, ${$("pwho").textContent}\nBudget: ${$("psum").textContent} (${$("peach").textContent}), without flights\n\n`+l.map((a,i)=>`Day ${dayOf(i,l.length)}: ${a[1]}`).join("\n");
+try{await navigator.clipboard.writeText(t);$("copy").textContent="Copied"}catch(e){$("copy").textContent="Copying isn't allowed here"}
+setTimeout(()=>$("copy").textContent="Copy my trip",2200);
+};
+passport();
+$("buddy").onsubmit=e=>{
 e.preventDefault();
 const v=id=>$(id).value.trim();
-$("ticket").textContent=`Trip request preview (not sent)\n\nDestination: ${cur}\nName: ${v("name")}\nLeaving: ${v("date")}\nNights: ${v("nights")}\nTravellers: ${v("people")}\nStyle: ${v("style")}${v("notes")?"\nNotes: "+v("notes"):""}`;
-$("ticket").hidden=false;$("ticket").scrollIntoView({block:"nearest"});
+$("card").textContent=`Looking for travel friends\n\nI'm ${v("bname")}, heading to ${cur} around ${v("bwhen")}.\nI enjoy: ${v("binterest")}.`;
+$("card").hidden=false;$("card").scrollIntoView({block:"nearest"});
 };
 show(cur);
 </script>
