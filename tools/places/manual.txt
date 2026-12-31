@@ -105,3 +105,5 @@ Nice|Cours Saleya|43.695,7.276
 Malé|Fish Market|4.178,73.508
 Cabarete|Playa Sosúa|19.759,-70.519
 El Calafate|Perito Moreno|-50.469,-73.030
+Jacmel|Bassin Bleu|18.285,-72.567
+Jacmel|Raymond les Bains|18.207,-72.470

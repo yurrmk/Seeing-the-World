@@ -1,0 +1,39 @@
+name: Tests
+on:
+  push: { branches: [main, develop] }
+  pull_request:
+permissions: { contents: read }
+concurrency: { group: "tests-${{ github.ref }}", cancel-in-progress: true }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:17
+        env: { POSTGRES_PASSWORD: test, POSTGRES_DB: farway_test }
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: No private files in the repository
+        run: |
+          if git ls-files | grep -E '(^|/)\.env($|\.)|\.stwb$' | grep -v '^\.env\.example$'; then echo "Remove these files"; exit 1; fi
+      - name: Check every script reads correctly
+        run: for f in js/*.js server/admin/*.js; do node --check "$f"; done
+      - run: npm audit --omit=dev --audit-level=high
+      - run: npm test
+        env: { TEST_DATABASE_URL: "postgres://postgres:test@localhost:5432/farway_test" }
+  deploy:
+    needs: test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Tell the host to publish this version
+        env: { HOOK: "${{ secrets.DEPLOY_HOOK_URL }}" }
+        run: |
+          if [ -z "$HOOK" ]; then echo "No DEPLOY_HOOK_URL secret, so nothing was deployed from here."; exit 0; fi
+          curl --fail --silent --show-error --output /dev/null -X POST "$HOOK"

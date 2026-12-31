@@ -9,7 +9,8 @@
   "scripts": {
     "start": "node server/index.js",
     "dev": "node --watch --env-file-if-exists=.env server/index.js",
-    "test": "node --test --test-concurrency=1 --test-force-exit \"server/test/*.test.js\"",
+    "test": "node --test test/plan.test.js && node --test --test-concurrency=1 --test-force-exit \"server/test/*.test.js\"",
+    "test:planner": "node --test test/plan.test.js",
     "admin:create": "node --env-file-if-exists=.env server/cli.js create-admin",
     "backup": "node --env-file-if-exists=.env server/cli.js backup",
     "backup:list": "node --env-file-if-exists=.env server/cli.js list",

@@ -33,7 +33,7 @@ router.get("/dashboard", can("dashboard"), async (req, res) => {
     const pl = await L.profitAndLoss(from, to), books = await L.checkBooks();
     out.money = { revenue: pl.totalRevenue, costs: pl.totalCosts, expenses: pl.totalExpenses, net: pl.netProfit, gross: pl.grossProfit };
     out.booksOk = books.ok; out.monthly = await L.monthly(+to.slice(0, 4));
-    out.recent = await db.all("select j.id,j.entry_date,j.memo,(select sum(debit)::bigint from journal_lines where journal_id=j.id) amount from journals j order by j.id desc limit 8");
+    out.recent = await db.all("select j.id,j.entry_date,j.memo,(select max(debit) from journal_lines where journal_id=j.id) amount from journals j order by j.id desc limit 8");
   }
   res.json(out);
 });
