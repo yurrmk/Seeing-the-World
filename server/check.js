@@ -17,7 +17,7 @@ const itinerary = z.object({ from: line(80), style: line(20), stops: z.array(z.o
 export const rules = {
   register: z.object({ name: line(80), email, password, home_city: orNull(line(80)) }),
   login: z.object({ email, password: z.string().min(1).max(200) }),
-  email: z.object({ email }), token: z.object({ token: z.string().min(20).max(100) }), reset: z.object({ token: z.string().min(20).max(100), password }),
+  email: z.object({ email }), verify: z.object({ token: z.string().min(20).max(100), password: z.string().min(1).max(200) }), reset: z.object({ token: z.string().min(20).max(100), password }),
   profile: z.object({ name: line(80), home_city: orNull(line(80)), currency: z.string().regex(/^[A-Z]{3}$/) }),
   password: z.object({ current: z.string().max(200), password }),
   itineraries: z.object({ trips: z.array(trip).max(100) }),

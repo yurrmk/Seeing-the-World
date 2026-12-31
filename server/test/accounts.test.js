@@ -10,8 +10,10 @@ test("a customer can register, confirm their email and sign in", async () => {
   assert.equal((await b.post("/register", me)).status, 200); await sendQueued();
   assert.equal((await b.post("/login", me)).status, 403, "not before confirming");
   const token = linkIn("dana@example.com", "verify");
-  assert.equal((await b.post("/verify", { token })).status, 200);
-  assert.equal((await b.post("/verify", { token })).status, 400, "a link works once");
+  assert.equal((await b.post("/verify", { token, password: "a stranger's guess" })).status, 400, "the link alone isn't enough");
+  assert.equal((await b.post("/verify", { token, password: me.password })).status, 200);
+  assert.equal((await b.get("/me")).data.user.email, me.email, "signed in at once");
+  assert.equal((await b.post("/verify", { token, password: me.password })).status, 400, "a link works once");
   assert.equal((await b.post("/login", me)).status, 200);
   assert.equal((await b.get("/me")).data.user.name, "Dana Reyes");
   assert.equal((await db.one("select password_hash h from users where email='dana@example.com'")).h.includes("a long password"), false);

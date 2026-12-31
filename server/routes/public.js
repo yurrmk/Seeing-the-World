@@ -34,13 +34,18 @@ router.post("/register", slow(10, 60), async (req, res) => {
   });
   res.json({ ok: true });
 });
-router.post("/verify", slow(30, 60), async (req, res) => {
-  const { token } = check("token", req.body);
-  await tx(async q => {
-    const id = await useToken(q, token, "verify"), u = await q.one("update users set email_verified_at=now() where id=$1 returning *", [id]);
+// Asks for the password too. Otherwise a stranger could sign up with your address and get in once you click the link.
+router.post("/verify", slow(20, 60), async (req, res) => {
+  const { token, password } = check("verify", req.body);
+  const u = await tx(async q => {
+    const id = await useToken(q, token, "verify"), u = await q.one("select * from users where id=$1 and not disabled for update", [id]);
+    if (!u || !await checkPassword(password, u.password_hash)) throw bad("That isn't the password chosen for this account. If you forgot it, or didn't sign up yourself, choose a new one with \"I forgot my password\".");
+    await q.query("update users set email_verified_at=now(),last_login_at=now() where id=$1", [id]);
     await queue("welcome", u.email, { customer_name: u.name }, q);
+    return u;
   });
-  res.json({ ok: true });
+  await startSession(res, u);
+  res.json({ user: me(u) });
 });
 router.post("/login", slow(20, 15), async (req, res) => {
   const i = check("login", req.body), u = await signIn(i.email, i.password);
