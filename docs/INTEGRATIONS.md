@@ -2,9 +2,24 @@
 
 Nothing is connected today. Every price on the site is an estimate and is labelled that way.
 
-## How it fits together
+## The trip planner
 
-`js/providers.js` is the only file that knows where results come from.
+The trip planner has its own live searches, already written in `server/travel.js`. They need the server, so they stay off on GitHub Pages. Add a key to the server's settings and a "Check live" button appears on the trip page.
+
+| Setting | Turns on | Where to get a key |
+| --- | --- | --- |
+| `DUFFEL_ACCESS_TOKEN` | flights, with airline, times, layovers and bags | duffel.com |
+| `LITEAPI_KEY` | hotels, with photo, rating, room and price for the dates | LiteAPI, by Nuitee |
+
+- Start with a test key. Test results are labelled "Test price" and can't replace an estimate.
+- Both were tested against stand-ins that copy the partners' documented replies, never with a real key. Try a test key before going live.
+- A live price is a search result, not a booking. The planner never confirms a booking.
+- Ratings, photos and free rooms come only from the hotel partner. Without it the planner doesn't show any.
+- Hotel prices are asked for with a US guest nationality, which can change the rate for some visitors.
+
+## How the other search pages fit together
+
+For the Flights and Hotels & Hostels pages, `js/providers.js` is the only file that knows where results come from.
 
 1. The page calls `Providers.search("flights" | "stays", query)`.
 2. With no server set, it returns estimates.

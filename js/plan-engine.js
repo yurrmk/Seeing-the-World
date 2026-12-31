@@ -57,7 +57,8 @@ function transportDay(d,plan,people){return plan.move==="car"?d.cost[1]*.3*Math.
 function split(cities,nights){const n=Math.min(cities.length,nights),each=Math.floor(nights/n);return cities.slice(0,n).map((c,i)=>({n:c,nights:each+(i<nights-each*n?1:0)}))}
 const citiesFor=(nights,id)=>ONE_ISLAND.includes(id)||nights<4?1:nights<9?2:3;
 
-const placePrice=(d,x,level)=>{if(x.p!==undefined)return x.p;if(/\bfree\b/i.test(x.d||""))return 0;const more=PRICEY.find(([r,,only])=>r.test(x.n+" "+(x.d||""))&&(!only||only.test(d.id)));if(more)return more[1];return Math.round(Math.max(PLACE_KINDS[x.k][2]*Math.min(180,d.cost[1])*(level>=1.6?2:level<.6?.9:1),LEAST[x.k]||0))};
+const NO_TICKET=/^(Fushimi Inari|Sensō-ji|Meiji Jingu|Kyoto Imperial Palace|Notre-Dame|Central Park)$/; // entry costs nothing
+const placePrice=(d,x,level)=>{if(x.p!==undefined)return x.p;if(NO_TICKET.test(x.n)||/\bfree\b/i.test(x.d||""))return 0;const more=PRICEY.find(([r,,only])=>r.test(x.n+" "+(x.d||""))&&(!only||only.test(d.id)));if(more)return more[1];return Math.round(Math.max(PLACE_KINDS[x.k][2]*Math.min(180,d.cost[1])*(level>=1.6?2:level<.6?.9:1),LEAST[x.k]||0))};
 // Things to do in a city: map places first, then our own notes for the country
 function choices(d,places,city){
 const near=ONE_ISLAND.includes(d.id)?Object.keys(places||{}).filter(x=>(ISLES[x]||0)===(ISLES[city]||0)):[city],out=near.flatMap(x=>places?.[x]?.see||[]).map(x=>({...x})),named=out.map(x=>plain(x.n).replace(/ (beach|falls|national park)$/,""));
@@ -152,7 +153,7 @@ p.visa=Math.round((s.visa.mode==="no"?0:+s.visa.each||0)*people);
 p.emergency=Math.round(ground*(s.emergency??10)/100);
 p.extra=Math.round(20*people+ground*.03);
 const total=Object.values(p).reduce((a,b)=>a+b,0),budget=s.usd,fixed=total-p.food-p.transport-p.fun;
-return{parts:p,total,budget,left:budget-total,over:total>budget,nights,days:nights+1,people,each:Math.round(total/people),allowance:Math.max(0,Math.round((budget-fixed)/(nights+1)/people)),planned:Math.round((p.food+p.transport+p.fun)/(nights+1)/people)}}
+return{parts:p,total,budget,left:budget-total,over:total>budget,nights,days:nights+1,people,each:total/people,allowance:Math.max(0,Math.round((budget-fixed)/(nights+1)/people)),planned:Math.round((p.food+p.transport+p.fun)/(nights+1)/people)}}
 function dayCost(t,n){const s=t.smart,d=byId(t.stops[0].id),x=s.itin[n],w=dayParts(t)[n],people=+t.people,acts=actsOf(x).reduce((a,y)=>a+(+y.p||0),0)*people,food=atLevel(d,1,s.plan.food)*people*w;
 let go=0;if(x.go&&s.spots)go=hop(d,s.spots[x.go.from],s.spots[x.go.to],s.plan,people)?.cost||0;
 const move=transportDay(d,s.plan,people)*w+go;return{acts:Math.round(acts),food:Math.round(food),move:Math.round(move),total:Math.round(acts+food+move)}}
