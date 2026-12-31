@@ -75,6 +75,7 @@ test("each saving lowers the total by what it says once it's used", () => {
 test("fitting to a budget ends within it, or says it can't", () => {
   const t = make({ to: "vietnam", style: "luxury", usd: 4500 }); assert.ok(E.tally(t).over);
   const q = E.squeeze(t, places("vietnam")); assert.ok(!q.cost.over && q.done.length); assert.ok(E.tally(t).over, "the original is left alone");
+  assert.ok(q.done.filter(x => /^Stay in/.test(x)).length < 2, "names only the final kind of stay");
   assert.ok(E.squeeze(make({ usd: 50 }), places("japan")).cost.over);
 });
 test("other places fit the budget and leave out warnings and restricted routes", () => {

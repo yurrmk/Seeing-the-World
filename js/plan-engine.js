@@ -194,9 +194,9 @@ function elsewhere(t){const s=t.smart,now=tally(t),month=+t.date.slice(5,7),here
 return DESTINATIONS.filter(d=>d.id!==here&&!d.avoid&&!(d.id==="cuba"&&s.air[2]==="US")&&km({lat:s.air[3],lon:s.air[4]},d)>150).map(d=>({d,c:tally(t,{d,plan:s.plan,itin:null}),good:d.months.includes(month)})).filter(x=>!x.c.over&&x.c.total<now.total).map(x=>({...x,score:(x.good?.4:0)+(x.d.region===byId(here).region?.3:0)+x.c.total/now.budget})).sort((a,b)=>b.score-a.score).slice(0,3)}
 // Applies savings one at a time, gentlest first, until the trip fits. Says so if it can't.
 function squeeze(t,places){
-let x=structuredClone(t);const done=[],order=["fare","move","food","cabin","stay","fun"];
+let x=structuredClone(t);const did=new Map(),order=["fare","move","food","cabin","stay","fun"];
 for(let guard=0;guard<14;guard++){const c=tally(x);if(!c.over)break;
 const l=savings(x,places).filter(y=>y.patch.plan).sort((a,b)=>order.indexOf(a.id.split("-")[0])-order.indexOf(b.id.split("-")[0])||a.save-b.save);if(!l.length)break;
-x.smart.plan={...x.smart.plan,...l[0].patch.plan};if(l[0].patch.rebuild)x.smart.itin=makeDays(x,places);done.push(l[0].label)}
-return{trip:x,done,cost:tally(x)}}
+x.smart.plan={...x.smart.plan,...l[0].patch.plan};if(l[0].patch.rebuild)x.smart.itin=makeDays(x,places);did.set(l[0].id.split("-")[0],l[0].label)} // a later, cheaper step replaces an earlier one of the same kind
+return{trip:x,done:[...did.values()],cost:tally(x)}}
 if(typeof module!=="undefined")Object.assign(module.exports,{tally,makeDays,options,savings,elsewhere,squeeze,split,swaps,dayCost,hop,citiesFor,missed,PLAN_STYLES,INTERESTS,ACTIVITIES,COST_PARTS,OPTIONS,PLACE_KINDS,STAY_RATE,addDays,nightsBetween,nightly,actsOf,FARES,MOVES,DESTINATIONS:typeof DESTINATIONS==="undefined"?null:DESTINATIONS});
