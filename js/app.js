@@ -3,11 +3,12 @@ const app=document.getElementById("app"),calm=matchMedia("(prefers-reduced-motio
 let timers=[],watcher;
 const toast=m=>{const t=document.getElementById("toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("on"),2600)};
 const go=h=>{if(location.hash==="#"+h)render();else location.hash=h};
-const NAV={explore:/^(explore|place)/,flights:/^flights/,stays:/^stays/,experiences:/^(experiences|luxury|backpacking|balanced)/,planner:/^planner/,guides:/^(guide|tools)/,signin:/^(signin|saved)/,home:/^(home)?$/};
+const NAV={explore:/^(explore|place)/,flights:/^flights/,stays:/^stays/,experiences:/^(experiences|luxury|backpacking|balanced)/,planner:/^planner/,guides:/^(guide|tools)/,signin:/^(signin|saved|account|booking|request|register|forgot|verify|reset)/,home:/^(home)?$/};
 function html(route){
 if(route.startsWith("place-"))return pages.place(route.slice(6));
 if(route.startsWith("guide-"))return pages.guide(route.slice(6));
 if(EXPERIENCES[route])return pages.style(route);
+const own=accountRoute(route);if(own!==null)return own;
 return Object.hasOwn(pages,route)&&!["place","guide","style"].includes(route)?pages[route]():pages.lost();
 }
 function draw(route){
@@ -24,6 +25,7 @@ else{watcher=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.
 if(route==="home")home();
 if(route==="flights")fill(flightResults);
 if(route==="stays")fill(stayResults);
+accountDrawn(route);
 }
 const current=()=>location.hash.slice(1)||"home";
 function render(keep){
@@ -106,6 +108,8 @@ addEventListener("hashchange",()=>render());
 addEventListener("scroll",()=>document.body.classList.toggle("scrolled",scrollY>40),{passive:true});
 document.getElementById("cur").innerHTML=opts(Object.keys(RATES.r).sort(),currency);
 document.getElementById("motion").addEventListener("click",e=>{const off=document.body.classList.toggle("still");e.target.setAttribute("aria-pressed",off);e.target.textContent=off?"Play motion":"Pause motion"});
+Object.assign(acts,accountActs);Object.assign(forms,accountForms);
 render();
+accountStart();
 // Ask for today's exchange rates. The saved ones stay in place if this fails.
 fetch("https://open.er-api.com/v6/latest/USD").then(r=>r.json()).then(j=>{if(j.result!=="success")return;for(const k in RATES.r)if(j.rates[k])RATES.r[k]=j.rates[k];RATES.when=new Date(j.time_last_update_unix*1000).toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});RATES.live=true}).catch(()=>{});

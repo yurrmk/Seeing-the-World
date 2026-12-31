@@ -1,0 +1,24 @@
+name: Go back to an earlier release
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { description: "Release to go back to, such as v1.0.0", required: true, type: string }
+permissions: { contents: write }
+jobs:
+  rollback:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 0 }
+      - name: Prepare a branch with the files of that release
+        env: { TAG: "${{ inputs.tag }}" }
+        run: |
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Use a release such as v1.0.0"; exit 1; }
+          git rev-parse -q --verify "refs/tags/$TAG" >/dev/null || { echo "There's no release $TAG"; exit 1; }
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          branch="rollback/$TAG-$(date +%s)"; git switch -c "$branch"
+          # Workflows and database steps stay as they are now. The database never moves backwards.
+          git restore --source "refs/tags/$TAG" --staged --worktree -- . ':!.github' ':!server/migrations'
+          git diff --cached --quiet && { echo "main already matches $TAG"; exit 1; }
+          git commit -m "Go back to $TAG"; git push origin "$branch"
+          echo "[Open the pull request]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$branch?expand=1), check it and merge it." >> "$GITHUB_STEP_SUMMARY"

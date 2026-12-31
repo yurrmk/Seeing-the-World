@@ -1,0 +1,17 @@
+name: Release
+on:
+  push: { tags: ["v*.*.*"] }
+permissions: { contents: write }
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Publish the release with its notes from CHANGELOG.md
+        env: { GH_TOKEN: "${{ github.token }}", TAG: "${{ github.ref_name }}" }
+        run: |
+          git merge-base --is-ancestor "$TAG" origin/main || { echo "Releases are made from main"; exit 1; }
+          awk -v v="## ${TAG#v}" 'index($0,v)==1{on=1;next} /^## /{on=0} on' CHANGELOG.md > notes.md
+          test -s notes.md || { echo "Add a section for ${TAG#v} to CHANGELOG.md first"; exit 1; }
+          gh release create "$TAG" --title "$TAG" --notes-file notes.md
