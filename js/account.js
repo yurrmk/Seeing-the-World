@@ -15,7 +15,7 @@ async function pullTrips(merge){
 if(store.get("unsynced",false)&&!merge)return pushTrips();
 const r=await api("/itineraries"),mine=merge?trips().filter(t=>!r.trips.some(x=>x.id===t.id)):[];plainSet("trips",[...r.trips,...mine]);if(mine.length)await pushTrips()}
 function signedIn(u){ME=u;plainSet("profile",{name:u.name,city:u.home_city||profile()?.city||lastSearch().from})}
-function signedOut(){ME=null;clearTimeout(syncTimer);plainSet("profile",null);if(store.get("unsynced",false))return; // keep edits that never reached the account
+function signedOut(){ME=null;clearTimeout(syncTimer);plainSet("profile",null);clearSaved();if(store.get("unsynced",false))return; // keep edits that never reached the account
 plainSet("unsynced",null);plainSet("trips",[]);plainSet("open","")}
 
 const savedWhere=()=>ME?"Saved to your account":"Saved on this device";
@@ -32,11 +32,11 @@ register:()=>narrow("Create an account","Save trips, ask us to book them and fol
 forgot:()=>narrow("Reset your password","We'll email you a link to choose a new one.",`<form class="stack" data-form="forgot">${input("Email","email","email",'required autocomplete="email"')}<button class="btn">Send the link</button>${say}</form>`),
 reset:t=>narrow("Choose a new password","You'll be signed out everywhere else.",`<form class="stack" data-form="reset" data-id="${esc(t)}">${newPass("New password")}<button class="btn">Save password</button>${say}</form>`),
 verify:()=>narrow("Confirming your email","One moment.",`<div id="verified" role="status"></div>`),
-account:()=>!ME?accountPages.signin():`<div class="wrap page">${head(`Hi, ${esc(ME.name)}`,esc(ME.email),`<p class="actions"><a class="btn ghost" href="#planner">My trips</a><a class="btn ghost" href="#saved">Saved places</a>${ME.staff?`<a class="btn ghost" href="/admin/">Business dashboard</a>`:""}<button class="linkish" data-act="signout">Sign out</button></p>`)}<h2>Your bookings</h2><div id="mybookings"><p class="sub">Loading</p></div>
+account:()=>!ME?accountPages.signin():`<div class="wrap page">${head(`Hi, ${esc(ME.name)}`,esc(ME.email),`<p class="actions"><a class="btn ghost" href="#trips">My trips</a><a class="btn ghost" href="#saved">Saved places</a>${ME.staff?`<a class="btn ghost" href="/admin/">Business dashboard</a>`:""}<button class="linkish" data-act="signout">Sign out</button></p>`)}<h2>Your bookings</h2><div id="mybookings"><p class="sub">Loading</p></div>
 <div class="two"><section><h2>Your details</h2><form class="stack" data-form="profile">${input("Your name","name","text",`required maxlength="80" autocomplete="name" value="${esc(ME.name)}"`)}${field("Home city",`<select name="city">${cityOpts(profile()?.city)}</select>`)}${field("Currency",`<select name="cur">${opts(Object.keys(RATES.r).sort(),currency)}</select>`)}<button class="btn">Save changes</button>${say}</form></section><section><h2>Change password</h2><form class="stack" data-form="password">${input("Current password","current","password",'required autocomplete="current-password"')}${newPass("New password")}<button class="btn ghost">Change password</button>${say}</form></section></div></div>`,
 request:()=>{const t=curTrip();if(!t?.stops.length)return narrow("Ask us to book","Start with a trip.",`<a class="btn" href="#planner">Open the trip planner</a>`);
 if(!ME)shown.request=1;if(!ME)return narrow("Sign in to send your trip","We need to know who to send the quote to. Your trip stays saved.",`<p class="actions"><a class="btn" href="#register">Create an account</a><a class="btn ghost" href="#signin">Sign in</a></p>`);
-const c=tripCost(t);return narrow("Ask us to book this trip","We check real prices and send you a quote. Nothing is booked and you pay nothing yet.",`<dl class="parts"><div><dt>Trip</dt><dd>${esc(t.name)}</dd></div><div><dt>Stops</dt><dd>${t.stops.map(x=>esc(byId(x.id).name)).join(", ")}</dd></div><div><dt>Length</dt><dd>${plural(c.days.length,"night")}</dd></div><div><dt>Our estimate</dt><dd>${money(c.total)}</dd></div></dl>
+const c=tripCost(t);return narrow("Ask us to book this trip","We check real prices and send you a quote. Nothing is booked and you pay nothing yet.",`<dl class="parts"><div><dt>Trip</dt><dd>${esc(t.name)}</dd></div><div><dt>Stops</dt><dd>${t.stops.map(x=>esc(byId(x.id).name)).join(", ")}</dd></div><div><dt>Length</dt><dd>${plural(c.nights??c.days.length,"night")}</dd></div><div><dt>Our estimate</dt><dd>${money(c.total)}</dd></div></dl>
 <form class="stack" data-form="request">${input("Leaving on","date","date",`required min="${SITE.today}" value="${esc(t.date)}"`)}${input("Travellers","people","number",`required min="1" max="12" value="${esc(t.people)}"`)}${input("Phone (optional)","phone","tel",'maxlength="25" autocomplete="tel"')}${field("Anything we should know?",`<textarea name="notes" rows="4" maxlength="2000" placeholder="Flexible dates, room wishes, access needs"></textarea>`)}<p class="sub">Please don't send passport or card numbers here.</p><button class="btn">Send my request</button>${say}</form>`)},
 booking:()=>`<div class="wrap page narrow" id="onebooking"><p class="sub">Loading your booking</p></div>`};
 function accountRoute(route){
@@ -74,25 +74,25 @@ if(!SERVER.on)return;
 document.getElementById("sells").textContent="Prices on the site are estimates. The price you pay is in the quote we send you.";
 FAQ[1]=["Can I book on this site?","Yes. Plan a trip, then ask us to book it. We check real prices and send a quote. Nothing is booked until you accept and we confirm it with the airline or hotel's own reference."];
 FAQ[2]=["Where is my trip saved?","In your account when you're signed in. If you aren't, it's saved in this browser only."];
-try{const r=await api("/me");SITE=r;if(r.user){signedIn(r.user);await pullTrips(false)}else if(store.get("unsynced",null)===false)signedOut()}catch(e){toast(e.message)}
+try{const r=await api("/me");SITE=r;if(r.user){signedIn(r.user);await pullTrips(false);await pullSaved(false)}else if(store.get("unsynced",null)===false)signedOut()}catch(e){toast(e.message)}
 const typing=document.activeElement?.closest?.("form");if(!typing)render(true)}
 
 const send=(fn)=>async(f,o)=>{const b=f.querySelector("button:not([type=button])"),s=f.querySelector(".formsay");b.disabled=true;s.textContent="";try{await fn(f,o)}catch(e){s.textContent=e.message}finally{b.disabled=false}};
 const sent=(t,p)=>{app.innerHTML=narrow(t,p,"");app.focus()};
 const accountForms=!SERVER.on?{}:{
-login:send(async(f,o)=>{const r=await api("/login","POST",o);signedIn(r.user);await pullTrips(true);if(curTrip()?.stops.length&&shown.request)go("request");else go("account")}),
+login:send(async(f,o)=>{const r=await api("/login","POST",o);signedIn(r.user);await pullTrips(true);await pullSaved(true);if(curTrip()?.stops.length&&shown.request)go("request");else go("account")}),
 register:send(async(f,o)=>{await api("/register","POST",o);sent("Check your email","We've sent a link to "+esc(o.email)+". Open it to finish setting up your account.")}),
 forgot:send(async(f,o)=>{await api("/forgot","POST",o);sent("Check your email","If there's an account for "+esc(o.email)+", a link is on its way. It works for one hour.")}),
 reset:send(async(f,o)=>{await api("/reset","POST",{token:f.dataset.id,password:o.password});ME=null;go("signin");toast("Password saved. Sign in with it now")}),
 password:send(async(f,o)=>{await api("/password","PUT",o);f.reset();toast("Password changed")}),
 profile:send(async(f,o)=>{await api("/profile","PUT",{name:o.name,home_city:o.city,currency:o.cur});ME={...ME,name:o.name,home_city:o.city};signedIn(ME);currency=o.cur;store.set("currency",currency);document.getElementById("cur").value=currency;render(true);toast("Details saved")}),
-request:send(async(f,o)=>{const t={...curTrip(),date:o.date,people:+o.people},c=tripCost(t),end=new Date(Date.parse(o.date+"T12:00:00Z")+c.days.length*864e5).toISOString().slice(0,10);
+request:send(async(f,o)=>{const t={...curTrip(),date:o.date,people:+o.people},c=tripCost(t),end=new Date(Date.parse(o.date+"T12:00:00Z")+(c.nights??c.days.length)*864e5).toISOString().slice(0,10);
 store.set("trips",trips().map(x=>x.id===t.id?t:x));
 const r=await api("/bookings","POST",{title:t.name,start_date:o.date,end_date:end,travellers:t.people,phone:o.phone.trim()||null,notes:o.notes,estimate_cents:Math.round(c.total*100),itinerary:{from:t.from,style:STYLES[t.style].name,stops:t.stops.map(x=>({place:byId(x.id).name,nights:x.nights,stay:STAY_TYPES[x.stay].name})),days:c.days.map(d=>({place:d.d.name,activities:d.acts.map(a=>a.t)}))}});
 shown.request=0;go("booking-"+r.ref);toast("Request sent")}),
 cancelbooking:send(async(f,o)=>{const r=await api(`/bookings/${f.dataset.id}/cancel`,"POST",o);toast(r.result==="cancelled"?"Cancelled":"We've received your request");accountDrawn(current())})};
 const tap=fn=>async b=>{b.disabled=true;try{await fn(b)}catch(e){toast(e.message)}finally{b.disabled=false}};
 const accountActs=!SERVER.on?{}:{
-signout:tap(async()=>{if(store.get("unsynced",false))await pushTrips();await api("/logout","POST",{});signedOut();go("home");toast("Signed out")}),
+signout:tap(async()=>{if(store.get("unsynced",false))await pushTrips();if(store.get("unsaved",false))await pushSaved();await api("/logout","POST",{});signedOut();go("home");toast("Signed out")}),
 acceptquote:tap(async b=>{await api(`/bookings/${b.dataset.id}/accept`,"POST",{});await accountDrawn(current());toast("Quote accepted")}),
 paybooking:tap(async b=>{location.href=(await api(`/bookings/${b.dataset.id}/pay`,"POST",{})).url})};

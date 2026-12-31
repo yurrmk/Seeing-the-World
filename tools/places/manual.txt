@@ -1,0 +1,107 @@
+Philipsburg|Rockland Estate|18.040,-63.056
+Philipsburg|Sint Maarten Museum|18.024,-63.045
+Simpson Bay|Karakter Beach Bar|18.037,-63.103
+Grand Case|Pinel Island|18.105,-63.017
+Grand Case|Grand Case Beach|18.105,-63.055
+St. John's|Heritage Quay|17.121,-61.850
+St. John's|St. John's Cathedral|17.122,-61.843
+Noord|Butterfly Farm|12.568,-70.045
+Noord|Alto Vista Chapel|12.576,-70.011
+San Nicolas|Rodger's Beach|12.417,-69.884
+San Nicolas|Boca Grandi|12.438,-69.870
+George Town|Stocking Island|23.533,-75.773
+Harbour Island|Dunmore Town|25.500,-76.638
+Bridgetown|Nidhe Israel Synagogue|13.099,-59.614
+Bridgetown|Pebbles Beach|13.079,-59.611
+Bridgetown|Cheapside Market|13.098,-59.621
+Holetown|St. James Parish Church|13.189,-59.638
+Holetown|Harrison's Cave|13.185,-59.574
+Havana|El Morro|23.150,-82.357
+Trinidad|Museo Romántico|21.806,-79.985
+Santiago de Cuba|Parque Céspedes|20.021,-75.829
+Westpunt|Cas Abao|12.228,-69.092
+Westpunt|Playa Porto Mari|12.218,-69.085
+Roseau|Botanical Garden|15.300,-61.382
+Roseau|Champagne Reef|15.245,-61.373
+Roseau|Titou Gorge|15.332,-61.332
+Roseau|Old Market|15.297,-61.388
+Roseau|Wotten Waven|15.323,-61.342
+Santo Domingo|Museo de las Casas Reales|18.476,-69.883
+Santo Domingo|Calle Las Damas|18.474,-69.882
+St. George's|Fort George|12.049,-61.754
+St. George's|Annandale Falls|12.087,-61.718
+Carriacou|Sandy Island|12.485,-61.483
+Carriacou|Carriacou Museum|12.480,-61.456
+Cap-Haïtien|Citadelle Laferrière|19.573,-72.244
+Kingston|Bob Marley Museum|18.020,-76.780
+Kingston|Lime Cay|17.918,-76.820
+Montego Bay|Doctor's Cave Beach|18.488,-77.928
+Negril|Negril Lighthouse|18.250,-78.361
+Basseterre|Brimstone Hill|17.347,-62.837
+Basseterre|Independence Square|17.294,-62.723
+Basseterre|Timothy Hill|17.279,-62.683
+Charlestown|Museum of Nevis History|17.139,-62.625
+Charlestown|Botanical Gardens of Nevis|17.118,-62.602
+Charlestown|Oualie Beach|17.199,-62.614
+Soufrière|Anse Chastanet|13.864,-61.077
+Gros Islet|Friday Night Street Party|14.080,-60.953
+Kingstown|Botanical Gardens|13.166,-61.236
+Kingstown|Villa Beach|13.133,-61.198
+Bequia|Belmont Walkway|13.008,-61.240
+Union Island|Chatham Bay|12.603,-61.451
+Union Island|Happy Island|12.594,-61.408
+Port of Spain|Ariapita Avenue|10.662,-61.525
+Scarborough|Nylon Pool|11.170,-60.851
+Venice|Peggy Guggenheim Collection|45.431,12.331
+Nice|Musée Marc Chagall|43.709,7.270
+Lyon|Les Halles de Lyon|45.763,4.851
+Marrakech|Jardin Majorelle|31.641,-8.003
+Fez|Chouara Tannery|34.066,-4.971
+Rabat|Musée Mohammed VI|34.014,-6.835
+Nairobi|Nairobi National Museum|-1.274,36.814
+Bangkok|Bangkok National Museum|13.758,100.492
+Bangkok|Wat Saket|13.754,100.507
+Chiang Mai|Lanna Folklife Museum|18.790,98.988
+Krabi|Khao Khanab Nam|8.078,98.922
+Cusco|Catedral del Cusco|-13.516,-71.978
+Mexico City|Torre Latinoamericana|19.434,-99.141
+Mérida|Mercado Lucas de Gálvez|20.963,-89.620
+Mérida|Casa de Montejo|20.966,-89.624
+Mérida|Parque de Santa Lucía|20.971,-89.621
+Santorini|Museum of Prehistoric Thera|36.416,25.432
+Santorini|Oia Castle|36.460,25.373
+Heraklion|Natural History Museum|35.342,25.127
+Heraklion|Agios Titos|35.340,25.134
+Salvador|Igreja de São Francisco|-12.974,-38.510
+Lisbon|Museu Calouste Gulbenkian|38.737,-9.154
+Lagos|Museu Municipal|37.101,-8.672
+Ubud|Campuhan Ridge|-8.500,115.255
+Cairns|Reef Fleet Terminal|-16.919,145.781
+Wellington|Weta Workshop|-41.306,174.824
+Cairo|Ibn Tulun|30.029,31.249
+Aswan|Botanical Garden|24.094,32.887
+Chicago|Garfield Park Conservatory|41.886,-87.717
+London|Ronnie Scott's|51.513,-0.131
+Bath|Thermae Bath Spa|51.381,-2.362
+Jaipur|Raj Mandir|26.915,75.810
+Kochi|Cherai Beach|10.142,76.178
+Abu Dhabi|Ferrari World|24.484,54.607
+Vík|Icelandic Lava Show|63.419,-19.011
+Busan|Spa Land|35.169,129.130
+Malé|Hukuru Miskiy|4.178,73.512
+Malé|Islamic Centre|4.177,73.510
+Buenos Aires|MALBA|-34.577,-58.403
+Buenos Aires|El Ateneo Grand Splendid|-34.596,-58.394
+Mendoza|Bodega Catena Zapata|-33.045,-68.920
+Mendoza|Museo del Área Fundacional|-32.881,-68.829
+Mendoza|Termas Cacheuta|-33.014,-69.117
+El Calafate|Avenida del Libertador|-50.338,-72.264
+San José|Museo Nacional de Costa Rica|9.933,-84.071
+La Fortuna|Tabacón|10.488,-84.722
+Pokhara|Bindhyabasini|28.238,83.984
+Vancouver|Capilano Suspension Bridge|49.343,-123.115
+Chiang Mai|Huay Kaew|18.812,98.945
+Nice|Cours Saleya|43.695,7.276
+Malé|Fish Market|4.178,73.508
+Cabarete|Playa Sosúa|19.759,-70.519
+El Calafate|Perito Moreno|-50.469,-73.030

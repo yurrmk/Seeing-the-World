@@ -11,7 +11,7 @@ import { record } from "./activity.js";
 import { bad, conflict, missing } from "./errors.js";
 
 // In the order rows must go back in, parents before children
-export const TABLES = ["users", "itineraries", "suppliers", "bookings", "booking_items", "booking_updates", "accounts", "journals", "journal_lines", "settings", "payments", "refunds", "supplier_payments", "expense_categories", "expenses", "files", "email_templates", "emails", "activity_log"];
+export const TABLES = ["users", "itineraries", "saved_items", "suppliers", "bookings", "booking_items", "booking_updates", "accounts", "journals", "journal_lines", "settings", "payments", "refunds", "supplier_payments", "expense_categories", "expenses", "files", "email_templates", "emails", "activity_log"];
 export const LEFT_OUT = ["schema_migrations", "sessions", "auth_tokens", "backups"]; // rebuilt, short-lived, or a record of the backups themselves
 const MAGIC = "STWB1\n", KEYED = { journals: 1, journal_lines: 1, booking_updates: 1, payments: 1, refunds: 1, supplier_payments: 1, expense_categories: 1, expenses: 1, emails: 1 };
 

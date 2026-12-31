@@ -1,0 +1,305 @@
+@Philipsburg
+Fort Amsterdam|sight|Ruins of the first Dutch fort in the Caribbean
+Great Bay Beach|beach|Town beach along the Philipsburg boardwalk
+Rockland Estate|fun|Chairlift, zip lines and hilltop views
+Courthouse|sight|Landmark building on Front Street
+Sint Maarten Museum|museum|Small museum of island history
+Guana Bay|beach|Wild east coast beach for walks, not swimming
+Little Bay Beach|beach|Calm bay beside Fort Amsterdam
+@Simpson Bay
+Maho Beach|beach|Jets land low over the sand here
+Mullet Bay Beach|beach|Clear water and shade beside the golf course
+Simpson Bay Beach|beach|Long quiet curve of pale sand
+Cupecoy Beach|beach|Sandstone cliffs, best near sunset
+Topper's Rhum|food|Rum tastings and tours in Cole Bay
+Kim Sha Beach|beach|Easy swimming near the marina bars
+Karakter Beach Bar|night|Beach bar with live music near the runway
+@Grand Case
+Loterie Farm|hike|Forest trails and zip lines below Pic Paradis
+Pinel Island|water|Short boat ride to snorkelling and beach restaurants
+Orient Bay|beach|Lively beach with water sports
+Grand Case Beach|beach|Calm water in front of the restaurant street
+Friar's Bay|beach|Small bay with relaxed beach bars
+Fort Louis|view|Short climb above Marigot for wide views
+Anse Marcel|beach|Sheltered bay on the north coast
+@St. John's
+Fort James|sight|Harbour fort with old cannons
+Museum of Antigua and Barbuda|museum|Island history in the old courthouse
+Dickenson Bay|beach|Long sandy beach with water sports
+Heritage Quay|shop|Waterfront shops by the cruise dock
+St. John's Cathedral|temple|Twin-towered cathedral above the town
+Public Market|market|Fruit, spices and Saturday crowds
+Stingray City|wildlife|Boat trip to wade with stingrays
+@English Harbour
+Nelson's Dockyard|sight|Restored Georgian naval yard and World Heritage Site
+Shirley Heights|view|Sunset lookout over English Harbour
+Pigeon Point Beach|beach|Shady beach a short walk from the dockyard
+Dow's Hill|sight|History centre and viewpoint
+Rendezvous Bay|hike|Quiet beach reached on foot or by rough track
+Galleon Beach|beach|Calm swimming inside the harbour mouth
+@Oranjestad
+Fort Zoutman|sight|Aruba's oldest building, with a small museum
+Archaeological Museum|museum|Island life before and after European contact
+Renaissance Mall|shop|Waterfront shopping in the centre
+Surfside Beach|beach|Calm town beach near the airport
+Druif Beach|beach|Quiet stretch north of town
+Aruba Aloe|culture|Factory and museum about the aloe trade
+Linear Park|park|Seaside path for walking and cycling
+@Noord
+Eagle Beach|beach|Wide white sand and fofoti trees
+Palm Beach|beach|Busy beach with bars and boat trips
+California Lighthouse|view|Wide views from the island's northern tip
+Butterfly Farm|wildlife|Guided walk among tropical butterflies
+Alto Vista Chapel|temple|Small yellow chapel on the windy coast
+Bubali Bird Sanctuary|wildlife|Wetland with herons and cormorants
+Arashi Beach|beach|Calm snorkelling near the lighthouse
+@San Nicolas
+Baby Beach|beach|Shallow lagoon, easy for new swimmers
+Arikok National Park|hike|Cactus hills, caves and rough coast
+Rodger's Beach|beach|Quiet neighbour of Baby Beach
+Aruba Art Fair|culture|Street murals across the town centre
+Mangel Halto|water|Mangroves and reef close to shore
+Boca Grandi|water|Windy bay used by kitesurfers
+@Nassau
+Queen's Staircase|sight|Sixty-odd steps cut by hand into limestone
+Fort Fincastle|view|Ship-shaped fort above the town
+Fort Charlotte|sight|Large fort with dungeons and harbour views
+Pirates of Nassau|museum|Playful museum of pirate history
+National Art Gallery of The Bahamas|museum|Bahamian art in a colonial villa
+Cable Beach|beach|Long sandy beach west of town
+Junkanoo Beach|beach|Lively beach a walk from downtown
+Straw Market|market|Woven bags, carvings and crafts
+Arawak Cay|food|Fish fry stalls serving conch and snapper
+@George Town
+Stocking Island|beach|Boat over for beaches and a blue hole
+Chat 'N' Chill|night|Beach bar known for conch salad
+Tropic of Cancer Beach|beach|Pale sand on the line of the tropic
+Hoopers Bay|wildlife|Beach where turtles often feed
+Jolly Hall Beach|beach|Quiet sand north of town
+@Harbour Island
+Pink Sands Beach|beach|Three miles of pale pink sand
+Dunmore Town|area|Pastel cottages and golf-cart lanes
+Glass Window Bridge|view|Dark ocean meets pale shallows
+Lone Tree|sight|Much-photographed driftwood tree on the flats
+@Bridgetown
+Barbados Museum|museum|Island history in a former military prison
+George Washington House|museum|Where the future president stayed in 1751
+Carlisle Bay|beach|Clear water with shallow wrecks and turtles
+Mount Gay|food|Rum tours and tastings
+Nidhe Israel Synagogue|temple|One of the oldest synagogues in the Americas
+Pebbles Beach|beach|Soft sand near the racecourse
+Garrison Savannah|sight|Historic parade ground and horse racing
+Kensington Oval|culture|Home of cricket in Barbados
+Cheapside Market|market|Farm produce and local snacks
+@Holetown
+Folkestone Marine Park|water|Shore snorkelling and a small museum
+Paynes Bay|beach|Calm bay where turtles are often seen
+St. James Parish Church|temple|One of the island's oldest church sites
+Limegrove|shop|Upmarket shops and a cinema
+Mullins Beach|beach|Swimming, jet skis and beach bars
+Harrison's Cave|fun|Tram tour through a limestone cave
+@Oistins
+Oistins Fish Fry|food|Friday night grilled fish and music
+Miami Beach|beach|Locals' beach with calm and wavy sides
+Dover Beach|beach|Wide beach for bodyboarding and swimming
+St. Lawrence Gap|night|Street of bars and restaurants
+Graeme Hall|wildlife|Mangrove wetland and bird life
+Accra Beach|beach|Popular south coast beach and boardwalk
+@Havana
+Plaza de la Catedral|sight|Baroque square in Old Havana
+El Morro|sight|Harbour fortress with a lighthouse
+Museo Nacional de Bellas Artes|museum|Cuban art from colonial times to today
+Capitolio|sight|Grand domed capitol building
+Fábrica de Arte Cubano|night|Art, music and bars in an old factory
+Malecón|view|Seafront walk, liveliest at sunset
+Plaza Vieja|area|Restored square with cafés
+Fusterlandia|culture|A neighbourhood covered in mosaics
+Callejón de Hamel|culture|Murals and Sunday rumba
+@Trinidad
+Plaza Mayor|sight|Cobbled heart of the colonial town
+Playa Ancón|beach|White sand south of town
+Museo Romántico|museum|Colonial mansion with period furniture
+Casa de la Música|night|Salsa on the steps after dark
+Valle de los Ingenios|sight|Old sugar mills and a tall watchtower
+Topes de Collantes|hike|Waterfall trails in cool forest
+@Santiago de Cuba
+Castillo del Morro|sight|Clifftop fortress and World Heritage Site
+Parque Céspedes|area|Main square with the cathedral
+Moncada|museum|Barracks attacked in 1953, now a museum
+Casa de la Trova|night|Live son and trova music
+Cementerio Santa Ifigenia|sight|Tombs of José Martí and Fidel Castro
+@Willemstad
+Queen Emma Bridge|sight|Floating bridge between the two old districts
+Kura Hulanda|museum|Museum on slavery and African heritage
+Mikvé Israel-Emanuel Synagogue|temple|Historic synagogue with a sand floor
+Rif Fort|sight|Old fort with shops and restaurants
+Mambo Beach|beach|Beach boulevard with bars and shops
+Curaçao Sea Aquarium|wildlife|Local sea life beside the beach
+Pietermaai|area|Restored mansions, cafés and live music
+Jan Thiel|beach|Sunny bay with beach clubs
+Landhuis Chobolobo|food|Tastings of the blue liqueur
+@Westpunt
+Playa Kenepa|beach|Turquoise bay below a viewpoint
+Christoffel|hike|Hike the island's highest hill, start early
+Playa Lagun|water|Narrow cove for snorkelling with turtles
+Shete Boka|view|Waves crash into rocky inlets
+Playa Piskado|wildlife|Turtles gather by the fishing pier
+Cas Abao|beach|White sand with shade and snorkelling
+Playa Porto Mari|water|Double reef just off the beach
+@Roseau
+Trafalgar Falls|hike|Short rainforest walk to twin waterfalls
+Morne Trois Pitons|hike|World Heritage park of lakes and falls
+Botanical Garden|park|Shady gardens at the foot of Morne Bruce
+Dominica Museum|museum|Island culture and Kalinago history
+Champagne Reef|water|Snorkel through warm volcanic bubbles
+Titou Gorge|water|Swim into a narrow river gorge
+Old Market|market|Crafts and spices on a historic square
+Wotten Waven|fun|Hot sulphur springs and mud baths
+@Portsmouth
+Cabrits National Park|hike|Forest trails around Fort Shirley
+Fort Shirley|sight|Restored garrison with bay views
+Indian River|wildlife|Rowing boat trip under bloodwood trees
+Purple Turtle Beach|beach|Calm water and simple beach bars
+@Santo Domingo
+Catedral Primada|temple|The oldest cathedral in the Americas
+Alcázar de Colón|museum|Palace of Diego Columbus
+Fortaleza Ozama|sight|Early stone fort above the river
+Los Tres Ojos|sight|Cave lakes inside the city
+Museo de las Casas Reales|museum|Colonial government and daily life
+Jardín Botánico Nacional|park|Large garden with a small train
+Calle Las Damas|area|One of the first paved streets in the Americas
+Parque Colón|area|Shady square by the cathedral
+Malecón|view|Seafront promenade
+@Punta Cana
+Playa Bávaro|beach|Long palm-lined beach
+Hoyo Azul|water|Bright blue pool below a cliff
+Ojos Indígenas|park|Forest reserve with swimming lagoons
+Playa Macao|water|Surf beach with fewer hotels
+Scape Park|fun|Zip lines, caves and trails
+Manatí Park|wildlife|Animal shows and gardens
+@Cabarete
+Kite Beach|water|Steady wind for kitesurfing
+Playa Encuentro|water|Main surf beach, best early
+27 Waterfalls|fun|Climb, slide and jump down river pools
+El Choco|hike|Caves and lagoons behind the town
+Playa Sosúa|beach|Sheltered bay for snorkelling
+@St. George's
+Grand Anse Beach|beach|Two miles of soft pale sand
+Fort George|view|Old fort above the harbour
+Grenada National Museum|museum|Island history in a former barracks
+Underwater Sculpture Park|water|Snorkel or dive among sunken statues
+Annandale Falls|hike|Easy waterfall stop in the hills
+Grand Etang|hike|Crater lake and forest trails
+Market Square|market|Nutmeg, cinnamon and local fruit
+House of Chocolate|food|Local cocoa museum and café
+Morne Rouge|beach|Calm, shallow bay
+@Carriacou
+Paradise Beach|beach|Calm beach with simple bars
+Anse La Roche|beach|Quiet cove reached by a forest path
+Sandy Island|water|Boat trip to a reef-ringed sandbar
+Carriacou Museum|museum|Local history and African heritage
+Windward|culture|Village known for wooden boatbuilding
+@Port-au-Prince
+Musée du Panthéon National|museum|National history museum
+Marché en Fer|market|Rebuilt iron market
+Champ de Mars|area|Main public square
+@Cap-Haïtien
+Citadelle Laferrière|sight|Vast mountaintop fortress and World Heritage Site
+Sans-Souci|sight|Ruined royal palace at Milot
+Cormier|beach|Beach west of the city
+Labadie|beach|Sheltered beach and fishing village
+@Jacmel
+Bassin Bleu|water|Blue pools and waterfalls in the hills
+Raymond les Bains|beach|Beach east of the town
+@Kingston
+Bob Marley Museum|museum|The singer's former home and studio
+Devon House|food|Mansion grounds with famous ice cream
+National Gallery of Jamaica|museum|Jamaican art past and present
+Trench Town Culture Yard|culture|Where reggae grew up
+Hope Botanical Gardens|park|Large free gardens
+Port Royal|sight|Former pirate port and Fort Charles
+Lime Cay|beach|Boat out to a small sandy cay
+Emancipation Park|park|Landscaped city park
+Peter Tosh Museum|museum|Life of the reggae musician
+@Montego Bay
+Doctor's Cave Beach|beach|Clear water in the middle of the strip
+Rose Hall|sight|Restored plantation house with a ghost story
+Sam Sharpe Square|sight|Town square honouring a national hero
+Harmony Beach Park|park|Seafront park with courts and lawns
+Scotchies|food|Jerk chicken and pork over pimento wood
+Rocklands Bird Sanctuary|wildlife|Hummingbirds feed from your hand
+Croydon|culture|Working plantation tour with fruit tastings
+@Negril
+Seven Mile Beach|beach|Long white beach with bars and music
+Rick's Cafe|view|Cliff jumping and sunset crowds
+Negril Lighthouse|sight|Historic lighthouse on the west tip
+Royal Palm Reserve|wildlife|Boardwalks through wetland
+Blue Hole Mineral Spring|water|Jump into a deep sinkhole pool
+Bloody Bay|beach|Calmer beach north of the strip
+@Basseterre
+Brimstone Hill|sight|Hilltop fortress and World Heritage Site
+Independence Square|area|Georgian heart of the town
+National Museum|museum|Local history in the old treasury
+Romney Manor|culture|Gardens and batik workshop
+Frigate Bay|beach|Beach bars and evening music
+Timothy Hill|view|See Atlantic and Caribbean together
+Scenic Railway|fun|Old sugar railway turned sightseeing train
+@Charlestown
+Pinney's Beach|beach|Golden sand with beach bars
+Museum of Nevis History|museum|Birthplace of Alexander Hamilton
+Botanical Gardens of Nevis|park|Tropical gardens below Nevis Peak
+Nevis Peak|hike|Steep, muddy climb. Go with a guide
+Oualie Beach|water|Sheltered bay for snorkelling and kayaks
+Bath Hotel|sight|Hot springs beside a historic hotel
+@Castries
+Castries Market|market|Spices, crafts and cheap lunches
+Morne Fortune|view|Fort ruins above the harbour
+Derek Walcott Square|area|Square named after the Nobel poet
+Vigie Beach|beach|Long quiet beach by the runway
+Marigot Bay|view|Sheltered bay ringed by palms
+@Soufrière
+Gros Piton|hike|Guided climb with views down the coast
+Sulphur Springs|fun|Steaming vents and mud baths
+Diamond Falls|park|Gardens, waterfall and mineral baths
+Tet Paul|hike|Short trail with close Piton views
+Sugar Beach|beach|White sand between the Pitons
+Anse Chastanet|water|Reef snorkelling from the beach
+Toraille Waterfall|water|Easy waterfall for a swim
+@Gros Islet
+Pigeon Island|sight|Fort ruins, trails and small beaches
+Reduit Beach|beach|Wide golden beach at Rodney Bay
+Rodney Bay Marina|area|Waterfront restaurants and yachts
+Friday Night Street Party|night|Street food, music and dancing
+Splash Island|fun|Inflatable water park off the beach
+@Kingstown
+Botanical Gardens|park|One of the oldest botanic gardens in the hemisphere
+Fort Charlotte|view|Hill fort above the capital
+Villa Beach|beach|Small beach facing Young Island
+La Soufrière|hike|Volcano hike. Check conditions and take a guide
+Dark View Falls|hike|Twin waterfalls in the north-west
+@Bequia
+Princess Margaret Beach|beach|Golden sand along a seaside walkway
+Lower Bay|beach|Relaxed beach with simple bars
+Belmont Walkway|view|Waterside path from Port Elizabeth
+Old Hegg Turtle Sanctuary|wildlife|Small turtle project
+@Union Island
+Chatham Bay|beach|Wild bay with grilled fish on the sand
+Tobago Cays|water|Boat trip to turtles and reefs
+Big Sand|beach|Quiet beach at Belmont Bay
+Happy Island|night|Tiny bar built on conch shells
+@Port of Spain
+Queen's Park Savannah|park|Huge green with food stalls at dusk
+National Museum|museum|Art, history and Carnival costumes
+Royal Botanic Gardens|park|Shady gardens beside the Savannah
+Emperor Valley Zoo|wildlife|Local and exotic animals
+Ariapita Avenue|night|Bars, restaurants and street food
+Maracas Bay|beach|Beach known for bake and shark
+Fort George|view|Hilltop fort above the city
+Caroni Bird Sanctuary|wildlife|Boat trip to see scarlet ibis return
+@Scarborough
+Fort King George|sight|Fort and museum above town
+Pigeon Point|beach|Thatched jetty and pale sand
+Store Bay|beach|Swimming and crab and dumpling
+Buccoo Reef|water|Glass-bottom boats and the Nylon Pool
+Nylon Pool|water|Shallow, clear water far offshore
+Argyle Falls|hike|Tobago's tallest waterfall

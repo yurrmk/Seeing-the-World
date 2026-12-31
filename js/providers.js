@@ -8,7 +8,8 @@ const PROVIDERS=[
 const STAY_TYPES={
 hotel5:{name:"Luxury hotel",tier:2,f:1,stars:5,am:["Pool","Spa","Breakfast","Air conditioning","Wi-Fi","Airport transfer"]},
 resort:{name:"Resort",tier:2,f:1.12,stars:5,am:["Pool","Spa","Beach or nature","Family friendly","Air conditioning","Wi-Fi"]},
-villa:{name:"Vacation rental",tier:1,f:1.35,stars:4,am:["Kitchen","Air conditioning","Wi-Fi","Family friendly","Laundry"]},
+villa:{name:"Apartment or rental",tier:1,f:1.35,stars:4,am:["Kitchen","Air conditioning","Wi-Fi","Family friendly","Laundry"]},
+boutique:{name:"Boutique hotel",tier:1,f:1.3,stars:4,am:["Breakfast","Air conditioning","Wi-Fi"]},
 hotel3:{name:"Mid-range hotel",tier:1,f:1,stars:3,am:["Breakfast","Air conditioning","Wi-Fi"]},
 budget:{name:"Budget hotel",tier:0,f:1.25,stars:2,am:["Wi-Fi","Air conditioning"]},
 guesthouse:{name:"Guesthouse",tier:0,f:1.05,stars:2,am:["Wi-Fi","Breakfast","Kitchen"]},

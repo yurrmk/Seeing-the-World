@@ -1,0 +1,604 @@
+@Hanoi
+Temple of Literature|temple|Vietnam's first university|Văn Miếu
+Hoan Kiem|area|Lake at the heart of the old town|Hoàn Kiếm;Hồ Gươm
+Ho Chi Minh Mausoleum|sight|Solemn landmark, mornings only|Lăng Chủ tịch
+Vietnam Museum of Ethnology|museum|The country's many peoples|Bảo tàng Dân tộc
+Hoa Lo Prison|museum|Former prison with a hard history|Hỏa Lò
+Dong Xuan Market|market|Large covered market|Đồng Xuân
+Thang Long|culture|Traditional water puppets|Water Puppet
+Tran Quoc Pagoda|temple|Lakeside pagoda|Trấn Quốc
+Vietnamese Women's Museum|museum|Stories of women at home and war|Phụ nữ
+St. Joseph's Cathedral|temple|Grey neo-Gothic church|Nhà thờ Lớn
+Ta Hien|night|Street beer and snacks|Tạ Hiện
+@Hoi An
+Japanese Bridge|sight|Small covered bridge in the old town|Chùa Cầu
+An Bang Beach|beach|Relaxed beach with cafés|An Bàng
+Hoi An Market|market|Noodles, herbs and lanterns|Chợ Hội An;Central Market
+Tan Ky|sight|Old merchant's house|Tấn Ký
+Phuc Kien|temple|Ornate assembly hall|Phúc Kiến
+Tra Que|culture|Vegetable village with cooking classes|Trà Quế
+Cam Thanh|water|Basket boats in the coconut palms|Bay Mau;Coconut Village
+Night Market|market|Lantern stalls by the river
+Precious Heritage|museum|Portraits of Vietnam's peoples
+@Ho Chi Minh City
+War Remnants Museum|museum|Moving museum about the war|Chứng tích Chiến tranh
+Independence Palace|sight|Cold War palace|Dinh Độc Lập
+Ben Thanh Market|market|Food and souvenirs in the centre|Chợ Bến Thành
+Central Post Office|sight|Grand hall with old maps|Bưu điện
+Jade Emperor Pagoda|temple|Smoky, atmospheric pagoda|Ngọc Hoàng
+Bitexco|view|City views from a tower
+Bui Vien|night|Loud backpacker street|Bùi Viện
+Fine Arts Museum|museum|Vietnamese art in a yellow mansion|Mỹ thuật
+Binh Tay Market|market|Chinatown's main market|Bình Tây
+Nguyen Hue|area|Walking street with evening life|Nguyễn Huệ
+@Ubud
+Sacred Monkey Forest|wildlife|Temple forest with macaques|Monkey Forest
+Tegallalang|view|Rice terraces, best early
+Campuhan Ridge|hike|Easy ridge walk at sunrise
+Ubud Palace|culture|Evening dance in a palace court|Puri Saren
+Puri Lukisan|museum|Balinese painting
+ARMA|museum|Art museum with gardens
+Goa Gajah|temple|Elephant cave and bathing pools
+Tirta Empul|temple|Spring temple for ritual bathing
+Ubud Market|market|Crafts and sarongs|Pasar Ubud
+Yoga Barn|culture|Yoga classes by the forest
+Tegenungan|water|Waterfall you can swim below
+@Yogyakarta
+Kraton|sight|The sultan's palace|Keraton
+Taman Sari|sight|Water castle and hidden tunnels
+Prambanan|temple|Towering Hindu temples
+Malioboro|shop|Main street for batik and snacks
+Beringharjo|market|Batik and spice market
+Sonobudoyo|museum|Javanese culture and shadow puppets
+Ullen Sentalu|museum|Javanese art in the hills
+Tugu|sight|White monument at the city's centre
+Ratu Boko|view|Ruined palace at sunset
+@Jakarta
+Monas|sight|National monument with a viewing deck|Monumen Nasional
+National Museum|museum|Large museum of the islands|Museum Nasional
+Istiqlal|temple|South-east Asia's largest mosque
+Kota Tua|area|Old Dutch quarter and museums|Fatahillah
+Taman Mini|culture|Buildings from across Indonesia
+Museum MACAN|museum|Modern and contemporary art
+Glodok|food|Chinatown snacks and temples
+Pasar Santa|market|Indie food stalls and vinyl
+@Sydney
+Sydney Opera House|culture|Tours and shows under the sails
+Sydney Harbour Bridge|view|Walk across for free|Harbour Bridge
+Bondi Beach|beach|Surf beach and coastal walk
+Royal Botanic Garden|park|Harbourside gardens
+Art Gallery of New South Wales|museum|Free main collection
+Taronga Zoo|wildlife|Zoo with a harbour ferry ride
+The Rocks|area|Old lanes and weekend market
+Australian Museum|museum|Nature and First Nations culture
+Museum of Contemporary Art|museum|Modern art at the quay
+Manly Beach|beach|Ferry over for surf and walks
+Sydney Fish Market|food|Seafood by the water
+@Melbourne
+National Gallery of Victoria|museum|Free art collection|NGV
+Queen Victoria Market|market|Produce, coffee and doughnuts
+Royal Botanic Gardens|park|Lakes and lawns by the river
+Hosier Lane|culture|Changing street art
+Melbourne Museum|museum|Culture, dinosaurs and a forest
+Federation Square|area|Riverside meeting place
+St Kilda|beach|Seaside suburb with a pier
+Melbourne Cricket Ground|culture|Stadium tours and matches|MCG
+Eureka|view|Skydeck above the city|Melbourne Skydeck
+Old Melbourne Gaol|museum|Where Ned Kelly was hanged
+Fitzroy Gardens|park|Shady paths and an old cottage
+@Cairns
+Cairns Esplanade Lagoon|water|Free seaside swimming pool|Esplanade Lagoon
+Reef Fleet Terminal|water|Boats leave here for the Great Barrier Reef
+Cairns Botanic Gardens|park|Rainforest boardwalks
+Skyrail|fun|Cableway above the rainforest
+Tjapukai|culture|Aboriginal culture. Check if open
+Rusty's Markets|market|Tropical fruit, Friday to Sunday
+Crystal Cascades|water|Freshwater swimming holes
+Cairns Aquarium|wildlife|Reef and rainforest species
+Palm Cove|beach|Palm-lined beach north of town
+@Auckland
+Sky Tower|view|Views and a jump off the edge
+Auckland War Memorial Museum|museum|Māori treasures and nature|Auckland Museum
+Auckland Art Gallery|museum|Free for New Zealand's leading art
+Mount Eden|view|Grassy volcanic crater|Maungawhau
+Waiheke|food|Ferry over for wineries and beaches
+Mission Bay|beach|City beach and cafés
+Rangitoto|hike|Ferry to a volcano walk
+Auckland Domain|park|City's oldest park
+Viaduct Harbour|night|Waterfront bars
+Kelly Tarlton's|wildlife|Penguins and sharks
+@Queenstown
+Skyline|fun|Gondola, luge and big views
+Queenstown Hill|hike|Forest climb with lake views
+Queenstown Gardens|park|Lakeside gardens and disc golf
+Kawarau|fun|Home of commercial bungy|AJ Hackett
+Shotover Jet|fun|Fast boat through a canyon
+TSS Earnslaw|water|Vintage steamship on the lake
+Arrowtown|area|Gold-rush village
+Kiwi Park|wildlife|Kiwi and native birds
+Fergburger|food|Famous burgers, expect a queue
+@Wellington
+Te Papa|museum|Bold national museum
+Wellington Cable Car|view|Red cable car to the gardens
+Mount Victoria|view|Best lookout over the harbour
+Zealandia|wildlife|Fenced valley of rare birds
+Weta Workshop|fun|Film props and effects
+Cuba Street|area|Cafés, vintage shops and bars
+Oriental Bay|beach|City beach by the harbour
+Botanic Garden|park|Hillside gardens
+@Cape Town
+Table Mountain|view|Cable car or steep hike. Check the wind
+V&A Waterfront|area|Harbour shops and food
+Kirstenbosch|park|Botanical garden below the mountain
+District Six Museum|museum|Stories of forced removals
+Bo-Kaap|area|Coloured houses and Cape Malay food
+Lion's Head|hike|Popular climb with city views
+Camps Bay|beach|Palm-lined beach and bars
+Zeitz MOCAA|museum|African art in old grain silos
+Company's Garden|park|Historic city garden
+Neighbourgoods|market|Saturday food market|Old Biscuit Mill
+Robben Island|sight|Prison island boat tour. Book ahead
+Castle of Good Hope|sight|Seventeenth-century fort
+@Johannesburg
+Apartheid Museum|museum|Powerful history of apartheid
+Constitution Hill|sight|Former prison and high court
+Mandela House|museum|Mandela's Soweto home
+Maboneng|area|Arts district. Go by day or with a guide
+Johannesburg Zoo|wildlife|Large leafy zoo
+Lion & Safari Park|wildlife|Drive-through animals
+Neighbourgoods|market|Weekend food and drinks
+Hector Pieterson|museum|The 1976 Soweto uprising
+Origins Centre|museum|Rock art and early humans
+@Durban
+uShaka|fun|Water slides and an aquarium
+Golden Mile|beach|Beachfront promenade|North Beach
+Durban Botanic Gardens|park|Africa's oldest surviving botanic garden
+Victoria Street Market|market|Spices and curries
+Moses Mabhida|fun|Stadium cable car and views
+Umgeni River Bird Park|wildlife|Parrots and a flight show
+Florida Road|night|Restaurants and bars
+@Cairo
+Pyramids of Giza|sight|Last ancient wonder. Go at opening time|Giza Pyramids;Great Pyramid
+Grand Egyptian Museum|museum|Vast museum beside the pyramids
+Egyptian Museum|museum|Older museum on Tahrir Square
+Khan el-Khalili|market|Lamps, spices and mint tea|Khan El Khalili
+Citadel|sight|Hilltop fort and mosque|Saladin
+Al-Azhar Park|park|Green hill over Islamic Cairo|Al Azhar Park
+Coptic Museum|museum|Christian Egypt in Old Cairo
+Cairo Tower|view|Views across the Nile
+Ibn Tulun|temple|Ancient mosque with a spiral minaret
+National Museum of Egyptian Civilization|museum|Royal mummies
+@Luxor
+Karnak|temple|Huge temple complex
+Valley of the Kings|sight|Painted royal tombs
+Luxor Temple|temple|Riverside temple, beautiful after dark
+Hatshepsut|temple|Terraced temple below cliffs|Deir el-Bahari
+Luxor Museum|museum|Small, excellent collection
+Colossi of Memnon|sight|Two giant seated statues
+Medinet Habu|temple|Quiet temple with deep carvings
+Valley of the Queens|sight|Colourful royal tombs
+Mummification Museum|museum|How mummies were made
+@Aswan
+Philae|temple|Island temple reached by boat
+Nubian Museum|museum|Nubian history and art
+Unfinished Obelisk|sight|Giant obelisk still in the quarry
+Elephantine|area|Island villages and ruins
+Botanical Garden|park|Kitchener's island garden
+Aswan High Dam|sight|Dam that made Lake Nasser|High Dam
+Tombs of the Nobles|sight|Cliff tombs across the river
+Nubian Village|culture|Bright houses and tea by the Nile
+@Bogotá
+Museo del Oro|museum|Dazzling pre-Columbian gold
+Monserrate|view|Cable car or climb above the city
+Museo Botero|museum|Free museum of Botero's art
+Plaza de Bolívar|area|The country's main square
+Usaquén|market|Sunday craft market
+Paloquemao|market|Fruit and flower market
+Quinta de Bolívar|museum|Simón Bolívar's house
+Jardín Botánico|park|Gardens and glasshouses
+Andrés|night|Dinner and dancing
+Parque Simón Bolívar|park|Huge park for a run or picnic
+@Medellín
+Plaza Botero|area|Giant bronze figures in the centre
+Museo de Antioquia|museum|Botero and Colombian art
+Comuna 13|culture|Street art, music and outdoor escalators
+Parque Arví|hike|Cable car to forest trails
+Jardín Botánico|park|Free garden and orchids
+Parque Explora|museum|Hands-on science and an aquarium
+Pueblito Paisa|view|Hilltop replica village
+Museo de Arte Moderno|museum|Modern art in an old steelworks
+Provenza|night|Bars and restaurants in El Poblado
+Casa de la Memoria|museum|Memory of the armed conflict
+@Cartagena
+Castillo San Felipe|sight|Massive fort and tunnels
+Palacio de la Inquisición|museum|History of the Inquisition
+Getsemaní|area|Murals, music and street food
+Café del Mar|night|Sunset drinks on the walls
+Convento de la Popa|view|Highest viewpoint in the city
+Las Bóvedas|shop|Crafts in old vaults
+Bocagrande|beach|City beach by the towers
+San Pedro Claver|temple|Church of a saint who helped the enslaved
+Mercado de Bazurto|market|Chaotic local market, best with a guide
+@New York
+Metropolitan Museum of Art|museum|World art beside Central Park
+Central Park|park|Walk, row or picnic
+Empire State Building|view|Classic view over Midtown
+Museum of Modern Art|museum|Van Gogh to today|MoMA
+Brooklyn Bridge|view|Walk across at sunrise
+High Line|park|Gardens on an old rail line
+American Museum of Natural History|museum|Dinosaurs and the planetarium
+9/11 Memorial|museum|Memorial pools and museum
+Chelsea Market|food|Food hall under one roof
+Statue of Liberty|sight|Ferry from Battery Park. Book ahead
+Grand Central|sight|Starry ceiling and an oyster bar
+Whitney Museum|museum|American art by the river
+Blue Note|night|Famous jazz club
+Top of the Rock|view|Open deck facing Central Park
+@Chicago
+Art Institute of Chicago|museum|Major art museum
+Millennium Park|park|The Bean and free concerts
+Willis Tower|view|Glass ledges high above the city|Skydeck
+Field Museum|museum|Dinosaurs and world cultures
+Lincoln Park Zoo|wildlife|Free city zoo
+Navy Pier|fun|Ferris wheel on the lake
+Shedd Aquarium|wildlife|Lake and ocean life
+Chicago Riverwalk|area|Waterside walk and boat tours
+Oak Street Beach|beach|City sand below the towers
+Kingston Mines|night|Late-night blues
+Garfield Park Conservatory|park|Free indoor gardens
+@San Francisco
+Golden Gate Bridge|view|Walk or cycle across
+Alcatraz|sight|Island prison. Book well ahead
+Golden Gate Park|park|Museums, gardens and bison
+Fisherman's Wharf|area|Sea lions and seafood
+SFMOMA|museum|Modern art over many floors|San Francisco Museum of Modern Art
+Ferry Building|food|Food hall and farmers' market
+de Young|museum|Art with a free viewing tower
+Mission Dolores Park|park|Sunny lawn with skyline views|Dolores Park
+Exploratorium|museum|Hands-on science by the bay
+Coit Tower|view|Murals and bay views
+Lands End|hike|Coastal trail to ruined baths
+City Lights|shop|Historic Beat bookshop
+@Vancouver
+Stanley Park|park|Seawall loop through forest
+Granville Island|market|Public market and artists
+Capilano Suspension Bridge|fun|Swaying bridge and treetop walk
+Museum of Anthropology|museum|First Nations art
+Vancouver Aquarium|wildlife|Pacific sea life
+Kitsilano Beach|beach|Beach with a big saltwater pool
+Grouse Mountain|hike|Gondola or steep trail
+Gastown|area|Brick streets and bars
+Vancouver Art Gallery|museum|Art in an old courthouse
+Queen Elizabeth Park|park|Quarry gardens and views
+@Toronto
+CN Tower|view|High deck and glass floor
+Royal Ontario Museum|museum|World culture and nature|ROM
+Art Gallery of Ontario|museum|Canadian and European art
+St. Lawrence Market|market|Peameal bacon sandwiches
+Distillery District|area|Brick lanes, galleries and cafés
+Kensington Market|area|Vintage shops and world food
+Toronto Islands|park|Ferry to beaches and skyline views|Centre Island
+Casa Loma|sight|Castle-like mansion
+Ripley's Aquarium|wildlife|Walk-through shark tunnel
+High Park|park|Trails and cherry trees
+@Québec City
+Château Frontenac|sight|Landmark hotel above the river
+Citadelle|sight|Star-shaped fortress
+Musée de la civilisation|museum|Québec's people and stories
+Plains of Abraham|park|Battlefield turned park|Plaines d'Abraham
+Quartier Petit Champlain|area|Pretty lanes below the cliff
+Musée national des beaux-arts|museum|Québec art
+Place Royale|area|Square where the city began
+Montmorency|view|Waterfall taller than Niagara
+Terrasse Dufferin|view|Boardwalk above the river
+@London
+British Museum|museum|Free world history
+Tower of London|sight|Crown jewels and Beefeaters
+Tate Modern|museum|Free modern art in a power station
+National Gallery|museum|Free paintings on Trafalgar Square
+Borough Market|market|Street food and produce
+Westminster Abbey|temple|Coronation church
+Hyde Park|park|Lake, lawns and Speakers' Corner
+Victoria and Albert Museum|museum|Free design and art|V&A
+St. Paul's Cathedral|temple|Climb the dome
+Natural History Museum|museum|Free dinosaurs and whales
+Covent Garden|area|Street performers and shops
+Ronnie Scott's|night|Classic Soho jazz club
+Sky Garden|view|Free views. Book ahead
+@Edinburgh
+Edinburgh Castle|sight|Castle on volcanic rock
+Arthur's Seat|hike|Old volcano above the city
+National Museum of Scotland|museum|Free museum with a roof terrace
+Palace of Holyroodhouse|sight|Royal palace
+Calton Hill|view|Quick climb, great sunset
+Royal Botanic Garden|park|Free gardens
+Scottish National Gallery|museum|Free art on the Mound|National Galleries of Scotland
+Camera Obscura|fun|Illusions and rooftop views
+Dean Village|area|Quiet riverside mill village
+Sandy Bell's|night|Folk music pub
+Real Mary King's Close|sight|Buried street tour
+@Bath
+Roman Baths|sight|Ancient baths and hot spring
+Bath Abbey|temple|Fan-vaulted church
+Royal Crescent|sight|Sweep of Georgian houses
+Thermae Bath Spa|fun|Rooftop thermal pool
+Pulteney Bridge|sight|Bridge lined with shops
+Holburne Museum|museum|Art in a Georgian mansion
+Prior Park|park|Valley garden with a Palladian bridge
+Jane Austen Centre|museum|The author's Bath years
+Bath Skyline|hike|Hill walk around the city
+@Istanbul
+Hagia Sophia|temple|Vast domed mosque, once a church|Ayasofya
+Blue Mosque|temple|Six minarets and blue tiles|Sultan Ahmet;Sultanahmet Camii
+Topkapı Palace|sight|Ottoman palace and harem|Topkapi
+Basilica Cistern|sight|Underground water hall|Yerebatan
+Grand Bazaar|market|Thousands of covered shops|Kapalıçarşı
+Galata Tower|view|Round tower over the Golden Horn|Galata Kulesi
+Dolmabahçe|sight|Lavish waterside palace|Dolmabahce
+Spice Bazaar|market|Spices and sweets|Mısır Çarşısı
+Süleymaniye|temple|Great mosque with city views
+Istanbul Modern|museum|Contemporary art by the water
+İstiklal|night|Busy street of music and bars
+Pera Museum|museum|Orientalist paintings|Pera Müzesi
+@Göreme
+Göreme Open Air Museum|museum|Rock churches with frescoes|Göreme Açık Hava
+Uçhisar|view|Rock castle over the valleys|Uchisar
+Love Valley|hike|Walk among tall rock pillars|Aşk Vadisi
+Rose Valley|hike|Pink cliffs, best at sunset|Güllüdere;Kızılçukur
+Paşabağ|sight|Mushroom-shaped fairy chimneys|Pasabag;Paşabağı
+Zelve|sight|Abandoned cave villages
+Pigeon Valley|hike|Easy walk to Uçhisar|Güvercinlik
+Balloon|fun|Sunrise balloon flight. Weather decides
+Sunset Point|view|Hill above the village
+@Antalya
+Hadrian's Gate|sight|Roman arch into the old town|Hadrian Kapısı
+Antalya Museum|museum|Roman statues. Check if it's open|Antalya Müzesi
+Kaleiçi|area|Old lanes and the Roman harbour
+Konyaaltı|beach|Long pebble beach
+Lower Düden|view|Waterfall into the sea|Düden Şelalesi;Düden
+Lara|beach|Sandy resort beach
+Antalya Aquarium|wildlife|Long tunnel aquarium|Antalya Akvaryum
+@New Delhi
+Red Fort|sight|Mughal fortress|Lal Qila
+Humayun's Tomb|sight|Garden tomb before the Taj
+Qutub Minar|sight|Tall medieval tower|Qutb Minar
+India Gate|sight|War memorial, lively at night
+Jama Masjid|temple|Great mosque of Old Delhi
+Chandni Chowk|food|Old Delhi snacks and bazaars
+National Museum|museum|Indian art and history
+Lodhi Garden|park|Tombs among lawns|Lodi Garden
+Akshardham|temple|Vast modern temple
+Gurudwara Bangla Sahib|temple|Sikh temple with free meals
+Lotus Temple|temple|Flower-shaped prayer hall
+Dilli Haat|market|Crafts and regional food
+@Jaipur
+Amber Fort|sight|Hilltop palace fort|Amer Fort
+Hawa Mahal|sight|Palace of winds
+City Palace|sight|Royal courtyards and museum
+Jantar Mantar|sight|Giant stone instruments
+Nahargarh|view|Sunset over the pink city
+Albert Hall Museum|museum|Museum in a grand building
+Johari Bazaar|market|Jewellery and textiles
+Jal Mahal|view|Palace in a lake, seen from the shore
+Galta|temple|Temple pools and monkeys
+Raj Mandir|night|Grand old cinema
+@Kochi
+Chinese Fishing Nets|sight|Shore nets, best at sunset
+Mattancherry Palace|museum|Murals and royal history|Dutch Palace
+Paradesi Synagogue|temple|Old synagogue in Jew Town|Jewish Synagogue
+St. Francis Church|temple|First burial place of Vasco da Gama
+Kerala Folklore Museum|museum|Masks, costumes and woodwork
+Kathakali|culture|Classical dance drama
+Marine Drive|area|Harbour promenade
+Kerala Kathakali Centre|culture|Make-up and evening show
+Cherai Beach|beach|Beach on Vypin island
+@Dubai
+Burj Khalifa|view|World's tallest building. Book ahead
+Dubai Museum|museum|Museum in an old fort. Check if open|Al Shindagha Museum
+Dubai Mall|shop|Huge mall and fountain shows
+Gold Souk|market|Glittering jewellery lanes
+Al Fahidi|area|Old wind-tower quarter
+Jumeirah Mosque|temple|Guided visits for everyone
+Kite Beach|beach|Public beach and food trucks
+Museum of the Future|museum|Ring-shaped museum of ideas
+Dubai Miracle Garden|park|Flower displays in the cool season
+Dubai Creek|water|Cross by cheap abra boat
+La Mer|beach|Beachside cafés
+Ras Al Khor|wildlife|Flamingos beside the city
+@Abu Dhabi
+Sheikh Zayed Grand Mosque|temple|White marble mosque. Dress modestly
+Louvre Abu Dhabi|museum|World art under a light-filled dome
+Qasr Al Watan|sight|Presidential palace open to visitors
+Corniche|beach|Seafront path and beaches
+Qasr Al Hosn|museum|City's oldest building
+Ferrari World|fun|Indoor theme park
+Emirates Palace|sight|Grand hotel for coffee
+Heritage Village|culture|Traditional crafts
+Jubail Mangrove|wildlife|Boardwalk through mangroves
+@Reykjavík
+Hallgrímskirkja|view|Tower views over the city
+Harpa|culture|Glass concert hall
+National Museum of Iceland|museum|Viking age to today|Þjóðminjasafn
+Perlan|museum|Glacier exhibits and a viewing deck
+Sun Voyager|sight|Steel boat sculpture|Sólfar
+Laugardalslaug|water|Big geothermal public pool
+Árbær|museum|Turf houses and old streets
+Sky Lagoon|water|Oceanside hot lagoon
+Nauthólsvík|beach|Geothermal beach
+Bæjarins Beztu|food|Famous hot dog stand
+FlyOver Iceland|fun|Simulated flight over the country
+Kex|night|Hostel bar with live music
+@Vík
+Reynisfjara|beach|Black sand. Stay far from the waves
+Dyrhólaey|view|Sea arch and puffins in summer
+Skógafoss|view|Broad waterfall with a stairway
+Víkurkirkja|view|Hill church above the village|Vik Church
+Icelandic Lava Show|fun|Real molten lava indoors
+Sólheimajökull|hike|Glacier walks with a guide
+Skógar|museum|Turf houses and folk museum|Skogar Museum
+Katla|fun|Ice cave tours leave from the village
+@Akureyri
+Akureyrarkirkja|sight|Landmark church above town|Akureyrarkirkja Church
+Lystigarður|park|Arctic botanical garden|Botanical Garden
+Akureyri Art Museum|museum|Contemporary Icelandic art|Listasafnið
+Sundlaug Akureyrar|water|Popular geothermal pool
+Kjarnaskógur|hike|Woodland trails
+Forest Lagoon|water|Hot pools among trees|Skógarböð
+Hof|culture|Round concert and culture house
+Whale Watching Akureyri|wildlife|Boat trips in the fjord
+@Seoul
+Gyeongbokgung|sight|Grand royal palace|경복궁
+Bukchon Hanok Village|area|Traditional houses. Keep noise down|북촌한옥마을
+Changdeokgung|sight|Palace and secret garden|창덕궁
+National Museum of Korea|museum|Free national treasures|국립중앙박물관
+N Seoul Tower|view|Tower on Namsan|남산서울타워
+Gwangjang Market|food|Pancakes and noodles|광장시장
+Myeongdong|shop|Cosmetics and street food|명동
+Hongdae|night|Music, bars and students|홍대
+Dongdaemun Design Plaza|culture|Curving design centre|동대문디자인플라자
+Insadong|shop|Crafts and teahouses|인사동
+War Memorial of Korea|museum|Free war history museum|전쟁기념관
+Jogyesa|temple|City temple with lanterns|조계사
+@Busan
+Haeundae Beach|beach|Korea's best known beach|해운대해수욕장
+Gamcheon Culture Village|culture|Painted hillside houses|감천문화마을
+Jagalchi Market|food|Large seafood market|자갈치시장
+Haedong Yonggungsa|temple|Temple above the waves|해동용궁사
+Gwangalli Beach|beach|Bridge lights after dark|광안리해수욕장
+Beomeosa|temple|Mountain temple|범어사
+Busan Tower|view|Views from Yongdusan Park|부산타워
+Taejongdae|hike|Sea cliffs and pine woods|태종대
+Museum of Contemporary Art Busan|museum|Art on Eulsukdo island|부산현대미술관
+Spa Land|fun|Large hot spring spa
+@Gyeongju
+Bulguksa|temple|Beautiful Buddhist temple|불국사
+Seokguram|temple|Stone Buddha in a grotto|석굴암
+Gyeongju National Museum|museum|Silla gold and bells|국립경주박물관
+Daereungwon|sight|Grassy royal tombs|대릉원
+Donggung|sight|Palace pond lit at night|동궁과 월지;Anapji
+Cheomseongdae|sight|Ancient observatory|첨성대
+Hwangnidan|area|Cafés in old houses|황리단길
+Namsan|hike|Hill trails with carved Buddhas|경주남산
+@Malé
+National Museum|museum|Royal and early Buddhist objects
+Hukuru Miskiy|temple|Carved coral stone mosque|Friday Mosque
+Fish Market|market|Tuna landings by the harbour
+Artificial Beach|beach|City beach. Cover up when not swimming
+Hulhumalé Beach|beach|Long public beach by bridge or bus|Hulhumale Beach
+Sultan Park|park|Shady park in the centre
+Islamic Centre|temple|Golden-domed mosque
+@Maafushi
+Bikini Beach|beach|Beach where swimwear is allowed
+Maafushi Dive|water|Dive trips and courses
+Water Sports|water|Jet skis, kayaks and snorkelling
+@Buenos Aires
+Teatro Colón|culture|Great opera house with tours
+Cementerio de la Recoleta|sight|Maze of tombs, including Evita's|Recoleta Cemetery
+Plaza de Mayo|area|Political heart of the country
+MALBA|museum|Latin American modern art
+Caminito|area|Coloured street in La Boca, visit by day
+Museo Nacional de Bellas Artes|museum|Free fine art
+El Ateneo Grand Splendid|shop|Bookshop in a theatre
+Feria de San Telmo|market|Sunday antiques and tango|Mercado de San Telmo
+Jardín Japonés|park|Koi ponds and a tea house
+Café Tortoni|food|Historic café
+La Catedral|night|Relaxed tango hall
+Reserva Ecológica|wildlife|Wetland trails by the river
+@Mendoza
+Parque General San Martín|park|Huge park with a lake
+Bodega Catena Zapata|food|Pyramid-shaped winery
+Plaza Independencia|area|Main square with a craft market
+Cerro de la Gloria|view|Hill monument over the city
+Bodega La Rural|museum|Wine museum and tasting
+Mercado Central|market|Lunch counters and empanadas
+Museo del Área Fundacional|museum|Remains of the first city
+Termas Cacheuta|water|Hot springs in the mountains
+@El Calafate
+Glaciarium|museum|Museum about ice, with an ice bar
+Laguna Nimez|wildlife|Flamingos and lakeside trail
+Perito Moreno|view|Giant glacier, a full-day trip
+Centro de Interpretación Histórica|museum|Patagonia's past
+Avenida del Libertador|shop|Chocolate shops and gear
+Cerro Calafate|view|Views of the lake|Balcones de Calafate
+@San José
+Museo del Oro Precolombino|museum|Gold beneath the central plaza
+Teatro Nacional|culture|Elegant national theatre
+Mercado Central|market|Cheap lunches and coffee
+Museo Nacional de Costa Rica|museum|History in a fort with butterflies
+Museo del Jade|museum|Large jade collection
+Parque La Sabana|park|City park and art museum
+Barrio Escalante|food|Restaurant and craft beer district
+Spirogyra|wildlife|Butterfly garden
+@La Fortuna
+Catarata La Fortuna|water|Waterfall with a swimming pool below|La Fortuna Waterfall
+Parque Nacional Volcán Arenal|hike|Lava trails below the volcano|Arenal Volcano National Park
+Mistico|fun|Hanging bridges in the canopy
+Tabacón|water|Hot river gardens
+Baldi|water|Hot spring pools
+Ecotermales|water|Quieter hot springs
+Sky Adventures|fun|Zip lines and an aerial tram
+Bogarin|wildlife|Sloth walks near town
+Arenal 1968|hike|Trail over old lava
+@Tamarindo
+Playa Tamarindo|beach|Main beach for learning to surf
+Playa Langosta|beach|Quieter beach to the south
+Playa Grande|wildlife|Turtle nesting beach in season
+Las Baulas|wildlife|Estuary boat trips and turtles
+Playa Conchal|beach|Beach of crushed shells
+Playa Avellanas|water|Surf beach
+@Dubrovnik
+City Walls|view|Walk around the old town|Gradske zidine;Walls of Dubrovnik
+Lovrijenac|sight|Fort on a sea rock
+Rector's Palace|museum|Gothic palace of the old republic|Knežev dvor
+Lokrum|park|Short ferry to a wooded island
+Banje|beach|Beach facing the old town
+Srđ|view|Cable car or hike above the city|Cable Car;Srd
+Franciscan Monastery|sight|Cloister and old pharmacy
+Stradun|area|Polished main street|Placa
+Buža|night|Bar on the cliffs|Buza
+War Photo Limited|museum|Conflict photography
+@Split
+Diocletian's Palace|sight|Roman palace, now the old town|Dioklecijanova
+Marjan|hike|Pine hill with viewpoints
+Bačvice|beach|Sandy city beach|Bacvice
+Cathedral of Saint Domnius|temple|Climb the bell tower|Katedrala svetog Duje;Sveti Duje
+Galerija Meštrović|museum|Sculptures in a seaside villa|Meštrović
+Riva|area|Seafront promenade
+Pazar|market|Fruit and local cheese|Green Market
+Archaeological Museum|museum|Roman finds from Salona|Arheološki muzej
+Klis|sight|Fortress above the city
+@Zagreb
+Museum of Broken Relationships|museum|Objects from lost loves|Muzej prekinutih veza
+Dolac|market|Red umbrellas and farm produce
+St. Mark's Church|temple|Bright tiled roof|Crkva svetog Marka
+Lotrščak|view|Tower with a noon cannon|Lotrscak
+Maksimir|park|Large park and zoo
+Mirogoj|sight|Grand arcaded cemetery
+Croatian Museum of Naïve Art|museum|Folk-style painting|naivne umjetnosti
+Ban Jelačić|area|Central square|Trg bana
+Tkalčićeva|night|Café and bar street|Tkalčićeva
+Museum of Contemporary Art|museum|Modern art south of the river|suvremene umjetnosti
+@Kathmandu
+Swayambhunath|temple|Hilltop stupa with monkeys|Monkey Temple
+Boudhanath|temple|Huge stupa circled by pilgrims|Boudha Stupa
+Pashupatinath|temple|Sacred Hindu temple by the river
+Kathmandu Durbar Square|sight|Old royal square|Hanuman Dhoka
+Patan Durbar Square|sight|Temples and craft workshops
+Patan Museum|museum|Fine Himalayan metalwork
+Garden of Dreams|park|Calm garden near Thamel
+Thamel|night|Shops, trekking gear and live music
+Asan|market|Spices and brass in the old bazaar
+Narayanhiti|museum|Former royal palace
+Shivapuri|hike|Forest hikes north of the city
+@Pokhara
+Phewa Lake|water|Row a boat below the mountains|Fewa Lake
+World Peace Pagoda|view|Hill walk with lake views|Shanti Stupa
+Sarangkot|view|Sunrise over the Annapurnas
+International Mountain Museum|museum|Climbing and mountain peoples
+Devi's Fall|sight|Waterfall that drops underground|Davis Falls
+Gupteshwor|sight|Cave temple behind the falls
+Lakeside|night|Cafés, music and gear shops
+Tal Barahi|temple|Small temple on a lake island
+Gurkha Memorial Museum|museum|History of Gurkha soldiers
+Bindhyabasini|temple|Hilltop temple in the old town
+Paragliding|fun|Tandem flights from Sarangkot
