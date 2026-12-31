@@ -1,0 +1,255 @@
+=belize|Belize|North America|BZD|belize|12 1 2 3 4 5|60/145/380|Belmopan|Belize dollar, US dollars accepted|English, Kriol, Spanish and Mayan languages
+L Barrier reef, jungle caves and Maya temples in one small country.
+F Rice and beans, fry jacks and lobster in season.
+M Go slow. The road signs say so too.
+J Garifuna Settlement Day drums through Dangriga and Hopkins on November 19.
+G Explore the ATM cave with a licensed guide;Snorkel at Hol Chan
+*San Ignacio|17.158,-89.07,12|Cahal Pech~s~Quiet Maya ruins on a hill|Xunantunich~v~Climb a tall temple above the jungle|San Ignacio Market~k~Fruit and pupusas, best on Saturday~San Ignacio Town Market|Green Iguana Project~w~Meet rescued iguanas~Green Iguana|Actun Tunichil Muknal~f~Swim and climb into a sacred cave. A full day trip~ATM Cave
+*^Caye Caulker|17.745,-88.025,5|The Split~o~Swimming spot and bar~The Split|Hol Chan Marine Reserve~o~Snorkel with rays and nurse sharks~Hol Chan;Caye Caulker Marine Reserve|Iguana Reef~w~Stingrays visit near sunset~Iguana Reef Inn|Seahorse Reserve~w~Tiny seahorses by the shore~Seahorse
+=el-salvador|El Salvador|North America|USD|el-salvador|11 12 1 2 3 4|45/105/260|San Salvador|US dollar|Spanish|!E
+L Surf towns, volcano hikes and pupusas, all a short drive apart.
+F Pupusas with curtido, yuca frita and strong coffee.
+M Greet with "Buenas" when you walk in anywhere.
+J San Salvador's August Festivals honour the city's patron.
+G Surf at El Tunco and El Zonte;Hike the Santa Ana volcano
+*San Salvador|13.70,-89.22,10|Metropolitan Cathedral~t~Resting place of Saint Óscar Romero~Catedral Metropolitana|El Rosario Church~t~A rainbow of stained glass~Iglesia El Rosario|National Palace~s~Grand rooms around a courtyard~Palacio Nacional|Museo Nacional de Antropología~m~From the Maya to now~MUNA;David J. Guzmán|El Boquerón~h~Walk around a volcano crater~Boquerón
+*El Tunco|13.493,-89.383,6|Playa El Tunco~b~Black sand, surf and sunsets~El Tunco|Sunzal~o~A long, friendly surf break~El Sunzal|Tamanique Waterfalls~h~Hike to pools in the hills~Tamanique
+=guatemala|Guatemala|North America|GTQ|guatemala|11 12 1 2 3 4|38/90/250|Guatemala City|Guatemalan quetzal|Spanish and many Mayan languages|!3
+L Volcanoes, Maya cities and bright markets around a deep blue lake.
+F Pepián stew, tamales and some of the world's best coffee.
+M Ask before you photograph people, especially children.
+J Holy Week carpets of flowers cover Antigua's streets.
+G Hike Acatenango to see Fuego erupt;Climb a temple at Tikal for sunrise
+*Antigua|14.557,-90.734,6|Arco de Santa Catalina~s~Yellow arch with a volcano behind~Santa Catalina Arch|Cerro de la Cruz~v~Short walk to a view of the city~Cerro de la Cruz|La Merced Church~t~White-lace front and big fountain~Iglesia de la Merced;La Merced|ChocoMuseo~e~Make your own chocolate|Santo Domingo Museums~m~Ruins and galleries inside a hotel~Casa Santo Domingo|Antigua Market~k~Buses, avocados and everything~Mercado de Antigua;Mercado Municipal
+*Panajachel|14.742,-91.158,9|Lake Atitlán~o~Boats between lakeside villages~Lago de Atitlán;Atitlan|Atitlán Nature Reserve~h~Hanging bridges and monkeys~Reserva Natural Atitlán|Calle Santander~k~Woven cloth and coffee~Santander|San Juan La Laguna~a~Weavers and painted streets~San Juan la Laguna
+*Flores|16.93,-89.892,8|Tikal~s~Maya towers in the jungle. A full day trip~Parque Nacional Tikal|Flores Island~a~A tiny town in a lake~Isla de Flores|ARCAS Wildlife Rescue~w~Rescued jungle animals~ARCAS|Jorge's Rope Swing~o~Swim and swing on the lake~Rope Swing
+=honduras|Honduras|North America|HNL|honduras|2 3 4 5 6|45/105/270|Tegucigalpa|Honduran lempira|Spanish, and English in the Bay Islands|!3
+L Reef diving, macaws and the carved stones of Copán.
+F Baleadas, fried fish and coconut soup.
+M Say "Buen provecho" to people who are eating.
+J La Ceiba's big carnival is held in May.
+G Learn to dive on Utila;See the carvings of Copán
+*Roatán|16.32,-86.57,14|West Bay Beach~b~White sand with a reef just offshore~West Bay|Half Moon Bay~b~Calm bay by the village~Half Moon Bay|Gumbalimba Park~f~Zip lines, macaws and monkeys~Gumbalimba|Carambola Gardens~h~Trails to a reef viewpoint~Carambola Botanical Gardens|Roatán Marine Park~o~Snorkel and dive a protected reef~Roatan Marine Park
+*^Copán Ruinas|14.838,-89.147,6|Copán Archaeological Site~s~Finely carved Maya stones~Ruinas de Copán;Parque Arqueológico Copán;Copan Ruins|Macaw Mountain~w~Rescued macaws and parrots~Macaw Mountain Bird Park|Copán Sculpture Museum~m~A full-size painted temple~Museo de Escultura|Casa K'inich~m~Hands-on Maya museum for families~Casa Kinich
+=nicaragua|Nicaragua|North America|NIO|nicaragua|11 12 1 2 3 4|35/80/210|Managua|Nicaraguan córdoba, US dollars accepted|Spanish|!3
+L Colonial cities, volcano boarding and an island made of two volcanoes.
+F Gallo pinto, nacatamales and vigorón.
+M Avoid talking politics, and don't photograph protests or police.
+J Granada's Poetry Festival has been a February tradition. Check if it's on.
+G Sandboard down Cerro Negro;Cycle around Ometepe
+*Granada|11.93,-85.955,7|Granada Cathedral~t~Bright yellow landmark~Catedral de Granada;Cathedral of Granada|La Merced Church~v~Climb the bell tower~Iglesia La Merced|Las Isletas~o~Boat among hundreds of small islands~Isletas de Granada|Convento San Francisco~m~Stone statues from the lake islands~San Francisco|Mombacho Volcano~h~Cloud forest around a crater~Volcán Mombacho;Mombacho
+*León|12.435,-86.88,7|León Cathedral~v~Walk on the white roof~Catedral de León;Basílica Catedral|Ortiz-Gurdián Art Centre~m~Fine art in old houses~Ortiz Gurdian;Ortiz-Gurdián|Cerro Negro~f~Slide down a black volcano~Cerro Negro|El Calvario Church~t~Colourful carved front~El Calvario
+=panama|Panama|North America|PAB|panama|12 1 2 3 4|50/125/330|Panama City|Panamanian balboa and US dollar|Spanish
+L A skyline, a famous canal, rainforest and islands on two oceans.
+F Sancocho, ceviche and patacones.
+M Dress neatly in the city. Shorts are for the beach.
+J Carnival in Las Tablas is a four-day party before Lent.
+G Stay with Guna families in San Blas;Hike through cloud forest in Boquete
+*Panama City|8.965,-79.54,11|Casco Viejo~a~Old quarter of plazas and rooftops~Casco Antiguo|Miraflores Locks~s~Watch ships pass through the canal~Esclusas de Miraflores;Miraflores|Metropolitan Natural Park~h~Rainforest inside the city~Parque Natural Metropolitano|Biomuseo~m~Bright building about nature|Ancon Hill~v~Sloths, toucans and city views~Cerro Ancón;Ancon|Mercado de Mariscos~e~Ceviche by the bay
+*Boquete|8.78,-82.435,9|Lost Waterfalls~h~Three falls in the forest~The Lost Waterfalls;Lost Waterfalls|Pipeline Trail~h~Look for quetzals~Pipeline|Boquete Tree Trek~f~Hanging bridges and zip lines~Tree Trek|Mi Jardín es Su Jardín~p~A private garden open to all~Mi Jardin es su Jardin
+*^Bocas del Toro|9.34,-82.245,10|Starfish Beach~b~Look, but don't lift the starfish~Playa Estrella;Estrella|Red Frog Beach~b~Jungle trail to a surf beach~Red Frog|Bluff Beach~b~Long, wild sand~Playa Bluff|Finca Los Monos~p~Garden walks with a guide~Los Monos
+=greenland|Greenland|North America|DKK|denmark|6 7 8 9 3 4|140/310/750|Nuuk|Danish krone|Greenlandic, Danish and some English
+L Icebergs the size of cities, bright wooden houses and real silence.
+F Halibut, musk ox and suaasat soup.
+M Ask before you take someone's picture. Never touch sled dogs.
+J National Day is June 21, the longest day.
+G Sail among icebergs in Disko Bay;Walk part of the Arctic Circle Trail
+*Nuuk|64.18,-51.72,9|Greenland National Museum~m~Mummies, boats and Norse finds~Nunatta Katersugaasivia;National Museum|Katuaq~c~Culture centre shaped like northern lights|Hans Egede Statue~v~Hill over the old harbour~Hans Egede|Nuuk Art Museum~m~Greenlandic art~Nuuk Kunstmuseum
+*^Ilulissat|69.22,-51.10,8|Ilulissat Icefjord~v~Walk to a river of giant icebergs~Icefjord;Kangia|Icefjord Centre~m~Beautiful building about ice~Isfjordscenter;Icefjord Center|Knud Rasmussen Museum~m~The polar explorer's home~Knud Rasmussen;Ilulissat Museum|Zion's Church~t~Dark wooden church by the bay~Zions Kirke;Zion
+=bermuda|Bermuda|North America|BMD|bermuda|4 5 6 7 8 9 10|160/340/750|Hamilton|Bermudian dollar, US dollars accepted|English|1
+L Pink sand, pastel cottages and shipwrecks in clear water.
+F Fish chowder, fish sandwiches and a Dark 'n Stormy.
+M Say good morning to everyone, even the bus driver.
+J Cup Match in late July or early August is a two-day cricket party.
+G Snorkel at Tobacco Bay;Walk the old Railway Trail
+*Hamilton|32.293,-64.783,8|Horseshoe Bay~b~The famous pink beach~Horseshoe Bay Beach|Gibbs Hill Lighthouse~v~Old iron lighthouse with views~Gibb's Hill Lighthouse|Bermuda Aquarium, Museum and Zoo~w~Small and well loved~Bermuda Aquarium|Front Street~a~Harbour shops and balconies|Masterworks Museum~m~Bermuda seen by great painters~Masterworks|Fort Hamilton~p~Fern-filled moat and views
+*St. George's|32.38,-64.68,6|Tobacco Bay~o~Snorkel among limestone rocks~Tobacco Bay Beach|St. Peter's Church~t~Old white church with cedar beams~St Peter's Church|Crystal Cave~s~Clear water under the ground~Crystal and Fantasy Caves;Crystal & Fantasy Caves|Fort St. Catherine~s~Fort by the beach~Fort St Catherine|King's Square~a~Heart of the old town
+=st-pierre-and-miquelon|St. Pierre and Miquelon|North America|EUR|st-pierre-and-miquelon|6 7 8 9|90/190/330|Saint-Pierre|Euro|French|1
+L A little piece of France just off the coast of Newfoundland.
+F Fresh baguettes, cod and pâtisserie.
+M Say "Bonjour" before you ask anything.
+J Bastille Day and the Basque Festival brighten the summer.
+G Take the boat to L'Île-aux-Marins;See seals on Miquelon
+*Saint-Pierre|46.778,-56.178,5|L'Arche Museum~m~The guillotine and island life~Musée de l'Arche;L'Arche|L'Île-aux-Marins~a~An abandoned fishing village by boat~Île aux Marins;Ile aux Marins|Les Salines~a~Colourful fishing huts~Salines|Saint-Pierre Cathedral~t~Stone church by the harbour~Cathédrale|Heritage Museum~m~Fishing and Prohibition days~Musée Héritage;Heritage
+=bolivia|Bolivia|South America|BOB|bolivia|5 6 7 8 9 10|32/75/200|Sucre|Bolivian boliviano|Spanish, Quechua, Aymara and others
+L Salt flats like mirrors, cable cars over La Paz and Amazon wetlands.
+F Salteñas, silpancho and quinoa soup.
+M Take the first two days slowly. The altitude is serious.
+J Oruro Carnival fills the streets with masked dancers before Lent.
+G Cross the Uyuni salt flats;Cycle the old Yungas road with a guide
+*La Paz|-16.50,-68.135,8|Mi Teleférico~v~Cable cars across the city~Teleférico;Mi Teleferico|Witches' Market~k~Herbs and charms~Mercado de las Brujas|Plaza Murillo~a~Politics and pigeons|Valle de la Luna~h~Odd clay towers~Valley of the Moon|Museo Nacional de Etnografía~m~Masks and feathers~MUSEF|San Francisco Church~t~Stone church full of carved detail~Basílica de San Francisco
+*Sucre|-19.045,-65.26,7|Casa de la Libertad~s~Where independence was signed|La Recoleta~v~Arches over white roofs~Recoleta|ASUR Museum~m~Living textile art~Museo de Arte Indígena;ASUR|Cal Orck'o~s~A wall of dinosaur footprints~Parque Cretácico|Mercado Central~e~Juices and lunch stalls
+*Uyuni|-20.46,-66.825,9|Train Cemetery~s~Rusting engines in the desert~Cementerio de Trenes|Salar de Uyuni~v~The great salt flats. A full day trip~Salar|Uyuni Market~k~Knitwear and snacks~Mercado
+=chile|Chile|South America|CLP|chile|10 11 12 1 2 3|60/135/360|Santiago|Chilean peso|Spanish
+L The driest desert, giant glaciers and the stone faces of Easter Island.
+F Empanadas, completos, seafood stew and Carménère.
+M Dinner starts late, often after nine.
+J Fiestas Patrias on September 18 means dancing, kites and barbecue.
+G Trek in Torres del Paine;Stargaze in the Atacama
+*Santiago|-33.437,-70.645,8|Cerro San Cristóbal~v~Cable car over the city~San Cristóbal;Parque Metropolitano|Museum of Memory and Human Rights~m~The dictatorship years~Museo de la Memoria|La Chascona~s~Pablo Neruda's playful home|Mercado Central~e~Seafood lunches|Plaza de Armas~a~Cathedral and chess players|Barrio Lastarria~a~Cafés and street stalls~Lastarria|Chilean Museum of Pre-Columbian Art~m~Ancient art of the Americas~Museo Chileno de Arte Precolombino
+*San Pedro de Atacama|-22.912,-68.20,14|Valle de la Luna~v~Dunes and salt at sunset~Moon Valley|Pukará de Quitor~h~Fort ruins with views~Pukara de Quitor|Laguna Cejar~o~Float in salty water~Cejar|Meteorite Museum~m~Touch a rock from space~Museo del Meteorito|El Tatio~v~Geysers, best at sunrise~Géiseres del Tatio
+*^Hanga Roa|-27.145,-109.42,11|Ahu Tahai~v~Statues at sunset, a walk from town~Tahai|Rano Raraku~s~The quarry where the moai were carved|Orongo~s~Clifftop village by a crater~Rano Kau|Anakena~b~White sand, palms and moai~Playa Anakena|Father Sebastian Englert Museum~m~Island history~Museo Antropológico Padre Sebastián Englert;Englert
+=ecuador|Ecuador|South America|USD|ecuador|6 7 8 9 12 1|40/105/420|Quito|US dollar|Spanish and Kichwa|!E
+L Galápagos wildlife, Andean markets and cloud forest in a compact country.
+F Locro de papa, encebollado and fresh chocolate.
+M Give yourself a day to adjust to the altitude in Quito.
+J Mama Negra parades through Latacunga in autumn.
+G Snorkel with sea lions in the Galápagos;Hike the Quilotoa Loop
+*Quito|-0.20,-78.495,10|Church of the Society of Jesus~t~Covered in gold leaf~Iglesia de la Compañía;La Compañía|Basílica del Voto Nacional~v~Climb the towers|TelefériQo~v~Cable car up the volcano~Teleférico;Teleferico|Plaza Grande~a~The old town's main square~Plaza de la Independencia|La Capilla del Hombre~m~Guayasamín's powerful art~Capilla del Hombre;Guayasamín|El Panecillo~v~Winged statue on a hill. Take a taxi~Panecillo
+*^Puerto Ayora|-0.745,-90.315,9|Charles Darwin Research Station~w~Baby giant tortoises~Charles Darwin|Tortuga Bay~b~Marine iguanas on white sand|Las Grietas~o~Swim between rock walls~Grietas|El Chato~w~Giant tortoises in the highlands~Rancho Primicias;Primicias|Fish Market~a~Sea lions and pelicans beg for scraps~Muelle de los Pescadores
+*Cuenca|-2.898,-79.005,7|New Cathedral~t~Blue domes over the square~Catedral de la Inmaculada;Catedral Nueva|Pumapungo Museum~m~Inca ruins and many cultures~Museo Pumapungo;Pumapungo|Homero Ortega~S~Real Panama hats|Mirador de Turi~v~City view, good after dark~Turi|Mercado 10 de Agosto~e~Roast pork and juices~10 de Agosto
+=guyana|Guyana|South America|GYD|guyana|9 10 11 2 3 4|60/150/420|Georgetown|Guyanese dollar|English and Guyanese Creole|!3
+L Kaieteur Falls, giant otters and rainforest that goes on forever.
+F Pepperpot, cook-up rice and roti with curry.
+M Say good morning when you enter a shop or minibus.
+J Mashramani floats and music fill the streets on February 23.
+G Fly to Kaieteur Falls;Stay in an Indigenous-run lodge in the Rupununi
+*Georgetown|6.81,-58.16,8|St. George's Cathedral~t~One of the tallest wooden churches~St George's Cathedral|Stabroek Market~k~Iron clock tower market. Watch your bag~Stabroek|Guyana National Museum~m~Meet the giant sloth~National Museum|Botanical Gardens~w~Feed grass to manatees~Botanical Garden|Seawall~a~Sunday evenings by the ocean~Sea Wall|Walter Roth Museum~m~Indigenous peoples of Guyana~Walter Roth
+=paraguay|Paraguay|South America|PYG|paraguay|4 5 6 7 8 9|35/80/190|Asunción|Paraguayan guaraní|Spanish and Guaraní
+L Jesuit ruins, cold tereré and a slow river capital.
+F Sopa paraguaya, chipa and grilled beef.
+M Share the tereré cup, and say "gracias" only when you've had enough.
+J San Juan nights in June have fire games and street food.
+G Visit the Jesuit missions at Trinidad;Look for wildlife in the Chaco
+*Asunción|-25.285,-57.62,9|Palacio de los López~s~Pink palace by the bay, lit at night~Palacio de López;Palacio de Gobierno|Museo del Barro~m~Folk and modern art|Costanera~a~Riverside evening walk~Costanera de Asunción|Mercado 4~k~A maze of stalls~Mercado Cuatro|National Pantheon of the Heroes~s~Domed memorial~Panteón Nacional de los Héroes;Panteón|Loma San Jerónimo~a~Painted hillside lanes~San Jerónimo
+*Encarnación|-27.33,-55.865,9|San José Beach~b~River beach with a long promenade~Playa San José|Jesuit Mission of Trinidad~s~Red stone ruins outside town~Santísima Trinidad;Trinidad|Costanera de Encarnación~a~Sunset by the river~Costanera|Sambódromo~n~Home of the summer carnival~Sambodromo
+=suriname|Suriname|South America|SRD|suriname|2 3 4 8 9 10 11|50/115/260|Paramaribo|Surinamese dollar|Dutch and Sranan Tongo
+L Wooden Dutch streets, rainforest villages and food from four continents.
+F Pom, roti, bami and saoto soup.
+M Ask before photographing people in Maroon and Indigenous villages.
+J Keti Koti on July 1 celebrates the end of slavery.
+G Travel upriver to a Maroon village;Watch turtles nest at Galibi
+*Paramaribo|5.825,-55.16,8|Fort Zeelandia~m~Riverside fort and museum~Surinaams Museum|Saint Peter and Paul Cathedral~t~Huge wooden cathedral~Kathedraal;Petrus en Paulus|Central Market~k~Fruit, fish and herbs~Centrale Markt|Palmentuin~p~Garden of tall palms|Independence Square~a~Green square by the palace~Onafhankelijkheidsplein|Neveh Shalom Synagogue~t~Side by side with a mosque~Neve Shalom
+=uruguay|Uruguay|South America|UYU|uruguay|11 12 1 2 3|65/145/380|Montevideo|Uruguayan peso|Spanish
+L Quiet Atlantic beaches, gaucho country and long riverside sunsets.
+F Chivito sandwiches, grilled beef and dulce de leche.
+M Carry your mate and share it.
+J Montevideo's Carnival lasts about forty days.
+G Walk the dunes to Cabo Polonio;Ride horses on an estancia
+*Montevideo|-34.905,-56.18,9|Ciudad Vieja~a~The old quarter|Mercado del Puerto~e~Smoky barbecue hall|Palacio Salvo~s~A grand, odd tower~Salvo|Teatro Solís~c~Elegant old theatre~Solís|Rambla of Montevideo~a~Miles of waterfront. Go at sunset~Rambla|Tristán Narvaja Market~k~Sunday street market~Feria de Tristán Narvaja;Tristán Narvaja
+*Colonia del Sacramento|-34.47,-57.845,6|Barrio Histórico~a~Cobbled Portuguese streets~Historic Quarter|Colonia Lighthouse~v~Climb for river views~Faro de Colonia;Faro|Portuguese Museum~m~Maps and old rooms~Museo Portugués|Calle de los Suspiros~a~The street of sighs~Street of Sighs|Plaza de Toros Real de San Carlos~s~Restored old bullring~Real de San Carlos
+*Punta del Este|-34.945,-54.935,11|La Mano~s~Giant fingers in the sand~Los Dedos;Monumento La Mano;Monumento al Ahogado|Casapueblo~m~White cliffside art house~Museo Casapueblo|Playa Brava~b~Surf side of town|Isla de Lobos~w~Boat trip to a big sea lion colony~Lobos
+=venezuela|Venezuela|South America|VES|venezuela|12 1 2 3 4|50/125/280|Caracas|Venezuelan bolívar, US dollars widely used|Spanish|!3V
+L Angel Falls, table mountains and Caribbean islands.
+F Arepas, pabellón criollo and cachapas.
+M Greet with one kiss on the cheek.
+J The Dancing Devils of Yare perform at Corpus Christi.
+G Boat to the foot of Angel Falls;Trek Mount Roraima
+*Caracas|10.495,-66.88,10|Teleférico de Caracas~v~Cable car over the mountain~Teleférico Warairarepano;Warairarepano;Teleférico|Museum of Contemporary Art~m~A strong modern collection~Museo de Arte Contemporáneo|Birthplace of Simón Bolívar~s~The liberator's family home~Casa Natal del Libertador|Parque del Este~p~Large city park~Francisco de Miranda|National Pantheon~s~Resting place of Bolívar~Panteón Nacional
+=french-guiana|French Guiana|South America|EUR|french-guiana|8 9 10 11|80/170/330|Cayenne|Euro|French and Guianese Creole
+L Rockets, rainforest and the haunting Salvation Islands.
+F Bouillon d'awara, blaff and smoked fish.
+M A polite "Bonjour" opens every door.
+J Carnival runs for weeks, with masked Touloulou balls.
+G Watch a rocket launch from Kourou;Boat out to Devil's Island's neighbours
+*Cayenne|4.93,-52.31,9|Place des Palmistes~a~Tall palms and food trucks~Palmistes|Cayenne Market~k~Spices, soup and juice~Marché Central;Marché de Cayenne|Fort Cépérou~v~Small hill over the city~Ceperou|Alexandre-Franconie Museum~m~Butterflies and prison paintings~Musée Alexandre-Franconie;Franconie|Rorota Trail~h~Look for sloths and monkeys~Sentier du Rorota;Rorota
+*Kourou|5.165,-52.655,9|Guiana Space Centre~m~Tour Europe's spaceport. Book ahead~Centre Spatial Guyanais;Musée de l'Espace|Salvation Islands~s~Old prison islands by boat~Îles du Salut;Iles du Salut|Dreyfus Tower~s~Old signal tower by the sea~Tour Dreyfus
+=falkland-islands|Falkland Islands|South America|FKP|falkland-islands|11 12 1 2 3|130/280/560|Stanley|Falkland Islands pound|English
+L Penguins by the thousand, white beaches and big southern skies.
+F Lamb, fresh squid and proper teatime cakes.
+M Keep your distance from wildlife and close every gate.
+J Stanley's sports meeting brings races between Christmas and New Year.
+G Watch king penguins at Volunteer Point;Fly to Sea Lion Island
+*Stanley|-51.695,-57.85,8|Christ Church Cathedral~t~Whalebone arch outside~Christ Church|Gypsy Cove~w~Penguins and pale sand~Gypsy Cove|Historic Dockyard Museum~m~Shipwrecks, war and island life~Falkland Islands Museum;Dockyard Museum|1982 Liberation Memorial~s~Remembering the 1982 war~Liberation Memorial|Totem Pole~s~Signs to homes far away
+=anguilla|Anguilla|Caribbean|XCD|anguilla|12 1 2 3 4|150/350/950|The Valley|Eastern Caribbean dollar, US dollars accepted|English|1
+L Flat, quiet and lined with some of the finest sand in the Caribbean.
+F Grilled crayfish, johnny cakes and barbecue ribs.
+M Swimwear is for the beach. Cover up in town.
+J Summer Festival brings boat races and music in early August.
+G Kayak to Little Bay;Sail to Sandy Island for lunch
+*The Valley|18.205,-63.06,11|Shoal Bay East~b~Powder sand and easy snorkelling~Shoal Bay|Meads Bay~b~Long beach with good restaurants~Meads Bay|Heritage Collection Museum~m~Island life in small rooms~Heritage Collection|Sandy Ground~n~Beach bars and live music~Sandy Ground|Wallblake House~s~Old plantation house~Wallblake|Rendezvous Bay~b~Curving bay facing St. Maarten~Rendezvous Bay
+=bonaire|Bonaire|Caribbean|USD|bonaire-sint-eustatius-saba|12 1 2 3 4 5 6 7 8|100/210/460|Kralendijk|US dollar|Papiamentu, Dutch, English and Spanish|1
+L One of the world's easiest shore dives, plus flamingos and pink salt.
+F Kabritu stobá, grilled lionfish and funchi.
+M Use reef-safe sunscreen and never touch the coral.
+J Simadan harvest celebrations run through spring.
+G Dive or snorkel straight from the shore;Learn to windsurf at Lac Bay
+*Kralendijk|12.15,-68.27,14|Bonaire National Marine Park~o~Buy a pass, then snorkel from shore~Marine Park;STINAPA|Klein Bonaire~o~Water taxi to an empty island|Lac Bay~o~Shallow, windy and warm~Sorobon;Lac Bay|Donkey Sanctuary~w~Hundreds of rescued donkeys~Donkey Sanctuary Bonaire|Te Amo Beach~b~Easy swim near town~Te Amo|Salt Pans~v~Pink water and white hills~Salt Pier
+=british-virgin-islands|British Virgin Islands|Caribbean|USD|british-virgin-islands|12 1 2 3 4|140/320/900|Road Town|US dollar|English
+L Sixty islands, steady winds and beach bars you sail between.
+F Conch fritters, lobster and Painkiller cocktails.
+M A "good morning" comes before any question.
+J Emancipation Festival fills early August with parades.
+G Learn to sail;Scramble through The Baths
+*Road Town|18.425,-64.63,12|Cane Garden Bay~b~Calm water and beach bars~Cane Garden Bay|Sage Mountain National Park~h~Forest trails at the top~Sage Mountain|J.R. O'Neal Botanic Gardens~p~Shady garden in town~Botanic Gardens|Callwood Rum Distillery~e~Old stone rum works~Callwood|Smuggler's Cove~b~Quiet western beach~Smugglers Cove
+*^Spanish Town|18.45,-64.43,9|The Baths~o~Giant boulders and sea pools~The Baths National Park|Devil's Bay~b~Beach at the end of the boulder trail~Devils Bay|Spring Bay~b~Boulders without the crowds|Gorda Peak~h~Short climb to a view~Gorda Peak National Park|Savannah Bay~b~Empty white curve~Savannah Bay
+=cayman-islands|Cayman Islands|Caribbean|KYD|cayman-islands|12 1 2 3 4|150/330/800|George Town|Cayman Islands dollar, US dollars accepted|English
+L Stingrays, sheer reef walls and one long, perfect beach.
+F Conch stew, fish fry and rum cake.
+M Dress up a little for dinner on Seven Mile Beach.
+J Pirates Week lands in November.
+G Dive the wall off Grand Cayman;Paddle a glowing bay after dark
+*George Town|19.315,-81.375,9|Seven Mile Beach~b~Soft sand and calm water~Seven Mile|Stingray City~o~Stand among rays on a sandbar~Stingray City|Cayman Islands National Museum~m~Seafaring history~National Museum|Camana Bay~a~Shops and an observation tower~Camana Bay|Smith Cove~o~Small cove for snorkelling~Smith's Cove;Smith Barcadere|National Gallery of the Cayman Islands~m~Free island art~National Gallery
+*Rum Point|19.36,-81.27,8|Rum Point Beach~b~Hammocks and shallow water~Rum Point|Starfish Point~w~Look, but leave them in the water~Starfish Point|Queen Elizabeth II Botanic Park~p~Rare blue iguanas~Botanic Park|Crystal Caves~s~Caves under the forest~Cayman Crystal Caves
+=guadeloupe|Guadeloupe|Caribbean|EUR|guadeloupe|12 1 2 3 4 5|80/170/380|Basse-Terre|Euro|French and Guadeloupean Creole
+L A butterfly-shaped island with a volcano on one wing and beaches on the other.
+F Bokit sandwiches, accras and colombo curry.
+M Greet a whole room with "Bonjour".
+J Carnival builds from January to Ash Wednesday.
+G Hike La Soufrière;Snorkel the Cousteau Reserve
+*Pointe-à-Pitre|16.24,-61.53,11|Memorial ACTe~m~Slavery and memory by the harbour~Mémorial ACTe|Spice Market~k~Vanilla, rum and flowers~Marché aux Épices;Marché Saint-Antoine|Guadeloupe Aquarium~w~Mangroves and turtles~Aquarium de la Guadeloupe|Fort Fleur d'Épée~v~Old fort with sea views~Fleur d'Epée|Gosier Islet~b~Tiny island by boat or kayak~Îlet du Gosier;Ilet du Gosier
+*Deshaies|16.30,-61.79,8|Grande Anse Beach~b~Golden sand under palms~Plage de Grande Anse;Grande Anse|Deshaies Botanical Garden~p~Parrots, ponds and flowers~Jardin Botanique de Deshaies;Jardin Botanique|Plage de la Perle~b~Wild beach with a red rock view~La Perle
+*^Terre-de-Haut|15.865,-61.585,4|Fort Napoléon~v~Cactus garden over a famous bay~Fort Napoleon|Plage de Pompierre~b~Sheltered curve of sand~Pompierre|Pain de Sucre~o~Snorkel by a rock tower~Pain de Sucre|Le Chameau~h~Walk to the highest point~Chameau
+=martinique|Martinique|Caribbean|EUR|martinique|12 1 2 3 4 5|85/180/400|Fort-de-France|Euro|French and Martinican Creole
+L French bakeries, rum estates and a sleeping volcano above the sea.
+F Accras, poulet boucané and ti' punch.
+M Say "Bonjour", then ask.
+J Vaval, king of Carnival, is burned on Ash Wednesday.
+G Hike Mount Pelée;Swim with care near turtles at Anse Dufour
+*Fort-de-France|14.61,-61.07,8|Schoelcher Library~s~Colourful iron library shipped from Paris~Bibliothèque Schœlcher;Bibliothèque Schoelcher|Balata Garden~p~Treetop bridges and lilies~Jardin de Balata|Grand Marché~k~Spices and lunch upstairs~Grand Marché Couvert;Marché couvert|Fort Saint-Louis~s~Harbour fort tours~Fort Saint Louis|La Savane~a~Big green square~La Savane
+*Les Trois-Îlets|14.53,-61.055,8|Anse Dufour~o~Turtles in a fishing cove~Anse Dufour|Pagerie Museum~m~Birthplace of Empress Joséphine~Musée de la Pagerie;La Pagerie|Anse Mitan~b~Easy beach near the ferry~Anse Mitan|Savane des Esclaves~m~Village life rebuilt by hand~Savane des esclaves
+*Sainte-Anne|14.42,-60.88,7|Les Salines~b~The island's most famous beach~Grande Anse des Salines;Plage des Salines|Petrified Savanna~h~Dry, moon-like coast walk~Savane des Pétrifications|Pointe Marin~b~Family beach with a view~Pointe Marin
+=montserrat|Montserrat|Caribbean|XCD|montserrat|12 1 2 3 4|90/180/330|Brades (Plymouth is buried)|Eastern Caribbean dollar|English|1
+L A green island with an active volcano and a capital buried in ash.
+F Goat water stew and fresh mango.
+M Never enter the closed zone without permission and a guide.
+J St. Patrick's Week in March mixes Irish and African roots.
+G Tour the edge of buried Plymouth;Hike the Oriole Trail
+*Brades|16.785,-62.205,7|Montserrat Volcano Observatory~v~See the volcano and the science~Volcano Observatory|Rendezvous Beach~b~The one white-sand beach~Rendezvous|Little Bay~b~Beach bars by the port~Little Bay Beach|National Museum of Montserrat~m~Before and after the eruption~Montserrat National Trust;National Trust|Runaway Ghaut~s~A roadside spring with a legend~Runaway
+=puerto-rico|Puerto Rico|Caribbean|USD|usa|12 1 2 3 4|85/200/500|San Juan|US dollar|Spanish and English
+L Salsa, blue cobblestones, rainforest and bays that glow in the dark.
+F Mofongo, lechón and piña colada.
+M Say "Buenas" and jump into the conversation.
+J The San Sebastián Street Festival fills Old San Juan in January.
+G Kayak a glowing bay;Hike in El Yunque
+*San Juan|18.455,-66.085,9|Castillo San Felipe del Morro~s~Mighty fort over the Atlantic~El Morro|Old San Juan~a~Colourful streets and bars~Viejo San Juan|Castillo San Cristóbal~s~The largest Spanish fort in the Americas~San Cristóbal|La Placita de Santurce~n~Market by day, dancing by night~La Placita|Museo de Arte de Puerto Rico~m~Five centuries of island art~Museum of Art|Condado Beach~b~City beach. Watch the currents~Condado
+*Ponce|18.01,-66.61,9|Parque de Bombas~s~Red-and-black firehouse|Museo de Arte de Ponce~m~A famous collection. Check if it's open~Museo de Arte de Ponce|Castillo Serrallés~s~Rum family mansion with views~Serralles|La Guancha~a~Boardwalk with pelicans~La Guancha|Hacienda Buena Vista~s~Restored coffee farm~Buena Vista
+*Rincón|18.345,-67.25,7|Domes Beach~o~Surfing and winter whales~Domes|Punta Higüero Lighthouse~v~Whale watching and sunsets~Faro de Punta Higüero;El Faro|Steps Beach~o~Snorkel the reserve~Tres Palmas;Steps|Rincón Art Walk~k~Thursday evening stalls~Art Walk;Farmers Market
+=saba|Saba|Caribbean|USD|bonaire-sint-eustatius-saba|12 1 2 3 4 5|115/220/400|The Bottom|US dollar|English and Dutch|1
+L One steep green peak, tidy cottages and spectacular diving. No beaches needed.
+F Goat stew, lobster and spiced Saba liqueur.
+M Wave at every passing car.
+J Saba Day is the first Friday of December.
+G Climb Mount Scenery;Dive the sea pinnacles
+*Windwardside|17.63,-63.232,5|Mount Scenery~h~1,064 steps into cloud forest~Mt. Scenery;Mt Scenery|Harry L. Johnson Museum~m~A sea captain's cottage~Johnson Museum|The Ladder~h~The old way ashore, cut in rock~Ladder|Saba Heritage Center~m~Lace, sailors and island history~Heritage|Saba National Marine Park~o~Reef and pinnacle dives~Saba Conservation;Sea Saba
+=st-barths|St. Barths|Caribbean|EUR|st-martin-and-st-barthelemy|12 1 2 3 4|190/480/1500|Gustavia|Euro|French and English|1
+L Small, chic and hilly, with fourteen or so lovely beaches open to everyone.
+F French bakeries for breakfast, grilled fish for lunch.
+M Say "Bonjour" first. Topless is fine, but nude bathing isn't.
+J The Bucket Regatta brings giant sailing yachts in March.
+G Hike to Colombier Beach;Surf at Lorient
+*Gustavia|17.905,-62.835,6|Shell Beach~b~Tiny shells and sunset drinks|Colombier Beach~h~Reached only on foot or by boat~Plage de Colombier;Colombier|Saline Beach~b~Wild sand behind the dunes~Plage de Saline;Saline|St. Jean Beach~b~Planes land just over your head~Plage de Saint-Jean;St Jean;Saint Jean|Fort Gustave~v~Lighthouse and harbour views~Fort Gustav|Wall House Museum~m~Swedish and French island history~Wall House
+=st-eustatius|St. Eustatius|Caribbean|USD|bonaire-sint-eustatius-saba|12 1 2 3 4 5|100/190/320|Oranjestad|US dollar|English and Dutch|1
+L A quiet volcano island that was once one of the busiest ports in the world.
+F Stewed goat, fresh lobster and johnny cakes.
+M Everyone says hello here, so say it back.
+J Statia Day on November 16 marks the first salute to the American flag.
+G Hike into The Quill crater;Dive wrecks and old anchors
+*Oranjestad|17.483,-62.983,5|The Quill~h~Rainforest inside a volcano~Quill|Fort Oranje~s~Cannons over the bay|St. Eustatius Museum~m~Blue beads and trading days~Simon Doncker;Eustatius Historical Foundation|Zeelandia Beach~b~Wild Atlantic sand. Not for swimming~Zeelandia|Honen Dalim Synagogue~s~Yellow-brick ruins from 1739~Honen Dalim
+=turks-and-caicos|Turks and Caicos Islands|Caribbean|USD|turks-and-caicos-islands|12 1 2 3 4 5|160/370/1000|Cockburn Town|US dollar|English|!T
+L Grace Bay's blinding white sand and a huge barrier reef.
+F Conch salad, cracked conch and grilled lobster.
+M Never bring a single bullet in your bag. The penalties are severe.
+J Junkanoo drums ring in the New Year.
+G Snorkel right off the beach;Kayak the mangroves of Mangrove Cay
+*Providenciales|21.785,-72.22,14|Grace Bay Beach~b~Often called the world's best beach~Grace Bay|Bight Reef~o~Snorkel from the shore~Coral Gardens;Bight Reef|Chalk Sound~o~Turquoise lagoon for kayaks~Chalk Sound National Park|Island Fish Fry~e~Food and music on Thursday evenings~Fish Fry|Taylor Bay~b~Shallow and quiet~Taylor Bay|Sapodilla Hill~v~Names carved by sailors~Sapodilla
+*^Cockburn Town|21.465,-71.14,8|Turks and Caicos National Museum~m~The oldest shipwreck in the Americas~National Museum|Governor's Beach~b~Calm, with a wreck to see~Governors Beach|Grand Turk Lighthouse~v~Cliffs and whales in winter~Lighthouse
+=us-virgin-islands|US Virgin Islands|Caribbean|USD|usa|12 1 2 3 4 5|120/280/700|Charlotte Amalie|US dollar|English
+L Three islands, one national park and swimming coves all around.
+F Pates, conch and Cruzan rum.
+M Start with "Good morning" or "Good afternoon". It matters.
+J Crucian Christmas Festival runs into January.
+G Snorkel the underwater trail at Trunk Bay;Hike the Reef Bay Trail
+*Charlotte Amalie|18.342,-64.93,9|Magens Bay~b~A deep, calm bay~Magens Bay Beach|Blackbeard's Castle~s~Old watchtower. Check if it's open~Blackbeard|99 Steps~a~Brick stairs from Danish days~99 Steps|St. Thomas Synagogue~t~Sand floors and long history~Synagogue|Coral World~w~See the reef without diving~Coral World Ocean Park|Mountain Top~v~Views and banana daiquiris
+*^Cruz Bay|18.335,-64.78,8|Trunk Bay~o~Snorkel trail and white sand~Trunk Bay Beach|Virgin Islands National Park~h~Trails to ruins and coves~Virgin Islands National Park Visitor Center|Cinnamon Bay~b~Long beach under the hills~Cinnamon Bay|Honeymoon Beach~b~Walk or kayak there~Honeymoon|Annaberg Sugar Plantation~s~Windmill ruins~Annaberg
+*^Christiansted|17.747,-64.70,10|Christiansted National Historic Site~s~Yellow Danish fort~Fort Christiansvaern;Fort Christiansværn|Buck Island~o~Reef trail by boat~Buck Island Reef|Cruzan Rum Distillery~e~Tours and tastings~Cruzan|Christiansted Boardwalk~a~Harbour bars and lights~Boardwalk

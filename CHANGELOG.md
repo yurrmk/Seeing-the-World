@@ -2,6 +2,15 @@
 
 Newest first. Each release has a matching `v` tag.
 
+## Next
+
+- Every country in the world, plus island territories and Antarctica: 244 places, each with a guide, a photo and rough costs. Places under a "do not travel" warning show it and are never suggested.
+- Trip planner built around a budget: nine kinds of cost, savings when it's over, and three versions of every trip.
+- Day by day itineraries with real places to see, stay and eat in all of them. Every part can be changed.
+- My trips, with copies, side by side comparison, PDF itineraries and budget files.
+- Saved places, stays and flights are kept in the customer's account when the server runs the site.
+- Live flight and hotel searches, off until partner keys are added.
+
 ## 1.0.0
 
 - Customer accounts with email confirmation and password reset. Trips are saved to the account.

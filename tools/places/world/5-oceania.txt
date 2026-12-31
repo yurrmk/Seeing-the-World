@@ -1,0 +1,189 @@
+=fiji|Fiji|Oceania|FJD|fiji|5 6 7 8 9 10|55/160/600|Suva|Fijian dollar|English, Fijian and Fiji Hindi
+L Coral islands, village welcomes and a "Bula!" at every corner.
+F Kokoda, lovo feasts and roti parcels.
+M Bring kava root as a gift when you visit a village, and take off your hat.
+J Suva's Hibiscus Festival is held around August.
+G Island hop through the Yasawas;Dive the soft coral reefs
+*Nadi|-17.78,177.42,12|Sri Siva Subramaniya Temple~t~Brightly painted Hindu temple~Sri Siva Subramaniya|Garden of the Sleeping Giant~p~Orchids below the hills~Sleeping Giant|Port Denarau~o~Boats to the islands~Denarau Marina|Sabeto Hot Springs~o~Mud pools and warm water~Tifajek;Mud Pool|Wailoaloa Beach~b~Easygoing beach with hostels~Wailoaloa;New Town Beach|Nadi Market~k~Kava, fruit and spices~Nadi Produce Market
+*Suva|-18.14,178.435,8|Fiji Museum~m~Double-hulled canoe and club collection|Suva Municipal Market~k~The biggest market in the islands~Suva Market|Colo-i-Suva Forest Park~h~Forest pools and rope swings~Colo-I-Suva|Thurston Gardens~p~Old clock and palms
+=kiribati|Kiribati|Oceania|AUD|kiribati|5 6 7 8 9 10|75/150/250|South Tarawa|Australian dollar|Gilbertese and English|1
+L Low coral atolls in the middle of the Pacific, where the day begins first.
+F Reef fish, breadfruit and coconut everything.
+M Sit cross-legged in the maneaba meeting house.
+J Independence week in July has dance and canoe races.
+G Fly-fish on Christmas Island;See the Second World War guns at Betio
+*South Tarawa|1.35,173.00,20|Betio War Relics~s~Coastal guns from 1943~Betio;Coastal Defence|Te Umwanibong~m~Small national museum~Te Umanibong;Museum|Parliament House~s~Sail-shaped roofs on the lagoon~Maneaba ni Maungatabu;Parliament|Ambo Lagoon Club~o~Swim in the lagoon~Ambo
+=marshall-islands|Marshall Islands|Oceania|USD|marshall-islands|1 2 3 4 12|95/190/320|Majuro|US dollar|Marshallese and English|1
+L Slim coral islands, wartime wrecks and master canoe builders.
+F Grilled tuna, pandanus and breadfruit chips.
+M Ask before you cross someone's land or beach.
+J Constitution Day on May 1 and Fishermen's Day in summer.
+G Dive the wrecks of Bikini on an expedition boat;Picnic on Eneko islet
+*Majuro|7.095,171.30,27|Alele Museum~m~Stick charts and canoe models~Alele|Laura Beach~b~Quiet sand at the end of the road~Laura|WAM Canoes~c~Young people learning to build canoes~Waan Aelõñ;Waan Aelon|Eneko Island~o~Snorkel a lagoon islet~Eneko|Peace Park~s~Wartime memorial~Peace Memorial
+=micronesia|Micronesia|Oceania|USD|federated-states-of-micronesia|1 2 3 4 12|85/180/330|Palikir|US dollar|English, Chuukese, Pohnpeian, Yapese and others
+L A stone city on the water, manta rays and ghost fleets under the sea.
+F Fresh sashimi, taro and sakau.
+M Cover your thighs. Beachwear stays on the beach.
+J Yap Day around March 1 shows traditional dance.
+G Dive the wrecks of Chuuk Lagoon;Kayak to the ruins of Nan Madol
+*Kolonia|6.93,158.22,17|Nan Madol~s~Ancient stone city on the reef|Sokehs Ridge~h~Wartime guns and a big view~Sokehs|Kepirohi Waterfall~o~Wide falls with a pool~Kepirohi|Spanish Wall~s~Remains of an old fort~Spanish Wall|Liduduhniap Falls~o~Twin falls near town~Liduduhniap
+*^Colonia|9.515,138.12,12|Stone Money Bank~s~Giant stone discs in a village~Stone Money;Mangyol|Yap Living History Museum~m~Traditional houses by the harbour~Living History Museum|Manta Ray Bay~o~Dive with resident mantas~Manta Ray Bay Resort;Yap Divers
+=nauru|Nauru|Oceania|AUD|naoero|3 4 5 6 7 8 9 10|120/200/300|No official capital (Yaren district)|Australian dollar|Nauruan and English|1
+L The world's smallest island nation, ringed by reef and very few visitors.
+F Coconut fish, fried rice and barbecue.
+M Ask locals where it's safe to swim. The reef edge is rough.
+J Angam Day on October 26 celebrates survival.
+G Walk around the whole country;Go deep-sea fishing
+*Yaren|-0.53,166.93,5|Anibare Bay~b~White sand and coral pinnacles~Anibare|Command Ridge~v~Highest point, with wartime guns~Command Ridge|Buada Lagoon~a~Green heart of the island~Buada|Moqua Well~s~Underground lake~Moqua
+=palau|Palau|Oceania|USD|palau|11 12 1 2 3 4|110/260/650|Ngerulmud|US dollar|Palauan and English
+L Mushroom-shaped islands, a jellyfish lake and world-class diving.
+F Fresh tuna, taro and coconut crab.
+M You sign a pledge to protect the islands when you arrive. Keep it.
+J The Night Market in Koror is a regular evening out.
+G Kayak the Rock Islands;Dive Blue Corner
+*Koror|7.345,134.475,12|Belau National Museum~m~Carved storyboards and a meeting house~Belau National|Palau Aquarium~w~The reef without getting wet~Palau International Coral Reef Center;Coral Reef Center|Jellyfish Lake~o~Swim among harmless jellyfish. Permit needed|Etpison Museum~m~Storyboards and island history~Etpison|Long Island Park~b~Easy swimming near town~Long Island
+=papua-new-guinea|Papua New Guinea|Oceania|PGK|papua-new-guinea|5 6 7 8 9 10|90/220/500|Port Moresby|Papua New Guinean kina|Tok Pisin, English, Hiri Motu and hundreds more|!3
+L Hundreds of languages, birds of paradise and highland sing-sings.
+F Mumu, cooked in the ground, and fresh tropical fruit.
+M Always travel with a trusted local guide, and ask before photos.
+J The Goroka Show in September gathers dozens of dance groups.
+G Walk the Kokoda Track with a guide;Look for birds of paradise
+*Port Moresby|-9.45,147.18,11|Port Moresby Nature Park~w~Tree kangaroos and birds of paradise~Nature Park|National Museum and Art Gallery~m~Masks and spirit boards~National Museum|Parliament House~s~Shaped like a spirit house~National Parliament|Bomana War Cemetery~s~Rows of white stones~Bomana|Ela Beach~b~City seafront and craft market days~Ela Beach
+=samoa|Samoa|Oceania|WST|samoa|5 6 7 8 9 10|60/140/380|Apia|Samoan tālā|Samoan and English
+L Beach huts, blowholes and family life at the centre of everything.
+F Oka, palusami and Sunday umu.
+M Stop and stay quiet during evening prayers in villages.
+J Teuila Festival brings fire knives and choirs in September.
+G Swim in To Sua Ocean Trench;Sleep in a beach fale
+*Apia|-13.84,-171.765,11|Robert Louis Stevenson Museum~m~The writer's last home~Vailima;Stevenson|Palolo Deep~o~Snorkel close to town~Palolo Deep Marine Reserve|Immaculate Conception Cathedral~t~Carved wooden ceiling~Immaculate Conception|Papaseea Sliding Rocks~f~Natural water slides~Papase'ea;Papaseea|Samoa Cultural Village~c~Tattooing, weaving and cooking~Cultural Village|Maketi Fou~k~Food and crafts~Fugalei Market;Fugalei
+=solomon-islands|Solomon Islands|Oceania|SBD|solomon-islands|5 6 7 8 9 10|80/180/380|Honiara|Solomon Islands dollar|English, Pijin and many others
+L Quiet lagoons, reef diving and wartime history in the jungle.
+F Poi, fish in coconut milk and fresh crab.
+M Ask permission before you walk, swim or snorkel near a village.
+J Independence Day on July 7 is marked with dance and sport.
+G Dive the wrecks of Iron Bottom Sound;Stay on Marovo Lagoon
+*Honiara|-9.435,159.96,10|National Museum~m~Carving and shell money~Solomon Islands National Museum|Honiara Central Market~k~Fish, fruit and flowers~Central Market|Guadalcanal American Memorial~s~Hilltop memorial with views~American Memorial|Bonegi Beach~o~Snorkel over a sunken ship~Bonegi|Mataniko Falls~h~Guided jungle walk~Mataniko
+=tonga|Tonga|Oceania|TOP|tonga|7 8 9 10|65/145/340|Nukuʻalofa|Tongan paʻanga|Tongan and English
+L The Pacific's last kingdom, where humpback whales come to give birth.
+F Lū pulu, ota ika and roast pig.
+M Sunday is for church and rest. Nearly everything closes.
+J The Heilala Festival fills late June and July.
+G Watch humpback whales with a licensed operator;Sail the islands of Vavaʻu
+*Nukuʻalofa|-21.14,-175.20,11|Royal Palace~s~White wooden palace, seen from outside~Royal Palace of Tonga|Talamahu Market~k~Fruit, carving and bark cloth~Talamahu|Mapu'a Vaea Blowholes~v~Waves burst through the rocks~Mapu a Vaea;Houma Blowholes;Blowholes|Ha'amonga 'a Maui~s~A huge stone gateway~Haʻamonga;Ha'amonga|Pangaimotu~b~Beach and wreck by boat~Pangaimotu Island
+*^Neiafu|-18.65,-173.985,9|Mount Talau~h~Short climb over the harbour~Mt Talau;Talau|Swallows' Cave~o~Swim into a glowing cave~Swallows Cave|Port of Refuge~o~Sailing and whale trips~Port of Refuge|Neiafu Market~k~Vegetables and crafts~Utukalongalu
+=tuvalu|Tuvalu|Oceania|AUD|tuvalu|5 6 7 8 9 10|90/160/230|Funafuti|Australian dollar|Tuvaluan and English|1
+L Nine tiny atolls where the runway turns into the evening playground.
+F Pulaka, fresh tuna and coconut.
+M Stop and stand still during evening prayers.
+J Tuvalu Day is October 1.
+G Boat to the Funafuti Conservation Area;Join volleyball on the runway at sunset
+*Funafuti|-8.52,179.198,8|Funafuti Conservation Area~o~Empty islets and clear reef~Conservation Area|Philatelic Bureau~m~Collectors love the stamps~Philatelic|Women's Handicraft Centre~k~Shell and woven work~Handicraft|Funafuti Lagoon~o~Swim off the main island~Lagoon
+=vanuatu|Vanuatu|Oceania|VUV|vanuatu|5 6 7 8 9 10|75/180/420|Port Vila|Vanuatu vatu|Bislama, English and French
+L Glowing volcanoes, blue holes and villages with living custom.
+F Laplap, tuluk and fresh coconut crab where it's allowed.
+M Ask the village before you swim at a beach or a blue hole.
+J Land diving on Pentecost is held from about April to June.
+G Stand near the rim of Mount Yasur;Dive the SS President Coolidge
+*Port Vila|-17.745,168.315,10|Vanuatu Cultural Centre~m~Sand drawing and masks~National Museum of Vanuatu;Cultural Centre|Port Vila Market~k~Flowers and hot lunches~Port Vila Central Market;Mama's Market;Market House|Mele Cascades~o~Climb through warm pools~Mele Cascades|Hideaway Island~o~Post a card underwater~Hideaway|Ekasup Cultural Village~c~Traditional skills with a guide~Ekasup
+*^Luganville|-15.515,167.18,10|Million Dollar Point~o~Wartime trucks under the sea~Million Dollar|SS President Coolidge~o~A huge wreck close to shore~President Coolidge;Coolidge|Luganville Market~k~Open late, with food stalls~Luganville
+=american-samoa|American Samoa|Oceania|USD|usa|5 6 7 8 9 10|90/190/330|Pago Pago|US dollar|Samoan and English|1
+L Steep green peaks and one of the least visited US national parks.
+F Palusami, taro and fresh tuna.
+M Pause during evening prayer, and ask before using a village beach.
+J Flag Day on April 17 has long-boat races and dance.
+G Hike the Mount Alava trail;Snorkel off Ofu Island
+*Pago Pago|-14.28,-170.70,10|National Park of American Samoa~h~Rainforest, reef and fruit bats~National Park|Jean P. Haydon Museum~m~Canoes and bark cloth~Haydon|Two Dollar Beach~b~Easy swimming with a small islet~Avaio;Two Dollar|Fatu ma Futi~v~Two rock towers with trees on top~Fatu ma Futi;Flower Pot
+=cook-islands|Cook Islands|Oceania|NZD|cook-islands-tokelau-and-niue|4 5 6 7 8 9 10 11|80/200/520|Avarua|New Zealand dollar and Cook Islands dollar|English and Cook Islands Māori
+L A gentle lagoon life, with Aitutaki's blues on the side.
+F Ika mata, rukau and Sunday roasts.
+M Dress modestly for church. Visitors are welcome, and the singing is wonderful.
+J Te Maeva Nui celebrates the nation in late July and August.
+G Walk across Rarotonga;Cruise Aitutaki Lagoon
+*Avarua|-21.23,-159.78,8|Punanga Nui Market~k~Busiest on Saturday morning~Punanga Nui|Muri Beach~b~Shallow lagoon and islets~Muri Lagoon;Muri|Te Rua Manga~h~The Needle, on the cross-island walk~The Needle;Cross Island Track|Cook Islands Christian Church~t~White coral church~CICC|Te Vara Nui~c~Dinner and dance over water~Te Vara Nui Village|Highland Paradise~c~Hilltop culture tours
+*^Arutanga|-18.86,-159.785,7|Aitutaki Lagoon~o~One of the world's most beautiful lagoons~Aitutaki Lagoon;Vaka Cruise|One Foot Island~b~Get your passport stamped~Tapuaetai|Maungapu~v~Short climb to an island view~Mount Maungapu;Piraki|Ootu Beach~b~Calm water by the airport end~O'otu;Ootu
+=french-polynesia|French Polynesia|Oceania|XPF|french-polynesia|5 6 7 8 9 10|95/250/900|Papeete|CFP franc|French and Tahitian
+L Tahiti, Moorea and Bora Bora: green peaks inside impossible blue.
+F Poisson cru, chow mein from a roulotte and fresh pineapple.
+M Take off your shoes before you go inside.
+J Heiva i Tahiti brings huge dance contests in July.
+G Hike to the Three Coconuts viewpoint on Moorea;Drift-dive in Fakarava
+*Papeete|-17.54,-149.565,9|Papeete Market~k~Flowers, vanilla and fish~Marché de Papeete|Place Vai'ete~e~Food trucks every evening~Vaiete;Vai'ete|Musée de Tahiti et des Îles~m~Polynesian voyaging and art~Musée de Tahiti|Pointe Vénus~b~Black sand and a white lighthouse~Pointe Venus;Venus Point|Notre-Dame Cathedral~t~Small yellow cathedral~Cathédrale Notre-Dame
+*^Moorea|-17.53,-149.83,10|Belvedere Lookout~v~Two bays and a jagged peak~Belvédère;Belvedere|Temae Beach~b~White sand and easy snorkelling~Plage de Temae;Ta'ahiamanu|Tiki Village~c~Dance and crafts. Check if it's open~Tiki Village|Rotui Juice Factory~e~Pineapple tastings~Jus de Fruits de Moorea;Rotui
+*^Vaitape|-16.51,-151.745,8|Matira Beach~b~Bora Bora's best public beach~Plage de Matira;Matira|Mount Otemanu~v~The famous peak, best from the water~Otemanu|Bora Bora Lagoonarium~o~Snorkel with rays~Lagoonarium|Coral Gardens~o~Clear water over coral~Jardin de Corail
+=guam|Guam|Oceania|USD|usa|12 1 2 3 4 5|95/210/480|Hagåtña|US dollar|English and Chamorro|1
+L Chamorro culture, clifftop views and warm reef swimming.
+F Kelaguen, red rice and barbecue with finadene.
+M Say "Håfa adai". Everyone does.
+J Liberation Day on July 21 has a long parade and lots of barbecue.
+G Hike to Tarzan Falls;Dive two world war wrecks that touch
+*Tumon|13.495,144.79,13|Tumon Bay~b~White sand and hotels~Tumon Beach;Ypao Beach|Two Lovers Point~v~Clifftop legend and sunset~Puntan Dos Amantes|Chamorro Village~e~Wednesday night market~Chamorro Village|Plaza de España~s~Spanish-era ruins~Plaza de Espana|Guam Museum~m~The Chamorro story~Senator Antonio M. Palomo;Guam Museum|Fish Eye Marine Park~w~Underwater observatory~Fish Eye
+=new-caledonia|New Caledonia|Oceania|XPF|new-caledonia|5 6 7 8 9 10 11|80/180/420|Nouméa|CFP franc|French and Kanak languages|!N
+L A vast lagoon, red earth and a mix of Kanak and French life.
+F Bougna, baguettes and fresh prawns.
+M Bring a small gift, la coutume, when you visit a Kanak community.
+J The Avocado Festival is held on Maré in autumn there, around May.
+G Snorkel the natural pool on the Isle of Pines;Hike the red trails of the Great South
+*Nouméa|-22.275,166.45,8|Tjibaou Cultural Centre~m~Beautiful Kanak centre by Renzo Piano~Centre Culturel Tjibaou;Tjibaou|Lagoon Aquarium~w~Glowing corals and nautilus~Aquarium des Lagons|Anse Vata~b~Kitesurfers and sunset~Anse Vata|Amédée Lighthouse~o~Island trip with turtles~Phare Amédée;Amédée|Port Moselle Market~k~Mornings only, closed Mondays~Marché de Port Moselle;Marché Municipal|Baie des Citrons~n~Beach by day, bars by night
+=niue|Niue|Oceania|NZD|cook-islands-tokelau-and-niue|5 6 7 8 9 10|95/190/320|Alofi|New Zealand dollar|Niuean and English|1
+L One big coral rock full of caves, chasms and startlingly clear water.
+F Coconut crab, taro and takihi.
+M No swimming or fishing near villages on Sunday.
+J Village show days run through the cooler months.
+G Climb down into Togo Chasm;See whales between July and October
+*Alofi|-19.05,-169.89,12|Limu Pools~o~Calm, clear rock pools~Limu|Togo Chasm~h~Ladder down to a sandy gorge~Togo|Talava Arches~h~Caves and a giant arch~Talava|Matapa Chasm~o~Swim between cliffs~Matapa|Avaiki Cave~o~A pool once kept for kings~Avaiki
+=northern-mariana-islands|Northern Mariana Islands|Oceania|USD|usa|12 1 2 3 4 5|90/190/400|Saipan|US dollar|English, Chamorro and Carolinian|1
+L Saipan's blue grottoes, quiet beaches and wartime cliffs.
+F Kelaguen, spicy tuna and coconut candy.
+M Treat wartime sites with quiet respect.
+J The Flame Tree Arts Festival blooms in spring.
+G Dive or snorkel the Grotto with a guide;Take the boat to Managaha
+*Saipan|15.19,145.745,12|Managaha Island~o~Small island with easy snorkelling~Mañagaha;Managaha|The Grotto~o~A blue sea cave. Strong swimmers only~Grotto|American Memorial Park~m~War history and shoreline paths~American Memorial Park|Banzai Cliff~v~Memorials above the sea~Banzai|Mount Tapochau~v~The whole island at once~Mt. Tapochau;Tapochau|Micro Beach~b~Changing blues at sunset~Micro Beach
+=norfolk-island|Norfolk Island|Oceania|AUD||9 10 11 12 1 2 3 4|110/210/380|Kingston|Australian dollar|English and Norf'k|1
+L Tall pines, convict ruins and the descendants of the Bounty mutineers.
+F Tahitian fish, banana pilaf and island-grown coffee.
+M Give the "Norfolk wave" to passing drivers, and to the cows.
+J Bounty Day on June 8 replays the settlers' landing.
+G Swim at Emily Bay;Walk the cliffs at Captain Cook's monument
+*Kingston|-29.04,167.955,6|Emily Bay~b~Safe lagoon with one leaning pine~Emily Bay|Kingston and Arthur's Vale~s~Convict-era ruins~Kingston;KAVHA|Norfolk Island Museum~m~The Bounty and the convicts~Norfolk Island Museum;Pier Store|St. Barnabas Chapel~t~Rose window and shell inlay~St Barnabas|Mount Pitt~v~Views over the whole island~Mt Pitt
+=wallis-and-futuna|Wallis and Futuna|Oceania|XPF|wallis-and-futuna|5 6 7 8 9 10|95/180/280|Mata Utu|CFP franc|French, Wallisian and Futunan|1
+L Crater lakes, coral churches and some of the Pacific's fewest visitors.
+F Umu pork, taro and French bread.
+M Dress modestly, and greet the village chief if you stay.
+J Village saints' days are the biggest celebrations.
+G Walk round the crater lake at Lalolalo;Boat to the lagoon islets
+*Mata Utu|-13.285,-176.19,10|Mata Utu Cathedral~t~Blue-stone cathedral by the sea~Cathédrale Notre-Dame-de-l'Assomption;Notre-Dame|Lake Lalolalo~v~A deep, round crater lake~Lac Lalolalo;Lalolalo|Talietumu~s~Ruins of a Tongan fort~Talietumu|Royal Palace~s~The King of Uvea's home~Palais Royal;Palais du roi
+=christmas-island|Christmas Island|Oceania|AUD||5 6 7 8 9 10|110/220/600|Flying Fish Cove|Australian dollar|English, Mandarin and Malay|1
+L Red crabs by the million, blowholes and rainforest over the reef.
+F Chinese and Malay café food, and fresh fish.
+M Brake for crabs. Roads close for them.
+J The red crab migration comes with the first rains, often late in the year.
+G Watch the red crab migration;Dive the reef wall
+*Flying Fish Cove|-10.43,105.67,9|Flying Fish Cove Beach~o~Snorkel straight from the beach~Flying Fish Cove|The Blowholes~v~The rock roars and sprays~Blowholes|Dolly Beach~h~Boardwalk to a palm beach~Dolly Beach|The Grotto~o~A small pool in a sea cave~Grotto|Christmas Island National Park~w~Robber crabs and rare birds~National Park
+=cocos-islands|Cocos (Keeling) Islands|Oceania|AUD||4 5 6 7 8 9 10 11|110/220/420|West Island|Australian dollar|English and Cocos Malay|1
+L Two coral atolls in the Indian Ocean, with palms, wind and hardly anyone.
+F Coconut curries and fresh lagoon fish.
+M Cover up when you visit the Malay community on Home Island.
+J Hari Raya is shared with the whole community on Home Island.
+G Kitesurf the lagoon;Paddle a motorised canoe to empty islets
+*West Island|-12.17,96.825,9|Cossies Beach~b~Pale sand by the jetty~Cossies|Direction Island~o~Snorkel The Rip in clear water~Direction Island;The Rip|Big Barge Art Centre~m~Art in an old barge~Big Barge|Home Island Museum~m~Clunies-Ross and Cocos Malay history~Home Island;Pulu Cocos
+=tokelau|Tokelau|Oceania|NZD|cook-islands-tokelau-and-niue|5 6 7 8 9 10|80/130/190|No capital. Each atoll has its own office|New Zealand dollar|Tokelauan and English|1!K
+L Three tiny atolls with no airport, reached only by a ship from Samoa.
+F Fish, coconut and breadfruit, shared by everyone.
+M The village shares its catch. Follow the elders' lead.
+J Tokehega Day in September marks a treaty with the United States.
+G Fish with villagers;Walk an atoll from ocean to lagoon
+*Fakaofo|-9.38,-171.245,9|Fakaofo Lagoon~o~Clear, calm water~Lagoon|Tui Tokelau~s~A sacred coral slab in the meeting house~Tui Tokelau
+=pitcairn-islands|Pitcairn Islands|Oceania|NZD|pitcairn-island|11 12 1 2 3|170/260/400|Adamstown|New Zealand dollar|English and Pitkern|1!K
+L Home to the Bounty mutineers' descendants, and reached only by sea.
+F Arrowroot pie, fresh fish and island honey.
+M About fifty people live here. You'll meet everyone.
+J Bounty Day on January 23 ends with a model ship set on fire.
+G Stargaze in a dark-sky sanctuary;Swim in St. Paul's Pool in calm seas
+*Adamstown|-25.066,-130.10,4|Pitcairn Island Museum~m~A cannon and Bible from the Bounty story~Pitcairn Museum;Museum|St. Paul's Pool~o~Natural rock pool. Calm seas only~St Pauls Pool;St Paul's Pool|Christian's Cave~v~Fletcher Christian's lookout~Christians Cave|John Adams' Grave~s~The last of the mutineers~John Adams
+=antarctica|Antarctica|Antarctica|USD|antarctica-british-antarctic-territory|11 12 1 2 3|450/800/1700|None. No country owns it|Ships usually bill in US dollars or euros|The languages of its research crews|1!A
+L The last great wilderness: ice cliffs, whales and penguins with no fear of you.
+F Three meals a day on board, usually very good ones.
+M Stay well away from wildlife and take nothing, not even a pebble.
+J Midwinter, around June 21, is the big day for the crews who stay.
+G Paddle a kayak between icebergs;Jump into the sea for the polar plunge
+*Antarctic Peninsula|-64.83,-63.49,130|Port Lockroy~m~A tiny museum and post office among penguins~Port Lockroy|Paradise Harbour~o~Boat rides past blue ice~Paradise Bay;Paradise Harbor|Lemaire Channel~v~A narrow passage between cliffs~Lemaire|Neko Harbour~w~Gentoo penguins below a glacier~Neko Harbor|Cuverville Island~w~A big gentoo penguin colony~Cuverville|Petermann Island~w~Adélie penguins far to the south~Petermann

@@ -1,0 +1,381 @@
+=albania|Albania|Europe|ALL|albania|5 6 7 8 9 10|38/85/210|Tirana|Albanian lek, euros often accepted|Albanian
+L Ionian beaches, mountain guesthouses and castles without the crowds.
+F Tavë kosi, byrek and grilled fish by the sea.
+M A nod can mean no and a shake can mean yes. Check if unsure.
+J Summer Day on March 14 is a street party in Elbasan and Tirana.
+G Hike from Theth to Valbona;Swim at the Blue Eye spring's nearby beaches
+*Tirana|41.327,19.82,8|Skanderbeg Square~a~The big, open heart of the city~Sheshi Skënderbej|Bunk'Art 2~m~Secret police history in a bunker~BunkArt 2;Bunk'Art|National History Museum~m~Known for its giant mosaic. Check if it's open~Muzeu Historik Kombëtar|Pyramid of Tirana~v~Climb the outside steps~Piramida|Dajti Express~v~Long cable car to the mountain~Dajti Ekspres|Blloku~n~Bars in a once-forbidden quarter~Blloku
+*Berat|40.705,19.952,7|Berat Castle~s~People still live inside the walls~Kalaja e Beratit;Berat Castle|Mangalem Quarter~a~The town of a thousand windows~Mangalem|Onufri Museum~m~Glowing red icons~Muzeu Onufri|Ethnographic Museum~m~An old Berat house~Muzeu Etnografik
+*Sarandë|39.86,20.01,17|Butrint~s~Ruined city in a lagoon forest~Butrinti;Butrint National Park|Ksamil Beach~b~Clear water and tiny islands~Ksamil|Lëkurësi Castle~v~Sunset over the bay~Lekuresi;Lëkurës|Mirror Beach~b~Small bay between cliffs~Pasqyra;Pasqyrave
+=andorra|Andorra|Europe|EUR|andorra|1 2 3 6 7 8 9|60/140/320|Andorra la Vella|Euro|Catalan|1
+L A tiny Pyrenean country made for skiing in winter and hiking in summer.
+F Trinxat, escudella stew and mountain ham.
+M Say "Bon dia" when you walk into a shop.
+J Our Lady of Meritxell Day is September 8.
+G Ski Grandvalira;Hike the Madriu Valley
+*Andorra la Vella|42.507,1.525,8|Casa de la Vall~s~The old parliament house~Casa de la Vall|Caldea~f~Large mountain spa~Caldea|Carmen Thyssen Museum~m~Small, choice art collection~Museu Carmen Thyssen|Sant Joan de Caselles~t~A Romanesque church~Sant Joan de Caselles|Mirador Roc del Quer~v~Walkway over a deep valley~Roc del Quer|Santa Coloma Church~t~Round-towered old church~Santa Coloma
+=armenia|Armenia|Europe|AMD|armenia|5 6 9 10|32/75/190|Yerevan|Armenian dram|Armenian
+L Monasteries on cliff edges, apricots and views of Mount Ararat.
+F Khorovats grills, dolma, lavash and brandy.
+M Expect to be fed, and accept at least a little.
+J Vardavar turns the whole country into a water fight in July.
+G Ride the Wings of Tatev cable car;Hike around Dilijan
+*Yerevan|40.18,44.513,8|Republic Square~a~Pink stone and evening fountains~Հանրապետության հրապարակ|Cascade Complex~v~Giant stairway full of art~Cascade;Կասկադ;Cafesjian|Armenian Genocide Memorial~m~A quiet, important place~Tsitsernakaberd;Ծիծեռնակաբերդ|Matenadaran~m~Ancient illuminated manuscripts~Մատենադարան|Vernissage Market~k~Crafts, best at the weekend~Vernissage;Վերնիսաժ|Erebuni Fortress~s~Older than Rome~Erebuni;Էրեբունի
+*Dilijan|40.74,44.865,12|Haghartsin Monastery~t~Stone churches in the forest~Haghartsin;Հաղարծին|Old Dilijan~a~Restored craft street~Sharambeyan|Dilijan National Park~h~Forest trails~Դիլիջան ազգային պարկ;Parz Lich;Lake Parz
+=austria|Austria|Europe|EUR|austria|5 6 7 8 9 12|75/170/420|Vienna|Euro|German
+L Grand cafés, concert halls and alpine trails with a hut at the end.
+F Schnitzel, käsespätzle and sachertorte.
+M Say "Grüß Gott" and look people in the eye when you toast.
+J The Salzburg Festival runs through July and August.
+G Hike hut to hut in the Tyrol;Swim in the Hallstatt area lakes
+*Vienna|48.208,16.365,7|Schönbrunn Palace~s~Imperial rooms and free gardens~Schloss Schönbrunn|St. Stephen's Cathedral~t~Patterned roof and tower climb~Stephansdom|Belvedere~m~Home of Klimt's The Kiss~Schloss Belvedere;Oberes Belvedere;Belvedere Museum|Naschmarkt~k~Stalls and restaurants|Kunsthistorisches Museum~m~Art in a palace of its own~Kunsthistorisches|Prater~f~Old funfair and giant wheel~Wiener Riesenrad;Wiener Prater|Vienna State Opera~c~Tours and cheap standing tickets~Wiener Staatsoper
+*Salzburg|47.80,13.045,7|Hohensalzburg Fortress~v~White castle over the old town~Festung Hohensalzburg|Mirabell Palace~p~Formal gardens, free to enter~Schloss Mirabell;Mirabellgarten|Mozart's Birthplace~m~Where he was born and first played~Mozarts Geburtshaus|Getreidegasse~S~Wrought-iron shop signs|Hellbrunn Palace~s~Trick fountains that soak you~Schloss Hellbrunn|Kapuzinerberg~h~Forest walk with city views
+*Innsbruck|47.268,11.39,8|Golden Roof~s~Glittering balcony from 1500~Goldenes Dachl|Nordkette~v~Cable car from town to high peaks~Innsbrucker Nordkettenbahnen;Nordkettenbahnen|Ambras Castle~s~Renaissance hall and armour~Schloss Ambras|Bergisel Ski Jump~v~Modern tower above the city~Bergisel;Bergiselschanze|Hofkirche~t~Bronze giants around a tomb
+=azerbaijan|Azerbaijan|Asia|AZN|azerbaijan|4 5 6 9 10|38/90/230|Baku|Azerbaijani manat|Azerbaijani|!3
+L Flame-shaped towers, mud volcanoes and mountain villages.
+F Plov with saffron, qutab and tea with jam.
+M Take tea when you're offered it. It's a sign of respect.
+J Novruz bonfires and sweets welcome spring in March.
+G See the mud volcanoes and rock art of Gobustan;Hike near Khinalug
+*Baku|40.372,49.845,9|Icherisheher~a~The walled old city~Old City;İçərişəhər|Maiden Tower~v~Mysterious stone tower~Qız Qalası|Heydar Aliyev Centre~m~Flowing white building by Zaha Hadid~Heydar Aliyev Center;Heydər Əliyev Mərkəzi|Flame Towers~s~Lit like fire after dark~Alov Qüllələri|Palace of the Shirvanshahs~s~Stone courtyards of the old rulers~Şirvanşahlar|Carpet Museum~m~In a building like a rolled rug~Azerbaijan Carpet Museum;Xalça Muzeyi
+*Sheki|41.20,47.18,8|Palace of Shaki Khans~s~Stained glass made without nails~Şəki Xan Sarayı;Shaki Khans|Sheki Caravanserai~s~Old inn for silk traders~Karvansaray;Karvansara|Church of Kish~t~Small, very old church~Kiş;Kish Alban
+=belarus|Belarus|Europe|BYN|belarus|5 6 7 8 9|35/85/190|Minsk|Belarusian rouble|Belarusian and Russian|!4
+L Deep forests, wild bison and castles between lakes.
+F Draniki potato pancakes with sour cream.
+M Don't photograph official or military buildings.
+J Kupala Night in July brings bonfires and flower crowns.
+G Look for bison in Belovezhskaya Pushcha;Visit Mir and Nesvizh castles
+*Minsk|53.905,27.56,9|National Library~v~Giant glass gem with a viewing deck~Национальная библиотека Беларуси|Victory Square~s~Monument and flame~Площадь Победы|Great Patriotic War Museum~m~The Second World War in Belarus~Музей истории Великой Отечественной войны|Trinity Suburb~a~Pastel houses by the river~Троицкое предместье|Red Church~t~Brick church in the centre~Красный костёл;Костёл Святого Симеона и Святой Елены
+=belgium|Belgium|Europe|EUR|belgium|4 5 6 7 8 9 12|75/170/400|Brussels|Euro|Dutch, French and German
+L Chocolate, comics, canals and more kinds of beer than you can try.
+F Frites, mussels, waffles and stoofvlees.
+M Use Dutch in Flanders and French in Wallonia, or just English.
+J Ghent and Binche hold two of Europe's great street festivals.
+G Cycle between Bruges and Damme;Walk in the Ardennes
+*Brussels|50.847,4.355,7|Grand-Place~a~Golden guildhalls, best after dark~Grand Place;Grote Markt|Atomium~v~Giant silver atom to climb inside|Magritte Museum~m~The surreal painter's world~Musée Magritte Museum|Belgian Comic Strip Center~m~Tintin and friends~Belgian Comic Strip;Comics Art Museum|Manneken Pis~s~Tiny statue with many outfits|Mont des Arts~v~Garden steps and a city view~Kunstberg
+*Bruges|51.209,3.224,5|Belfry of Bruges~v~Climb 366 steps~Belfort;Belfry|Basilica of the Holy Blood~t~Small chapel with a famous relic~Heilig Bloedbasiliek;Basiliek van het Heilig Bloed|Groeningemuseum~m~Early Flemish masters~Groeninge|Minnewater Park~p~Swans and quiet paths~Minnewater|Halve Maan Brewery~e~Brewery tours and tastings~De Halve Maan|Rozenhoedkaai~v~The postcard canal corner
+*Ghent|51.054,3.725,6|Gravensteen~s~A castle in the middle of town|St. Bavo's Cathedral~t~Home of the Ghent Altarpiece~Sint-Baafskathedraal|Graslei~a~Old houses along the water|Werregarenstraat~a~Graffiti Street~Graffiti Street;Graffitistraatje|STAM~m~The story of the city~STAM Gent
+=bosnia-and-herzegovina|Bosnia and Herzegovina|Europe|BAM|bosnia-and-herzegovina|5 6 7 8 9|35/80/190|Sarajevo|Convertible mark|Bosnian, Croatian and Serbian
+L Ottoman bridges, green rivers and a capital where cultures meet.
+F Ćevapi, burek and thick Bosnian coffee.
+M Drink coffee slowly. Rushing it misses the point.
+J The Sarajevo Film Festival is in August.
+G Raft the Una or Neretva rivers;Swim near the Kravica Waterfalls
+*Sarajevo|43.858,18.42,7|Baščaršija~a~The old bazaar and its fountain~Bascarsija;Sebilj|Gazi Husrev-beg Mosque~t~Grand Ottoman mosque~Gazi Husrev-begova džamija|Tunnel of Hope~m~A lifeline during the siege~Tunel spasa;Tunnel Museum|Latin Bridge~s~Where the First World War was sparked~Latinska ćuprija|Yellow Fortress~v~Sunset over the city~Žuta tabija|War Childhood Museum~m~Small objects, big stories~Muzej ratnog djetinjstva
+*Mostar|43.338,17.813,6|Stari Most~s~The famous arched bridge~Old Bridge|Koski Mehmed Pasha Mosque~v~Minaret with the best bridge view~Koski Mehmed|Old Bazaar Kujundžiluk~k~Copper, lamps and cobbles~Kujundžiluk;Old Bazaar|Blagaj Tekke~t~Dervish house by a river spring~Tekija Blagaj;Blagaj|Museum of War and Genocide Victims~m~Personal and very direct~Genocide
+=bulgaria|Bulgaria|Europe|EUR|bulgaria|5 6 7 8 9|38/85/200|Sofia|Euro|Bulgarian
+L Roman streets, rose valleys, Black Sea beaches and good-value skiing.
+F Banitsa, shopska salad and thick yoghurt.
+M A nod can mean no. Ask if you're unsure.
+J The Rose Festival in Kazanlak is in early June.
+G Hike the Seven Rila Lakes;Visit Rila Monastery
+*Sofia|42.697,23.32,7|Alexander Nevsky Cathedral~t~Gold domes in the centre~Alexander Nevski;Александър Невски|Vitosha Boulevard~S~Cafés with a mountain view~бул. Витоша;Vitoshka|National Palace of Culture~c~Concerts and a broad park~НДК;NDK|Boyana Church~t~Small church with fine medieval paintings~Боянска църква|National Archaeological Museum~m~Thracian gold~Национален археологически музей|Women's Market~k~Fruit, cheese and spices~Женски пазар
+*Plovdiv|42.147,24.75,6|Ancient Theatre~s~Roman theatre still used for shows~Античен театър;Roman Theatre|Kapana~a~Creative quarter of bars and murals~Капана|Old Town Plovdiv~a~Painted houses on a hill~Стария град;Old Town|Regional Ethnographic Museum~m~A beautiful merchant's house~Етнографски музей|Nebet Tepe~v~Sunset ruins~Небет тепе
+*Varna|43.205,27.92,8|Sea Garden~p~Long park above the beach~Морска градина|Varna Archaeological Museum~m~Some of the world's oldest gold~Археологически музей|Roman Baths~s~Big ruins in the old quarter~Римски терми;Roman Thermae|Varna Beach~b~City sand and summer bars~Плаж Варна;Central Beach
+=cyprus|Cyprus|Europe|EUR|cyprus|4 5 6 9 10|60/130/320|Nicosia|Euro, Turkish lira in the north|Greek and Turkish
+L Warm seas, Roman mosaics and mountain villages with painted churches.
+F Halloumi, souvla, sheftalia and Commandaria wine.
+M Take it slowly. Coffee can last an hour.
+J The Limassol Wine Festival pours in early autumn.
+G Hike the Avakas Gorge;Snorkel in the Akamas
+*Paphos|34.77,32.42,9|Paphos Archaeological Park~s~Roman mosaics by the harbour~Kato Paphos Archaeological;Archaeological Park|Tombs of the Kings~s~Carved underground tombs|Paphos Castle~s~Small fort on the harbour~Medieval Castle|Coral Bay~b~Sheltered sandy bay~Coral Bay Beach|Ethnographical Museum~m~A family's collection of island life~Ethnographic Museum
+*Nicosia|35.172,33.362,6|Cyprus Museum~m~Thousands of clay figures|Ledra Street~a~Walk to the crossing point~Ledras|Büyük Han~k~Old inn with craft shops, across the line~Buyuk Han|Famagusta Gate~s~Gate in the Venetian walls|Shacolas Tower~v~View over the divided city~Ledra Observatory
+*Larnaca|34.915,33.63,8|Church of Saint Lazarus~t~Golden screen and stone arches~Agios Lazaros|Finikoudes Beach~b~Palm-lined town beach~Finikoudes|Hala Sultan Tekke~t~Mosque by a salt lake~Hala Sultan|Larnaca Castle~s~Small fort on the seafront~Medieval Castle
+=czechia|Czechia|Europe|CZK|czechia|4 5 6 9 10 12|55/125/320|Prague|Czech koruna|Czech
+L Gothic spires, spa towns and beer that costs less than water.
+F Svíčková, dumplings, goulash and pilsner.
+M Look people in the eye when you clink glasses.
+J Prague Spring brings classical music in May.
+G Hike in Bohemian Switzerland;Paddle the Vltava at Český Krumlov
+*Prague|50.085,14.42,6|Prague Castle~s~A small town of palaces and lanes~Pražský hrad|Charles Bridge~s~Walk it at sunrise~Karlův most|Old Town Square~a~Astronomical clock and towers~Staroměstské náměstí|St. Vitus Cathedral~t~Stained glass by Mucha~Katedrála sv. Víta|Letná Park~v~Beer garden with bridge views~Letenské sady;Letná|Jewish Museum in Prague~m~Synagogues and an old cemetery~Židovské muzeum|Vyšehrad~s~Quiet fortress above the river
+*Český Krumlov|48.811,14.315,4|Český Krumlov Castle~s~Painted tower and terraces~Zámek Český Krumlov;Castle|Egon Schiele Art Centrum~m~Art in an old brewery~Egon Schiele|Castle Gardens~p~Formal gardens above town~Zámecká zahrada|Museum of Fine Art Photography~m~Small photo studio museum~Seidel
+*Brno|49.195,16.61,6|Špilberk Castle~v~Fortress over the city~Hrad Špilberk;Špilberk|Villa Tugendhat~s~Modernist icon. Book far ahead~Vila Tugendhat|Ossuary at St. James~s~An underground bone chapel~Kostnice u sv. Jakuba|Cathedral of St. Peter and Paul~t~Twin spires on the hill~Katedrála sv. Petra a Pavla|Green Market~k~Fruit, flowers and wine~Zelný trh
+=denmark|Denmark|Europe|DKK|denmark|5 6 7 8 9 12|100/230/520|Copenhagen|Danish krone|Danish
+L Bikes, harbours, clever design and long summer evenings.
+F Smørrebrød, pastries and New Nordic tasting menus.
+M Never walk in the bike lane.
+J Roskilde Festival is one of Europe's biggest music weeks, around the start of July.
+G Cycle Bornholm;Surf at Klitmøller
+*Copenhagen|55.678,12.575,7|Tivoli Gardens~f~A magical old amusement park. Check if it's open~Tivoli|Nyhavn~a~Colourful houses on the canal|Rosenborg Castle~s~Crown jewels and roses~Rosenborg Slot|Designmuseum Danmark~m~Chairs and good ideas~Designmuseum|Reffen~e~Street food by the harbour. Open in the warmer months|Christiansborg Palace~s~Royal rooms and a free tower~Christiansborg Slot;Christiansborg|Superkilen~a~Playful park of objects from many countries
+*Aarhus|56.156,10.205,7|ARoS~m~Art museum with a rainbow walkway~ARoS Aarhus Kunstmuseum|Den Gamle By~m~Open-air old town~The Old Town|Moesgaard Museum~m~A bog body and grass roof~Moesgaard;MOMU|Aarhus Street Food~e~Food stalls in an old garage|Botanical Garden~p~Greenhouses and lawns~Botanisk Have;Væksthusene
+=estonia|Estonia|Europe|EUR|estonia|5 6 7 8 9 12|55/120/290|Tallinn|Euro|Estonian
+L A medieval capital, bog walks and saunas on quiet islands.
+F Black bread, smoked fish and kama desserts.
+M Quiet is comfortable here. Don't rush to fill it.
+J The Song Festival fills Tallinn with choirs every few years.
+G Walk a bog trail in Lahemaa;Cycle Saaremaa
+*Tallinn|59.437,24.745,7|Tallinn Town Hall Square~a~Medieval heart of the city~Raekoja plats;Town Hall Square|Kohtuotsa Viewing Platform~v~Red roofs and spires~Kohtuotsa vaateplatvorm;Kohtuotsa|Telliskivi Creative City~a~Street art, shops and bars~Telliskivi Loomelinnak|Seaplane Harbour~m~Submarines in a giant hangar~Lennusadam|Kadriorg Park~p~Palace, ponds and art~Kadrioru park;Kadriorg|Alexander Nevsky Cathedral~t~Onion domes on the hill~Aleksander Nevski
+*Tartu|58.38,26.72,6|Estonian National Museum~m~Vast museum on an old airfield~Eesti Rahva Muuseum|Tartu Town Hall Square~a~The kissing students fountain~Raekoja plats;Town Hall|Toome Hill~p~Cathedral ruins in a park~Toomemägi|Aparaaditehas~a~Creative yard with cafés
+=finland|Finland|Europe|EUR|finland|6 7 8 12 1 2 3|80/185/480|Helsinki|Euro|Finnish and Swedish
+L Lakes, saunas, midnight sun and northern lights.
+F Salmon soup, rye bread and cinnamon buns.
+M Go to the sauna. Quiet and no swimsuit is normal.
+J Midsummer bonfires burn by the lakes in late June.
+G Hike in Nuuksio National Park;Look for the northern lights in Lapland
+*Helsinki|60.17,24.94,7|Suomenlinna~s~Sea fortress by ferry|Helsinki Cathedral~t~White steps and green domes~Helsingin tuomiokirkko|Temppeliaukio Church~t~A church cut into rock~Temppeliaukion kirkko|Löyly~o~Public sauna by the sea|Oodi~c~A joyful public library~Keskustakirjasto Oodi|Market Square~k~Berries, fish and ferries~Kauppatori|Ateneum~m~Finland's best-loved paintings
+*Rovaniemi|66.505,25.73,9|Santa Claus Village~f~On the Arctic Circle~Joulupukin|Arktikum~m~Life in the far north|Ounasvaara~h~Forest trails and views|Pilke Science Centre~m~Hands-on forest museum~Tiedekeskus Pilke;Pilke
+=georgia|Georgia|Europe|GEL|georgia|5 6 9 10|32/75/200|Tbilisi|Georgian lari|Georgian
+L Wine from clay jars, mountain towers and long tables of food.
+F Khachapuri, khinkali and churchkhela.
+M Wait for the toastmaster before you drink.
+J Tbilisoba celebrates the capital with food and music in October.
+G Hike to Gergeti Trinity Church;Trek between villages in Svaneti
+*Tbilisi|41.695,44.805,7|Narikala Fortress~v~Cable car to old walls~Narikala;ნარიყალა|Sulphur Baths~o~Domed hot baths in Abanotubani~Abanotubani;Chreli Abano;Sulfur Bath|Holy Trinity Cathedral~t~Huge golden-roofed church~Sameba;სამება|Dry Bridge Market~k~Medals, cameras and paintings~Dry Bridge;მშრალი ხიდი|Georgian National Museum~m~Ancient gold~Simon Janashia Museum;National Museum|Fabrika~n~Bars around an old factory yard|Bridge of Peace~a~Glass bridge, lit at night~მშვიდობის ხიდი
+*Kutaisi|42.265,42.70,11|Bagrati Cathedral~t~Hilltop cathedral~Bagrati|Gelati Monastery~t~Golden mosaics and old frescoes~Gelati|Prometheus Cave~s~Long, colourful cave. Check if it's open~Prometheus|Green Bazaar~k~Cheese, spices and churchkhela~Kutaisi Green Bazaar;Kutaisi Market
+*Batumi|41.645,41.635,8|Batumi Boulevard~a~Seaside walk and sculptures~ბათუმის ბულვარი|Ali and Nino~s~Moving statues that pass through each other~Ali & Nino|Batumi Botanical Garden~p~Green cliffs above the sea~ბათუმის ბოტანიკური ბაღი|Europe Square~a~Colourful square~Piazza;ევროპის მოედანი
+=germany|Germany|Europe|EUR|germany|5 6 7 8 9 12|75/165/390|Berlin|Euro|German
+L Nightlife, castles, forests and Christmas markets.
+F Currywurst, pretzels, schnitzel and döner.
+M Be on time, and wait for the green man.
+J Munich's Oktoberfest runs from mid-September.
+G Hike in the Black Forest;Cycle along the Rhine
+*Berlin|52.515,13.395,7|Brandenburg Gate~s~The city's great symbol~Brandenburger Tor|Reichstag Building~v~Glass dome. Free, book ahead~Reichstag;Reichstagsgebäude|East Side Gallery~a~Murals on the Berlin Wall|Museum Island~m~Five great museums~Museumsinsel;Pergamonmuseum;Neues Museum|Memorial to the Murdered Jews of Europe~s~A field of concrete slabs~Denkmal für die ermordeten Juden Europas;Holocaust-Mahnmal|Mauerpark~k~Sunday flea market and karaoke~Flohmarkt im Mauerpark|Tempelhofer Feld~p~An airport turned park
+*Munich|48.138,11.575,7|Marienplatz~a~Glockenspiel and town hall|English Garden~p~River surfers and beer gardens~Englischer Garten|Nymphenburg Palace~s~Palace and long gardens~Schloss Nymphenburg|Viktualienmarkt~k~Open-air food market|Deutsches Museum~m~Science on a huge scale|Hofbräuhaus~e~Famous beer hall~Hofbräuhaus München
+*Hamburg|53.55,9.99,7|Miniatur Wunderland~m~The world in miniature|Elbphilharmonie~v~Concert hall with a free plaza view|Speicherstadt~a~Brick warehouses on canals|Fischmarkt~k~Sunday mornings only~Hamburger Fischmarkt|St. Michael's Church~v~Tower over the harbour~Hauptkirche St. Michaelis|Reeperbahn~n~Bars and music clubs
+=hungary|Hungary|Europe|HUF|hungary|4 5 6 9 10 12|45/105/260|Budapest|Hungarian forint|Hungarian
+L Thermal baths, ruin bars and grand Danube views.
+F Goulash, lángos and chimney cake.
+M Don't clink beer glasses, by old tradition.
+J The Sziget Festival takes over a Danube island in August.
+G Cycle around Lake Balaton;Go caving under Budapest
+*Budapest|47.50,19.05,7|Széchenyi Thermal Bath~o~Outdoor hot pools all year~Széchenyi Gyógyfürdő;Szechenyi|Hungarian Parliament Building~s~Riverside landmark. Book ahead~Országház;Parliament|Buda Castle~s~Palace hill with museums~Budavári Palota;Budai Vár|Fisherman's Bastion~v~White towers and river views~Halászbástya|Great Market Hall~k~Paprika and lángos~Központi Vásárcsarnok;Nagycsarnok|Szimpla Kert~n~The original ruin bar|Dohány Street Synagogue~t~Europe's largest synagogue~Dohány utcai Zsinagóga
+*Eger|47.902,20.375,6|Eger Castle~s~Where a small force held off an army~Egri Vár;Dobó István Vármúzeum|Eger Minaret~v~Narrow climb to a tiny balcony~Egri minaret;Minaret|Valley of the Beautiful Women~e~Wine cellars in a valley~Szépasszony-völgy;Szépasszonyvölgy|Eger Basilica~t~Large yellow basilica~Egri Bazilika
+=ireland|Ireland|Europe|EUR|ireland|5 6 7 8 9|85/190/420|Dublin|Euro|English and Irish
+L Sea cliffs, old pubs, music sessions and forty shades of green.
+F Seafood chowder, soda bread and Irish stew.
+M In a group, take your turn to buy a round.
+J St. Patrick's Festival takes over in mid-March.
+G Walk the Cliffs of Moher;Cycle the Great Western Greenway
+*Dublin|53.345,-6.265,6|Trinity College Dublin~s~The Book of Kells and Old Library~Book of Kells;Trinity College|Guinness Storehouse~e~Finish with a pint and a view|Kilmainham Gaol~m~Ireland's road to independence. Book ahead|National Museum of Ireland~m~Bog bodies and Celtic gold. Free~National Museum of Ireland - Archaeology|Phoenix Park~p~Huge park with wild deer|St. Patrick's Cathedral~t~The country's largest church~Saint Patrick's Cathedral|The Cobblestone~n~Traditional music most nights~Cobblestone
+*Galway|53.272,-9.053,6|Salthill Promenade~a~Walk to the sea and kick the wall~Salthill|Galway Cathedral~t~Green dome by the river|Spanish Arch~s~Old city wall on the water|Galway Market~k~Food and crafts at the weekend|Galway City Museum~m~Free and friendly|Tigh Neachtain~n~Snug old corner pub
+*Killarney|52.055,-9.51,9|Killarney National Park~h~Lakes, oak woods and red deer|Muckross House~s~Grand house and gardens~Muckross|Ross Castle~s~Tower house on the lake|Torc Waterfall~h~Short walk through mossy woods~Torc
+=kosovo|Kosovo|Europe|EUR|kosovo|5 6 7 8 9|30/70/170|Pristina|Euro|Albanian and Serbian
+L Europe's youngest country, with bazaars, monasteries and serious macchiatos.
+F Flija, qebapa and burek.
+M Coffee is an invitation. Say yes.
+J DokuFest brings films to Prizren's riverside in August.
+G Hike the Accursed Mountains near Peja;Zip line in Rugova Canyon
+*Pristina|42.662,21.163,7|Newborn Monument~s~Repainted every February~Newborn|National Library of Kosovo~s~An unforgettable building of domes and mesh~Biblioteka Kombëtare|Cathedral of Saint Mother Teresa~v~Bell tower views~Katedralja;Mother Teresa Cathedral|Ethnological Museum~m~An Ottoman-era home~Muzeu Etnologjik;Emin Gjiku|Bear Sanctuary Prishtina~w~Rescued brown bears by a lake~Bear Sanctuary
+*Prizren|42.21,20.74,6|Prizren Fortress~v~Sunset over the red roofs~Kalaja e Prizrenit;Kalaja|Sinan Pasha Mosque~t~Elegant dome by the river~Xhamia e Sinan Pashës;Sinan Pasha|Stone Bridge~a~Heart of the old town~Ura e Gurit|League of Prizren Museum~m~The Albanian national awakening~Lidhja e Prizrenit
+=latvia|Latvia|Europe|EUR|latvia|5 6 7 8 9 12|50/110/270|Riga|Euro|Latvian
+L Art Nouveau streets, pine beaches and midsummer nights.
+F Rye bread, grey peas with bacon and black balsam.
+M Bring an odd number of flowers if you visit a home.
+J Jāņi, midsummer, means bonfires and flower crowns on June 23 and 24.
+G Walk the Ķemeri bog boardwalk;Hike in Gauja National Park
+*Riga|56.95,24.11,7|House of the Blackheads~s~Ornate guild house~Melngalvju nams|Riga Central Market~k~Smoked fish in old airship hangars~Rīgas Centrāltirgus|St. Peter's Church~v~Lift to a view over the old town~Svētā Pētera baznīca;Sv. Pētera baznīca|Alberta iela~a~Art Nouveau faces and flowers~Alberta Street|Museum of the Occupation~m~Life under two regimes~Latvijas Okupācijas muzejs|Three Brothers~s~The city's oldest houses~Trīs brāļi
+*Sigulda|57.155,24.855,9|Turaida Castle~s~Red tower over the valley~Turaidas pils;Turaida|Sigulda Castle~s~Old walls and a newer manor~Siguldas pils|Gutman's Cave~h~Carved sandstone cave~Gūtmaņa ala|Sigulda Cable Car~v~Across the river valley~Siguldas gaisa trošu ceļš;Zērglis
+=liechtenstein|Liechtenstein|Europe|CHF|liechtenstein|5 6 7 8 9 12|95/210/450|Vaduz|Swiss franc|German|1
+L A whole country you can walk across, with a prince's castle on the hill.
+F Käsknöpfle, Rösti and local Pinot Noir.
+M Say "Grüezi" to people you pass on the trail.
+J On National Day, August 15, everyone is invited to the castle meadow.
+G Walk the Liechtenstein Trail;Ski at Malbun
+*Vaduz|47.14,9.52,9|Vaduz Castle~v~The prince lives here, so see it from outside~Schloss Vaduz|Kunstmuseum Liechtenstein~m~Modern art in a black cube|Liechtenstein National Museum~m~The story of a tiny state~Landesmuseum|Gutenberg Castle~s~Hilltop castle in Balzers~Burg Gutenberg|Prince of Liechtenstein Winery~e~Taste the prince's wine~Hofkellerei
+=lithuania|Lithuania|Europe|EUR|lithuania|5 6 7 8 9 12|48/105/260|Vilnius|Euro|Lithuanian
+L Baroque Vilnius, a hill of crosses and dunes on the Baltic.
+F Cepelinai, cold pink beet soup and dark bread.
+M Shake hands inside, never across a doorway.
+J The Kaziukas craft fair fills Vilnius in early March.
+G Cycle the Curonian Spit;Canoe in Aukštaitija
+*Vilnius|54.685,25.285,6|Gediminas Tower~v~Where the city began~Gedimino pilies bokštas|Vilnius Cathedral~t~White cathedral and bell tower~Vilniaus katedra;Vilniaus arkikatedra|Užupis~a~An artists' republic with its own constitution|Gate of Dawn~t~Golden icon above an old gate~Aušros Vartai|Museum of Occupations and Freedom Fights~m~The former KGB building~Okupacijų ir laisvės kovų muziejus|Halės Market~e~Food hall and stalls~Halės turgus
+*Trakai|54.64,24.935,6|Trakai Island Castle~s~Red brick castle in a lake~Trakų salos pilis|Lake Galvė~o~Boats and swimming~Galvė|Karaim Ethnographic Museum~m~A small community's story~Karaimų
+*Kaunas|54.897,23.90,6|Ninth Fort~m~A memorial with a huge monument~IX forto muziejus;IX fortas|Kaunas Castle~s~Tower between two rivers~Kauno pilis|Devils' Museum~m~Thousands of little devils~Velnių muziejus|Laisvės alėja~a~Long tree-lined street
+=luxembourg|Luxembourg|Europe|EUR|luxembourg|5 6 7 8 9 12|85/190/420|Luxembourg City|Euro|Luxembourgish, French and German
+L Cliff-top fortress walks and castle villages, with free public transport.
+F Bouneschlupp, Gromperekichelcher and Moselle wine.
+M Try "Moien". It works all day.
+J National Day on June 23 starts with fireworks the night before.
+G Hike the Mullerthal Trail;Cycle the Moselle vineyards
+*Luxembourg City|49.61,6.13,6|Bock Casemates~s~Tunnels in the cliff. Check if it's open~Casemates du Bock|Chemin de la Corniche~a~Europe's prettiest balcony, they say~Corniche|MUDAM~m~Modern art in glass and stone~Musée d'Art Moderne Grand-Duc Jean|Adolphe Bridge~v~Tall arched bridge~Pont Adolphe|Notre-Dame Cathedral~t~Quiet cathedral with slim spires~Cathédrale Notre-Dame|Grund~a~Riverside old quarter
+*Vianden|49.935,6.205,5|Vianden Castle~s~Restored castle above the river~Château de Vianden|Vianden Chairlift~v~Ride above the castle~Télésiège|Victor Hugo House~m~Where the writer stayed~Musée Victor Hugo;Maison de Victor Hugo
+=malta|Malta|Europe|EUR|malta|4 5 6 9 10 11|60/140/360|Valletta|Euro|Maltese and English
+L Honey-coloured forts, ancient temples and swimming off the rocks.
+F Pastizzi, rabbit stew and ftira sandwiches.
+M Dress modestly in churches.
+J Village festas bring fireworks and brass bands all summer.
+G Dive the wrecks and caves off Gozo;Swim at the Blue Lagoon, early or late
+*Valletta|35.898,14.512,6|St. John's Co-Cathedral~t~Plain outside, golden inside~Saint John's Co-Cathedral|Upper Barrakka Gardens~v~Harbour view and a noon cannon~Upper Barrakka|Fort St. Elmo~m~National War Museum~National War Museum;Fort Saint Elmo|Grandmaster's Palace~s~Armour and painted halls~Grand Master's Palace|The Three Cities~a~Take the little boat across~Birgu;Vittoriosa;Fort St. Angelo|Hal Saflieni Hypogeum~s~Underground temple. Book months ahead~Hypogeum
+*Sliema|35.915,14.50,6|Sliema Promenade~a~Seaside walk to St. Julian's~Tower Road|Spinola Bay~a~Painted boats and dinner|St. George's Bay~b~Small sandy beach|Balluta Bay~o~Swim off the rocks~Balluta
+*^Victoria|36.044,14.24,8|Cittadella~v~Fortress in the middle of Gozo~Citadel;Ċittadella|Ġgantija Temples~s~Older than the pyramids~Ggantija|Ramla Bay~b~Red-gold sand~Ramla|Xlendi Bay~o~Snorkel along the cliffs~Xlendi
+=moldova|Moldova|Europe|MDL|moldova|5 6 7 8 9 10|30/70/170|Chișinău|Moldovan leu|Romanian|!M
+L Vast wine cellars, cave monasteries and very few tourists.
+F Plăcinte, mămăligă and house wine everywhere.
+M Never arrive at a home empty-handed.
+J National Wine Day fills the capital in early October.
+G Tour the cellars of Mileștii Mici;Visit Orheiul Vechi's cave monastery
+*Chișinău|47.022,28.835,8|Cathedral of the Nativity~t~White cathedral in a park~Catedrala Mitropolitană Nașterea Domnului;Catedrala|Central Market~k~Cheese, fruit and everything else~Piața Centrală|National Museum of History~m~Look for the Scythian gold~Muzeul Național de Istorie|Stephen the Great Park~p~Statues of poets~Ștefan cel Mare|Triumphal Arch~s~Small arch in the centre~Arcul de Triumf
+=monaco|Monaco|Europe|EUR|monaco|4 5 6 9 10|110/300/900|Monaco|Euro|French|1
+L Yachts, clifftop palace streets and a famous race track you can walk.
+F Barbajuan, socca and seafood with a view.
+M Dress up a little for the casino in the evening.
+J The Grand Prix takes over the streets in late spring.
+G Walk the coast path to Cap d'Ail;Walk the Grand Prix circuit
+*Monaco|43.737,7.422,3|Oceanographic Museum~w~Clifftop aquarium~Musée Océanographique de Monaco;Musée océanographique|Prince's Palace~s~Changing of the guard just before noon~Palais Princier|Casino de Monte-Carlo~s~Tour it in the morning~Casino Monte-Carlo;Casino de Monte Carlo|Larvotto Beach~b~Free public beach~Plage du Larvotto;Larvotto|Japanese Garden~p~Calm garden by the sea~Jardin Japonais|Monaco Cathedral~t~Resting place of Princess Grace~Cathédrale de Monaco|Condamine Market~e~Local food stalls~Marché de la Condamine
+=montenegro|Montenegro|Europe|EUR|montenegro|5 6 7 8 9|45/105/300|Podgorica|Euro|Montenegrin
+L A fjord-like bay, walled towns and wild mountains close together.
+F Njeguši ham, black risotto and grilled squid.
+M Cover up inside monasteries.
+J Carnival comes to Kotor twice, in winter and again in summer.
+G Raft the Tara Canyon;Hike in Durmitor National Park
+*Kotor|42.425,18.771,7|Kotor City Walls~h~1,350 steps up. Start early~San Giovanni;Fortress;Castle of San Giovanni|St. Tryphon Cathedral~t~Twin towers in the old town~Katedrala Svetog Tripuna;Saint Tryphon|Maritime Museum~m~Ships and captains~Pomorski muzej|Our Lady of the Rocks~t~Island church reached by boat~Gospa od Škrpjela|Cats Museum~m~For the town's favourite residents~Cats
+*Budva|42.285,18.84,8|Budva Old Town~a~Walls beside the beach~Stari Grad;Old Town|Mogren Beach~b~Two coves around the cliff~Mogren|Citadel~v~Old fort with sea views~Citadela|Jaz Beach~b~Long beach outside town~Jaz
+=netherlands|Netherlands|Europe|EUR|netherlands|4 5 6 7 8 9|90/210/470|Amsterdam|Euro|Dutch
+L Canals, tulips, great museums and bikes for everything.
+F Stroopwafels, bitterballen, herring and Indonesian rice tables.
+M Look both ways for bikes. Always.
+J King's Day turns the country orange on April 27.
+G Cycle the tulip fields in April;Walk the mudflats of the Wadden Sea
+*Amsterdam|52.37,4.893,6|Rijksmuseum~m~Rembrandt and Vermeer|Van Gogh Museum~m~Book ahead|Anne Frank House~m~Tickets go on sale weeks ahead~Anne Frank Huis|Vondelpark~p~The city's green living room|Jordaan~a~Small canals and cafés|Albert Cuyp Market~k~Street market and fresh stroopwafels~Albert Cuypmarkt|NDSM~a~Street art and studios by free ferry~NDSM Wharf;NDSM-werf
+*Rotterdam|51.918,4.48,6|Markthal~e~Food hall under a giant mural|Cube Houses~s~Tilted yellow homes~Kubuswoningen;Kijk-Kubus|Euromast~v~Tower over the port|Erasmus Bridge~v~The white swan~Erasmusbrug|Kunsthal~m~Always-changing shows
+*Utrecht|52.09,5.12,5|Dom Tower~v~The country's tallest church tower~Domtoren|Oudegracht~a~Wharf cafés below street level|Rietveld Schröder House~s~A radical little house~Rietveld Schröderhuis;Rietveld Schröder|Railway Museum~m~Trains in an old station~Spoorwegmuseum
+=north-macedonia|North Macedonia|Europe|MKD|north-macedonia|5 6 7 8 9|32/75/180|Skopje|Macedonian denar|Macedonian and Albanian
+L Ancient Lake Ohrid, stone bridges and mountain monasteries.
+F Tavče gravče, ajvar and lake trout.
+M Say "Na zdravje" and look people in the eye.
+J The Ohrid Summer Festival fills old churches with music.
+G Paddle Matka Canyon;Hike in Galičica above the lake
+*Ohrid|41.115,20.80,8|Church of St. John at Kaneo~t~Clifftop church above the lake~Sveti Jovan Kaneo;Свети Јован Канео;Kaneo|Samuel's Fortress~v~Walls over the old town~Samoilova Tvrdina;Самоилова тврдина|Ancient Theatre of Ohrid~s~Still used for concerts~Antički teatar;Антички театар|Bay of Bones~m~A village rebuilt on the water~Zaliv na koskite;Залив на коските|St. Sophia Church~t~Old frescoes~Sveta Sofija;Света Софија
+*Skopje|41.998,21.433,6|Old Bazaar~k~Tea, copper and kebabs~Stara Čaršija;Стара чаршија|Skopje Fortress~v~Walls above the river~Kale;Скопско кале|Stone Bridge~a~Joins old and new~Kamen Most;Камен мост|Mother Teresa House~m~She was born here~Memorial House of Mother Teresa;Спомен куќа на Мајка Тереза|Matka Canyon~o~Kayaks and caves outside town~Матка;Matka
+=norway|Norway|Europe|NOK|norway|5 6 7 8 9 12 1 2|100/235/560|Oslo|Norwegian krone|Norwegian and Sámi
+L Fjords, midnight sun, northern lights and trails that touch the sky.
+F Brown cheese waffles, fresh cod and cinnamon buns.
+M You may walk almost anywhere, so leave no trace.
+J Constitution Day on May 17 fills streets with flags and costumes.
+G Hike to Trolltunga or Pulpit Rock;Chase the northern lights around Tromsø
+*Oslo|59.912,10.745,7|Oslo Opera House~v~Walk up onto the roof~Operahuset;Operaen|Vigeland Park~p~Hundreds of human sculptures. Free~Vigelandsparken;Frognerparken|MUNCH~m~The Scream and more~Munch Museum;Munchmuseet|Fram Museum~m~Climb aboard a polar ship~Frammuseet|Akershus Fortress~s~Fort on the harbour~Akershus Festning;Akershus slott|Holmenkollen~v~Famous ski jump~Holmenkollbakken
+*Bergen|60.392,5.325,7|Bryggen~a~Wooden wharf houses|Fløibanen~v~Funicular to a forest viewpoint~Fløyen;Floibanen|Bergen Fish Market~e~Seafood by the water~Fisketorget|KODE~m~Art and Munch by the lake~KODE Bergen Art Museum|Mount Ulriken~h~The highest of the seven hills~Ulriken|Bergenhus Fortress~s~Medieval hall and tower~Bergenhus Festning
+*^Tromsø|69.65,18.955,8|Arctic Cathedral~t~White triangles by the bridge~Ishavskatedralen|Fjellheisen~v~Cable car over the islands|Polar Museum~m~Trappers and explorers~Polarmuseet|Polaria~w~Arctic aquarium with seals|Prestvannet~h~Lake path, good for northern lights
+=poland|Poland|Europe|PLN|poland|5 6 7 8 9 12|45/100/250|Warsaw|Polish złoty|Polish
+L Rebuilt old towns, deep history and mountains on the southern edge.
+F Pierogi, żurek and fresh doughnuts.
+M Take off your shoes in someone's home.
+J Wianki midsummer nights light up the rivers in June.
+G Hike in the Tatra Mountains;Paddle the Masurian Lakes
+*Kraków|50.06,19.94,6|Wawel Castle~s~Royal castle over the river~Zamek Królewski na Wawelu;Wawel|Main Market Square~a~One of Europe's largest medieval squares~Rynek Główny|Kazimierz~n~Bars in the old Jewish quarter|St. Mary's Basilica~t~Trumpet call every hour~Bazylika Mariacka;Kościół Mariacki|Schindler's Factory~m~Kraków under occupation. Book ahead~Fabryka Emalia Oskara Schindlera;Fabryka Schindlera|Cloth Hall~k~Amber and crafts~Sukiennice
+*Warsaw|52.235,21.01,7|Warsaw Uprising Museum~m~Moving and full of detail~Muzeum Powstania Warszawskiego|Łazienki Park~p~Palace on the water and free Chopin in summer~Łazienki Królewskie|Royal Castle~s~Rebuilt from rubble~Zamek Królewski w Warszawie|POLIN Museum~m~A thousand years of Jewish life~POLIN;Muzeum Historii Żydów Polskich|Palace of Culture and Science~v~Soviet tower with a terrace~Pałac Kultury i Nauki|Hala Koszyki~e~Food hall in a market building
+*Gdańsk|54.35,18.65,7|Długi Targ~a~Tall painted houses and Neptune~Long Market|European Solidarity Centre~m~The movement that changed Europe~Europejskie Centrum Solidarności|Museum of the Second World War~m~Vast and powerful~Muzeum II Wojny Światowej|St. Mary's Church~v~Huge brick church and tower~Bazylika Mariacka|Westerplatte~s~Where the war began
+=romania|Romania|Europe|RON|romania|5 6 7 8 9 12|38/90/220|Bucharest|Romanian leu|Romanian
+L Painted monasteries, bear country and Transylvanian castle towns.
+F Sarmale, mici and papanași.
+M Say "Poftă bună" before a meal.
+J The Untold festival takes over Cluj in August.
+G Hike in the Carpathians;Explore the Danube Delta by boat
+*Bucharest|44.435,26.10,7|Palace of the Parliament~s~One of the heaviest buildings on Earth. Bring your passport~Palatul Parlamentului|Village Museum~m~Old homes from every region~Muzeul Național al Satului;Muzeul Satului|Old Town~n~Bars, churches and cobbles~Lipscani;Centrul Vechi|Romanian Athenaeum~c~Beautiful concert hall~Ateneul Român|Stavropoleos Church~t~Tiny carved gem~Mănăstirea Stavropoleos;Stavropoleos|Cărturești Carusel~S~A bookshop full of light
+*Brașov|45.645,25.59,7|Black Church~t~Great Gothic church~Biserica Neagră|Council Square~a~Pastel houses below a forest~Piața Sfatului|Mount Tâmpa~h~Cable car or hike to the sign~Tâmpa;Telecabina Tâmpa|Rope Street~a~A very narrow lane~Strada Sforii|White Tower~v~Watchtower over the roofs~Turnul Alb
+*Sibiu|45.797,24.152,6|Grand Square~a~Houses with eyes for windows~Piața Mare|Brukenthal Museum~m~Old palace of paintings~Muzeul Național Brukenthal;Brukenthal|ASTRA Museum~m~Windmills and farmhouses by a lake~Muzeul ASTRA;ASTRA|Bridge of Lies~a~Small iron bridge with a legend~Podul Minciunilor
+=russia|Russia|Europe|RUB|russia|5 6 7 8 9|50/120/320|Moscow|Russian rouble, foreign cards don't work|Russian|!4
+L Vast distances, great museums and the world's deepest lake.
+F Borscht, pelmeni and blini.
+M Take off shoes indoors, and avoid talking politics.
+J St. Petersburg's White Nights glow through June.
+G Ride the Trans-Siberian;Walk the shore of Lake Baikal
+*Moscow|55.753,37.62,7|Red Square~a~The centre of the city~Красная площадь|Saint Basil's Cathedral~t~Painted onion domes~Храм Василия Блаженного;Покровский собор|Moscow Kremlin~s~Cathedrals behind the walls~Московский Кремль|Tretyakov Gallery~m~The great Russian painters~Третьяковская галерея;Государственная Третьяковская галерея|Gorky Park~p~Paths and skating by the river~Парк Горького
+*Saint Petersburg|59.937,30.32,7|Hermitage Museum~m~Art inside the Winter Palace~Государственный Эрмитаж;Эрмитаж|Church of the Savior on Blood~t~Walls of mosaic~Спас на Крови;Храм Воскресения Христова|Peter and Paul Fortress~s~Where the city began~Петропавловская крепость|Saint Isaac's Cathedral~v~Climb for the view~Исаакиевский собор
+=san-marino|San Marino|Europe|EUR|san-marino|4 5 6 7 8 9|75/160/330|San Marino|Euro|Italian|1
+L A tiny mountaintop republic with three towers and enormous views.
+F Piadina flatbread, rabbit and layered wafer cake.
+M Greet the crossbowmen. They take it seriously.
+J Medieval Days bring costumes and archery in July.
+G Walk the Witches' Path between the towers;Ride the cable car from Borgo Maggiore
+*San Marino|43.936,12.447,4|Guaita Tower~v~The first and oldest tower~Guaita;Prima Torre|Cesta Tower~m~Highest tower, with old weapons~Cesta;Seconda Torre|Palazzo Pubblico~s~Changing of the guard in summer~Palazzo Pubblico|Basilica of San Marino~t~The founder's resting place~Basilica di San Marino|State Museum~m~The republic's story~Museo di Stato
+=serbia|Serbia|Europe|RSD|serbia|5 6 7 8 9|38/85/200|Belgrade|Serbian dinar|Serbian
+L River clubs, café life and monasteries in green hills.
+F Ćevapi, ajvar and plum rakija.
+M Expect three kisses on the cheek between friends.
+J EXIT, a big music festival, was long held in Novi Sad's fortress. Check where it is now.
+G Boat through the Iron Gates;Walk in Tara National Park
+*Belgrade|44.815,20.46,7|Belgrade Fortress~v~Walls and sunsets where two rivers meet~Kalemegdan;Beogradska tvrđava;Београдска тврђава|Temple of Saint Sava~t~Golden mosaic crypt~Hram Svetog Save;Храм Светог Саве|Nikola Tesla Museum~m~Live sparks and inventions~Muzej Nikole Tesle;Музеј Николе Тесле|Skadarlija~n~Old bohemian street with live music~Skadarska|Zemun~a~Riverside old town and tower~Gardoš;Kula Gardoš|National Museum of Serbia~m~From prehistory to Monet~Narodni muzej;Народни музеј
+*Novi Sad|45.253,19.85,6|Petrovaradin Fortress~v~Clock tower over the Danube~Petrovaradinska tvrđava;Petrovaradin|Liberty Square~a~Cathedral and cafés~Trg slobode|Štrand Beach~b~Danube river beach in summer~Štrand|Museum of Vojvodina~m~Roman helmets and folk rooms~Muzej Vojvodine
+=slovakia|Slovakia|Europe|EUR|slovakia|5 6 7 8 9 12|45/100/230|Bratislava|Euro|Slovak
+L Castles, caves and the sharp peaks of the High Tatras.
+F Bryndzové halušky, garlic soup and kofola.
+M Take off your shoes at the door.
+J Folk festivals fill Východná in summer.
+G Hike hut to hut in the High Tatras;Climb ladders in Slovak Paradise
+*Bratislava|48.144,17.108,6|Bratislava Castle~v~White castle over the Danube~Bratislavský hrad|Blue Church~t~Pale blue Art Nouveau gem~Modrý kostolík;Kostol sv. Alžbety|UFO Observation Deck~v~Atop a flying-saucer bridge~UFO|Devín Castle~s~Ruins where two rivers meet~Hrad Devín|St. Martin's Cathedral~t~Where kings were crowned~Katedrála svätého Martina|Old Town Hall~m~City history and a tower~Stará radnica;Múzeum mesta Bratislavy
+*Košice|48.72,21.258,6|St. Elisabeth's Cathedral~t~The country's largest church~Dóm svätej Alžbety|East Slovak Museum~m~A golden hoard of coins~Východoslovenské múzeum|Hrnčiarska Street~a~Old craftsmen's lane~Hrnčiarska|Kulturpark~c~Art and events in old barracks~Kulturpark Kasárne
+=slovenia|Slovenia|Europe|EUR|slovenia|5 6 7 8 9 12|60/130/300|Ljubljana|Euro|Slovene
+L Emerald rivers, alpine lakes and a capital made for walking.
+F Potica, štruklji and Bled cream cake.
+M Love nature out loud and leave it spotless.
+J Ljubljana Festival brings concerts all summer.
+G Raft the Soča River;Hike in Triglav National Park
+*Ljubljana|46.051,14.506,6|Ljubljana Castle~v~Funicular to a view of the Alps~Ljubljanski grad|Dragon Bridge~s~Guarded by green dragons~Zmajski most|Triple Bridge~a~Three bridges side by side~Tromostovje|Central Market~k~Honey, cheese and fruit~Osrednja ljubljanska tržnica;Osrednja tržnica|Metelkova~n~Art and clubs in old barracks~Metelkova mesto|Tivoli Park~p~Big park with wooded hills~Park Tivoli
+*Bled|46.367,14.10,7|Lake Bled~o~Row out to the island~Blejsko jezero|Bled Castle~v~Clifftop castle over the lake~Blejski grad|Vintgar Gorge~h~Boardwalk above a green river~Soteska Vintgar;Blejski vintgar|Ojstrica~h~Short, steep walk to the famous view~Mala Osojnica|Bled Island~t~Ring the wishing bell~Blejski otok
+*Piran|45.528,13.568,5|Tartini Square~a~Marble square by the harbour~Tartinijev trg|Church of St. George~v~Bell tower above the sea~Cerkev sv. Jurija;St. George's Parish Church|Piran Town Walls~v~Sunset views~Piransko obzidje;Obzidje|Sečovlje Salt Pans~s~Salt made the old way~Sečoveljske soline;Krajinski park Sečoveljske soline
+=sweden|Sweden|Europe|SEK|sweden|5 6 7 8 9 12|85/190/450|Stockholm|Swedish krona|Swedish
+L Island-hopping, design, forests and the northern lights.
+F Meatballs, cinnamon buns and crayfish in August.
+M Stop for fika, a proper coffee break.
+J Midsummer means dancing round a flowered pole in June.
+G Kayak the Stockholm archipelago;Hike part of the Kungsleden
+*Stockholm|59.325,18.07,7|Vasa Museum~m~A whole warship from 1628~Vasamuseet|Gamla Stan~a~Old town lanes on an island|Skansen~m~Open-air museum with Nordic animals|ABBA The Museum~f~Sing along~ABBA|Fotografiska~m~Photography, open late|Monteliusvägen~v~Clifftop walk with city views|Moderna Museet~m~Modern art on its own island
+*Gothenburg|57.705,11.97,7|Liseberg~f~Large amusement park. Check if it's open|Haga~a~Wooden houses and giant buns~Haga Nygata|Feskekôrka~e~A fish market shaped like a church~Feskekyrka|Botanical Garden~p~Valleys of plants and trees~Göteborgs botaniska trädgård|Museum of World Culture~m~Global stories~Världskulturmuseet
+*Kiruna|67.855,20.24,14|Kiruna Church~t~Huge wooden church, moved whole in 2025~Kiruna kyrka|Icehotel~s~Rooms carved from river ice~ICEHOTEL|Kiruna City Hall~s~Round building in the new town centre~Kristallen;Kiruna stadshus
+=switzerland|Switzerland|Europe|CHF|switzerland|6 7 8 9 12 1 2 3|115/270/700|Bern|Swiss franc|German, French, Italian and Romansh
+L Peaks, lakes and trains that turn travel into the view.
+F Fondue, rösti, raclette and chocolate.
+M Keep Sundays quiet. Most shops close.
+J Basel's Fasnacht starts at four in the morning, just after Ash Wednesday.
+G Hike below the Matterhorn;Ride the Glacier Express
+*Zurich|47.372,8.54,6|Kunsthaus Zürich~m~From Monet to Giacometti~Kunsthaus|Grossmünster~t~Twin towers over the river|Lindenhof~v~Leafy lookout over the old town|Lake Zurich~o~Swim or take a boat~Zürichsee;Bürkliplatz|Swiss National Museum~m~Castle-like building by the station~Landesmuseum Zürich;Landesmuseum|Uetliberg~h~Easy train to a hill walk~Uetliberg
+*Lucerne|47.052,8.307,7|Chapel Bridge~s~Covered wooden bridge~Kapellbrücke|Lion Monument~s~A dying lion cut in rock~Löwendenkmal|Swiss Museum of Transport~m~Trains, planes and chocolate~Verkehrshaus der Schweiz;Verkehrshaus|Musegg Wall~v~Walk the old towers~Museggmauer|Lake Lucerne~o~Paddle steamers to mountain railways~Vierwaldstättersee
+*Interlaken|46.685,7.86,8|Harder Kulm~v~Views of three giant peaks~Harder Kulm|Höheweg~a~Watch paragliders land~Höhematte|Lake Brienz~o~Bright turquoise water~Brienzersee|St. Beatus Caves~s~Caves and waterfalls~St. Beatus-Höhlen;Beatushöhlen
+=ukraine|Ukraine|Europe|UAH|ukraine|5 6 7 8 9|35/85/200|Kyiv|Ukrainian hryvnia|Ukrainian|!4
+L Golden domes, café culture and the green Carpathians, waiting for peace.
+F Borshch, varenyky and holubtsi.
+M Say "Diakuiu" for thank you.
+J Independence Day is August 24.
+G Hike the Carpathians;Ride the night train between cities
+*Lviv|49.84,24.03,6|Rynok Square~a~Painted houses and fountains~Площа Ринок|Lviv Opera House~c~Opera and ballet~Львівська національна опера;Lviv National Opera|High Castle~v~Hill over the old town~Високий Замок|Lychakiv Cemetery~s~Sculpture and memory~Личаківський цвинтар;Личаківське кладовище
+=vatican-city|Vatican City|Europe|EUR|italy|3 4 5 9 10 11|90/225/570|Vatican City|Euro|Italian and Latin|1
+L The smallest country on Earth, holding some of its greatest art.
+F Eat just outside the walls: suppli, cacio e pepe and gelato.
+M Cover your shoulders and knees, or you won't get in.
+J Easter Mass fills St. Peter's Square.
+G Climb the dome of St. Peter's;Walk from Castel Sant'Angelo at dusk
+*Vatican City|41.904,12.456,2.2|St. Peter's Basilica~t~Free to enter. Go early in the morning~Basilica di San Pietro;Saint Peter's Basilica|Vatican Museums~m~Book ahead. Ends at the Sistine Chapel~Musei Vaticani|Sistine Chapel~s~Michelangelo's ceiling~Cappella Sistina|St. Peter's Square~a~Bernini's great arms of stone~Piazza San Pietro|Castel Sant'Angelo~v~Round fort just outside the border~Castel Sant Angelo
+=faroe-islands|Faroe Islands|Europe|DKK|denmark|5 6 7 8|100/230/480|Tórshavn|Danish krone and Faroese króna|Faroese and Danish
+L Grass-roofed villages, sea cliffs and more sheep than people.
+F Fermented lamb, langoustine and rhubarb.
+M Stay on marked paths. Much of the land is private, and some hikes charge a fee.
+J Ólavsøka, the national holiday, is July 28 and 29.
+G Hike to the lake above the ocean at Sørvágsvatn;Sail below the Vestmanna bird cliffs
+*Tórshavn|62.012,-6.772,8|Tinganes~a~Red wooden houses on the old parliament point|Skansin~s~Old fort by the harbour~Skansin|National Gallery~m~Faroese landscapes in paint~Listasavn Føroya|Nordic House~c~Concerts under a grass roof~Norðurlandahúsið|Tórshavn Cathedral~t~White church in the old town~Havnar kirkja
+=gibraltar|Gibraltar|Europe|GIP|gibraltar|4 5 6 9 10|80/180/380|Gibraltar|Gibraltar pound|English and Llanito|1
+L A limestone rock with wild monkeys, tunnels and two continents in view.
+F Calentita, fish and chips and tapas over the border.
+M Don't feed or touch the macaques.
+J National Day turns the Rock red and white on September 10.
+G Climb the Mediterranean Steps;Watch dolphins in the strait
+*Gibraltar|36.138,-5.35,4|Upper Rock Nature Reserve~w~Wild macaques and views to Africa~Upper Rock;Apes' Den|St. Michael's Cave~s~Coloured lights and music~Saint Michael's Cave|Skywalk~v~Glass platform high above the sea~Gibraltar Skywalk|Great Siege Tunnels~s~Tunnels cut by hand~Siege Tunnels|Europa Point~v~Lighthouse at the southern tip~Europa Point Lighthouse|Gibraltar National Museum~m~Moorish baths and Neanderthals~Gibraltar Museum|Catalan Bay~b~Small beach with painted houses
+=isle-of-man|Isle of Man|Europe|GBP||5 6 7 8 9|80/180/360|Douglas|Manx pound and pound sterling|English and Manx
+L Steam trains, glens and the most famous road race on two wheels.
+F Queenies, kippers and Manx ice cream.
+M Say hello to the fairies when you cross the Fairy Bridge.
+J The TT races run from late May into June.
+G Walk part of the coastal path;Kayak with seals at the Calf of Man
+*Douglas|54.155,-4.48,9|Manx Museum~m~Vikings, bikes and island life. Free|Great Laxey Wheel~s~A giant working waterwheel~Laxey Wheel|Douglas Promenade~a~Long Victorian seafront|Isle of Man Steam Railway~f~Old engines to the south. Check if it's open~Steam Railway|Groudle Glen~h~Wooded walk to the sea
+*Peel|54.222,-4.695,6|Peel Castle~s~Viking-era castle on an islet|House of Manannan~m~Sea god stories|Peel Beach~b~Sandy bay for sunset~Peel|Moore's Kipper Yard~e~Traditional smokehouse~Moores
+=jersey|Jersey|Europe|GBP||5 6 7 8 9|90/210/450|St. Helier|Jersey pound and pound sterling|English, French and Jèrriais|1
+L Huge tides, sandy bays and wartime tunnels between England and France.
+F Oysters, black butter and Jersey Royals.
+M Watch the tide. It comes in fast.
+J The Battle of Flowers parades in August.
+G Walk the seabed to Seymour Tower with a guide;Surf at St. Ouen's Bay
+*St. Helier|49.187,-2.11,10|Elizabeth Castle~s~Walk out at low tide|Jersey War Tunnels~m~Life under occupation|Mont Orgueil Castle~v~Castle over a small harbour~Mont Orgueil|Jersey Zoo~w~Founded by Gerald Durrell to save species~Durrell|St. Brelade's Bay~b~Golden sand and calm water|Central Market~k~Victorian iron market hall~Jersey Central Market
+=guernsey|Guernsey|Europe|GBP||5 6 7 8 9|85/200/420|St. Peter Port|Guernsey pound and pound sterling|English and French|1
+L Cliff paths, a storybook harbour and car-free islands next door.
+F Bean jar, gâche bread and fresh crab.
+M Leave coins in the honesty box at roadside stalls.
+J Liberation Day is May 9.
+G Walk the south coast cliffs;Cycle car-free Sark
+*St. Peter Port|49.455,-2.555,8|Castle Cornet~s~Harbour fort and noon gun|Hauteville House~m~Victor Hugo's strange, wonderful home. Book ahead~Victor Hugo|Candie Gardens~p~Old greenhouses and sea views|The Little Chapel~t~Covered in broken china~Little Chapel|German Occupation Museum~m~The island under occupation~Occupation Museum|Cobo Bay~b~Sunsets on the west coast~Cobo
+=svalbard|Svalbard|Europe|NOK|norway|2 3 4 5 6 7 8|140/310/700|Longyearbyen|Norwegian krone|Norwegian and Russian|1!S
+L Polar bears, glaciers and months without night, close to the North Pole.
+F Arctic char, reindeer stew and surprisingly good chocolate.
+M Take off your shoes in hotels and museums, an old mining habit.
+J Solfestuka in March celebrates the sun's return.
+G Go dog sledding;Hike with an armed guide
+*Longyearbyen|78.22,15.64,8|Svalbard Museum~m~Whalers, miners and wildlife|North Pole Expedition Museum~m~Airships and brave ideas~North Pole Expedition|Svalbard Church~t~Open to everyone, with coffee~Svalbard kirke|Svalbard Brewery~e~One of the world's northernmost breweries~Svalbard Bryggeri|Huset~s~Old community house and wine cellar

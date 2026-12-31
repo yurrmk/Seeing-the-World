@@ -1,0 +1,412 @@
+=algeria|Algeria|Africa|DZD|algeria|3 4 5 10 11|40/95/210|Algiers|Algerian dinar, mostly cash|Arabic, Tamazight and French
+L White cities above the Mediterranean, Roman ruins and the vast Sahara behind them.
+F Couscous on Fridays, chorba soup, grilled sardines and sweet dates.
+M Ask before you photograph people, and never photograph police or military sites.
+J Yennayer, the Amazigh new year, falls in mid-January.
+G Camp in the Tassili n'Ajjer dunes with a local guide;Walk the bridges of Constantine
+*Algiers|36.77,3.055,10|Casbah of Algiers~s~Steep Ottoman lanes. Go with a local guide~Casbah;La Casbah;Kasbah|Notre-Dame d'Afrique~t~Domed church above the bay~Notre Dame d'Afrique|Jardin d'Essai du Hamma~p~Tall palm avenues in a historic garden~Jardin d'essai;حديقة التجارب|Martyrs' Memorial~s~Three concrete palms over the city~Maqam Echahid;مقام الشهيد|Bardo National Museum~m~Prehistory in an old villa~Musée du Bardo;Bardo|Ketchaoua Mosque~t~Landmark at the foot of the Casbah~Ketchaoua
+*Oran|35.70,-0.64,10|Fort Santa Cruz~v~Hilltop fort with wide sea views~Santa Cruz|Place du 1er Novembre~a~Grand square with an opera house~Place d'Armes|Palace of the Bey~s~Ottoman rooms and gardens~Palais du Bey
+=angola|Angola|Africa|AOA|angola|5 6 7 8 9|70/170/360|Luanda|Angolan kwanza|Portuguese
+L Huge waterfalls, empty Atlantic beaches and a capital that dances to kizomba.
+F Muamba de galinha, funge and grilled fish with palm oil beans.
+M Greet people before business, and ask before taking photos near official buildings.
+J Luanda Carnival fills the seafront in February or March.
+G Drive to the Kalandula Falls;Surf the long waves at Cabo Ledo
+*Luanda|-8.82,13.235,13|Fortress of São Miguel~s~Portuguese fort above the bay~Fortaleza de São Miguel;Fortaleza de Sao Miguel;Museu das Forças Armadas|Ilha do Cabo~b~A long sand spit lined with restaurants~Ilha de Luanda|National Museum of Anthropology~m~Masks and musical instruments~Museu Nacional de Antropologia|Marginal de Luanda~a~Palm-lined bayside walk~Marginal;Baía de Luanda|Agostinho Neto Mausoleum~s~A soaring concrete spire~Memorial Dr. António Agostinho Neto;Memorial Agostinho Neto
+*Lubango|-14.92,13.50,12|Cristo Rei~v~White statue over the city~Cristo Rei do Lubango|Tundavala Gap~v~A cliff edge about a kilometre high~Fenda da Tundavala;Tundavala
+=benin|Benin|Africa|XOF|benin|11 12 1 2|35/85/190|Porto-Novo|West African CFA franc|French, Fon and Yoruba
+L The birthplace of Vodun, with royal palaces, a stilt village and quiet beaches.
+F Grilled fish with akassa, spicy peanut sauce and fried plantain.
+M Ask permission at shrines and ceremonies, and never step into one uninvited.
+J Vodun Days fill Ouidah with dance and ceremony each January.
+G Paddle through the stilt village of Ganvié;Look for lions in Pendjari only if official advice allows it
+*Cotonou|6.365,2.42,10|Dantokpa Market~k~A vast market beside the lagoon~Marché Dantokpa;Dantokpa|Amazon Monument~s~Tall statue honouring the women warriors of Dahomey~Place de l'Amazone;Statue de l'Amazone|Fidjrossè Beach~b~City beach with grills and music~Plage de Fidjrossè;Fidjrossè|Fondation Zinsou~m~Modern African art~Zinsou
+*Ouidah|6.36,2.085,8|Door of No Return~s~Beach memorial to people taken into slavery~Porte du Non-Retour;Porte du non retour|Python Temple~t~Small shrine with sacred snakes~Temple des Pythons|Sacred Forest of Kpassè~p~Old trees and Vodun sculptures~Forêt Sacrée|Ouidah Museum of History~m~Slave trade history in a Portuguese fort~Musée d'Histoire de Ouidah;Fort Portugais
+=botswana|Botswana|Africa|BWP|botswana|5 6 7 8 9 10|85/260/900|Gaborone|Botswana pula|English and Setswana
+L The Okavango Delta, giant elephant herds and some of Africa's wildest camps.
+F Seswaa beef, pap and morogo greens.
+M Greet with a handshake and take time to ask how someone is.
+J The Maun International Arts Festival usually runs in spring.
+G Glide through the Okavango in a mokoro canoe;Watch elephants from a boat on the Chobe River
+*Maun|-19.985,23.42,18|Nhabe Museum~m~Local crafts and history~Nhabe|Maun Educational Park~w~Small riverside reserve with antelope~Educational Park|Thamalakane River~o~Boat trips on a quiet river~Thamalakane|Moremi Game Reserve~w~Lions and wild dogs. A full day trip~Moremi
+*Kasane|-17.80,25.16,16|Chobe National Park~w~Elephants along the river, best early~Chobe|Caracal Biodiversity Centre~w~Rescued small animals~Caracal|Chobe River~o~Sunset boat trips among hippos~Chobe Riverfront
+=burkina-faso|Burkina Faso|Africa|XOF|burkina-faso|11 12 1 2|35/80/170|Ouagadougou|West African CFA franc|French, Mooré and Dioula|!4
+L A land of film, masks and music, with a warm welcome at its heart.
+F Riz gras, tô with sauce and grilled chicken.
+M Greet elders first and give and receive with your right hand.
+J FESPACO, Africa's best-known film festival, runs in Ouagadougou in odd years.
+G See the painted houses of Tiébélé;Walk among the Sindou Peaks
+*Ouagadougou|12.37,-1.52,11|National Museum~m~Masks from across the country~Musée National|Village Artisanal~k~Craft workshops you can visit~Village Artisanal de Ouagadougou|Bangr-Weogo Park~p~Shady city forest~Parc Bangr-Weogo;Bangr Weogo|Place des Cinéastes~a~Monument to African film~Place des Cineastes
+=burundi|Burundi|Africa|BIF|burundi|6 7 8 9|35/90/190|Gitega|Burundian franc, bring cash|Kirundi, French and English|!3
+L Green hills, royal drummers and beaches on Lake Tanganyika.
+F Grilled mukeke fish, beans and plantains.
+M Greetings are long and warm, often with a hand on the arm.
+J Independence Day on July 1 brings drumming and parades.
+G Hear the royal drummers at Gishora;Follow the southernmost springs of the Nile
+*Bujumbura|-3.375,29.36,12|Living Museum~w~Small zoo and craft huts~Musée Vivant|Saga Beach~b~Lake beach with music and grills~Saga Plage|Rusizi National Park~w~Hippos where the river meets the lake~Parc National de la Rusizi;Rusizi|Livingstone-Stanley Monument~s~A rock marking the explorers' stop~Livingstone Stanley
+=cape-verde|Cape Verde|Africa|CVE|cape-verde|11 12 1 2 3 4 5 6|55/125/270|Praia|Cape Verdean escudo|Portuguese and Kriolu
+L Ten Atlantic islands of volcanoes, trade winds and soulful morna music.
+F Cachupa stew, grilled tuna and strong grogue.
+M Life runs on "no stress". Slow down and say good morning.
+J Mindelo's Carnival is the biggest party of the year.
+G Climb Pico do Fogo with a guide;Hike the green valleys of Santo Antão
+*Santa Maria|16.60,-22.905,7|Santa Maria Beach~b~A long white beach with calm water~Praia de Santa Maria|Santa Maria Pier~a~Watch the morning catch come in~Pontão de Santa Maria;Pontao|Kite Beach~o~Steady wind for kitesurfing~Kitebeach|Turtle Hatchery~w~See baby turtles in summer and autumn~Project Biodiversity
+*^Mindelo|16.888,-24.988,7|Laginha Beach~b~Town beach with clear water~Praia da Laginha;Laginha|Torre de Belém~s~Small copy of Lisbon's tower~Torre de Belem|Fish Market~k~Busy in the morning~Mercado de Peixe|Monte Verde~v~The island's highest point|Cesária Évora Museum~m~The barefoot singer's life~Cesaria Evora
+*^Praia|14.92,-23.51,9|Plateau~a~The old town on its flat hill~Platô|Sucupira Market~k~Clothes, crafts and food~Mercado Sucupira;Sucupira|Quebra Canela~b~Small city beach~Praia de Quebra Canela
+=cameroon|Cameroon|Africa|XAF|cameroon|11 12 1 2|40/100/220|Yaoundé|Central African CFA franc|French and English|!P
+L Rainforest, volcanoes, beaches and savanna, all in one country.
+F Ndolé with prawns, grilled fish and spicy soya skewers.
+M Dress neatly in town and greet people before asking anything.
+J The Ngondo festival honours water spirits in Douala in December.
+G Climb Mount Cameroon with a guide;Swim by the Lobé Falls, which drop into the sea
+*Douala|4.045,9.70,10|Doual'art~m~Contemporary art space~Doualart;Doual'Art|Maritime Museum~m~The history of a port city~Musée Maritime|La Nouvelle Liberté~s~A giant statue made from scrap~Nouvelle Liberté|Marché des Fleurs~k~Crafts and flowers~Marche des Fleurs
+*Kribi|2.94,9.91,10|Lobé Falls~o~Waterfalls that drop onto the beach~Chutes de la Lobé;Chutes de la Lobe|Kribi Beach~b~Soft sand and fresh grilled prawns~Plage de Kribi|Kribi Lighthouse~v~Old lighthouse by the port~Phare de Kribi
+=central-african-republic|Central African Republic|Africa|XAF|central-african-republic|12 1 2|60/150/350|Bangui|Central African CFA franc|Sango and French|!4
+L Deep rainforest where forest elephants gather in clearings.
+F Cassava, smoked fish and peanut stew.
+M A few words of Sango go a long way.
+J December 1 marks the founding of the republic.
+G Watch forest elephants at Dzanga Bai;See the Boali Falls
+*Bangui|4.365,18.56,9|Boganda Museum~m~Instruments and history~Musée Barthélémy Boganda;Boganda|Notre-Dame Cathedral~t~Red-brick cathedral~Cathédrale Notre-Dame|Oubangui River~a~Riverside views towards Congo~Oubangui;Ubangi
+=chad|Chad|Africa|XAF|chad|11 12 1 2|60/150/320|N'Djamena|Central African CFA franc|French and Arabic|!4
+L Desert lakes, sandstone arches and wildlife at Zakouma.
+F Grilled meat, millet and dried okra sauce.
+M Dress modestly and accept tea when it's offered.
+J The Gerewol of the Wodaabe takes place after the rains.
+G Camp among the rock arches of Ennedi;Look for elephants in Zakouma
+*N'Djamena|12.11,15.05,10|National Museum~m~Fossils and Sao pottery~Musée National|Grand Mosque~t~The city's largest mosque~Grande Mosquée|Grand Marché~k~Busy central market~Marché Central;Grand Marche|Place de la Nation~a~Wide square with a tall arch~Place de la Nation
+=comoros|Comoros|Africa|KMF|comoros|5 6 7 8 9 10|50/110/230|Moroni|Comorian franc, bring euros|Comorian, Arabic and French
+L Volcanic islands scented with ylang-ylang, far from the crowds.
+F Lobster in vanilla sauce, coconut rice and grilled fish.
+M Cover shoulders and knees away from the beach.
+J The great wedding season runs through July and August.
+G Hike the active Karthala volcano;Spot turtles and lemurs on Mohéli
+*Moroni|-11.70,43.255,12|Old Friday Mosque~t~White arcades by the harbour~Ancienne Mosquée du Vendredi;Mosquée du Vendredi|National Museum of the Comoros~m~Home of a coelacanth~Musée National des Comores;CNDRS|Moroni Medina~a~Narrow lanes and carved doors~Medina|Itsandra Beach~b~White sand north of town~Itsandra
+=republic-of-the-congo|Republic of the Congo|Africa|XAF|congo|6 7 8 9|75/180/450|Brazzaville|Central African CFA franc|French, Lingala and Kituba
+L Lowland gorillas, river rapids and the sharp-dressed sapeurs of Brazzaville.
+F Saka-saka greens, grilled river fish and cassava bread.
+M Dress well. People in Brazzaville notice.
+J The FESPAM music festival is held in Brazzaville in some years.
+G Track lowland gorillas in Odzala;Watch the Congo River rapids at sunset
+*Brazzaville|-4.27,15.27,10|Basilica of Sainte-Anne~t~Striking green-tiled roof~Basilique Sainte-Anne|Pierre Savorgnan de Brazza Memorial~s~Marble mausoleum by the river~Mémorial Pierre Savorgnan de Brazza;Mémorial Savorgnan|Poto-Poto Painting School~c~See artists at work~Ecole de Peinture de Poto-Poto;Poto-Poto|Nabemba Tower~s~The country's tallest building~Tour Nabemba|Congo River Rapids~v~Wild water, good at sunset~Les Rapides
+*Pointe-Noire|-4.79,11.85,9|Côte Sauvage~b~Long Atlantic beach. Strong currents~Cote Sauvage|Pointe-Noire Station~s~Old colonial railway station~Gare de Pointe-Noire|Mâ Loango Museum~m~The old Loango kingdom~Musée Mâ Loango;Diosso
+=democratic-republic-of-the-congo|Democratic Republic of the Congo|Africa|CDF|democratic-republic-of-the-congo|6 7 8 9|75/190/480|Kinshasa|Congolese franc, US dollars accepted|French, Lingala, Swahili, Kikongo and Tshiluba|!4
+L The mighty Congo River, mountain gorillas and the beat of Kinshasa's rumba.
+F Moambe chicken, fufu and liboke fish steamed in leaves.
+M Always ask before taking photos, and avoid official buildings.
+J Independence Day is June 30.
+G See orphaned bonobos at Lola ya Bonobo;Visit the Zongo Falls
+*Kinshasa|-4.32,15.29,13|National Museum~m~Masks and instruments in a modern building~Musée National de la République Démocratique du Congo;Musée National|Lola ya Bonobo~w~Sanctuary for orphaned bonobos~Lola ya bonobo|Académie des Beaux-Arts~c~Sculpture gardens and studios~Academie des Beaux-Arts|Marché de la Liberté~k~Huge everyday market~Marche de la Liberte|Notre-Dame Cathedral~t~Tall brick cathedral~Cathédrale Notre-Dame du Congo
+=ivory-coast|Côte d'Ivoire|Africa|XOF|cote-d-ivoire|11 12 1 2 3|50/125/280|Yamoussoukro|West African CFA franc|French, Dioula and Baoulé
+L A lagoon-side skyline, an enormous basilica and beach towns with old colonial streets.
+F Attiéké with grilled fish, garba and alloco plantain.
+M Shake hands with everyone when you arrive and leave.
+J The Abissa festival brings Grand-Bassam together around late October.
+G Hike through rainforest in Taï National Park;Surf at Assinie
+*Abidjan|5.33,-4.02,11|St. Paul's Cathedral~t~A bold modern church on the lagoon~Cathédrale Saint-Paul|Banco National Park~h~Rainforest inside the city~Parc National du Banco;Parc du Banco|Museum of Civilisations~m~Masks and carving~Musée des Civilisations|Treichville Market~k~Fabrics and crafts~Marché de Treichville|Cocody Market~k~Souvenirs and masks~Marché de Cocody
+*Grand-Bassam|5.20,-3.735,8|Quartier France~a~Old colonial streets by the sea~Quartier France|National Costume Museum~m~Dress from across the country~Musée National du Costume;Musée du Costume|Grand-Bassam Beach~b~Beach bars and surf. Strong currents~Plage de Grand-Bassam
+=djibouti|Djibouti|Africa|DJF|djibouti|11 12 1 2 3|80/190/360|Djibouti City|Djiboutian franc|French, Arabic, Somali and Afar
+L Salt lakes, steaming chimneys and whale sharks at the mouth of the Red Sea.
+F Skoudehkaris, a spiced lamb and rice dish, and Yemeni-style fish.
+M Dress modestly and avoid photographing ports or bases.
+J Independence Day is June 27.
+G Snorkel with whale sharks from November to January;Walk on the salt at Lac Assal
+*Djibouti City|11.59,43.145,8|Hamoudi Mosque~t~White mosque in the old quarter~Mosquée Hamoudi;Hammoudi|Place Menelik~a~Arcaded square with cafés~Place du 27 Juin;Menelik|Central Market~k~Spices and cloth~Marché Central;Les Caisses|Plage de la Siesta~b~City beach at low tide~Siesta|Decan Wildlife Refuge~w~Cheetahs and rescued animals~Decan;Refuge Decan
+=equatorial-guinea|Equatorial Guinea|Africa|XAF|equatorial-guinea|12 1 2 6 7|85/200/400|Malabo|Central African CFA franc|Spanish, French and Portuguese
+L Volcanic Bioko Island, black sand beaches and Spanish-style streets.
+F Succotash, grilled fish and peanut sauce.
+M Carry your permits, and don't photograph official buildings.
+J Independence Day is October 12.
+G Hike Pico Basilé with a permit;See nesting turtles at Ureka
+*Malabo|3.752,8.777,9|Santa Isabel Cathedral~t~Twin Gothic towers~Catedral de Santa Isabel;Cathedral|Malabo National Park~p~Lakes and paths by the city~Parque Nacional de Malabo|Casa Verde~s~A green prefabricated house from the colonial era~Casa Verde|Spanish Cultural Centre~c~Concerts and shows~Centro Cultural de España
+=eritrea|Eritrea|Africa|ERN|eritrea|10 11 12 1 2 3|60/130/240|Asmara|Eritrean nakfa, cash only|Tigrinya, Arabic and English
+L Asmara's Art Deco cafés, mountain railways and quiet Red Sea islands.
+F Injera with zigni stew, and a proper macchiato.
+M You need a permit to travel outside Asmara. Arrange it early.
+J The Festival of Eritrea fills Expo Park in summer.
+G Ride out to the Dahlak Islands;Cycle the hills around Asmara
+*Asmara|15.335,38.93,9|Fiat Tagliero Building~s~A petrol station shaped like a plane~Fiat Tagliero|Cinema Impero~s~Art Deco cinema with a café~Impero|Church of Our Lady of the Rosary~t~Brick tower to climb~Cathedral;Catholic Cathedral|Medebar Market~k~Craftsmen turn scrap into tools~Medeber|National Museum of Eritrea~m~From fossils to independence~National Museum
+=eswatini|Eswatini|Africa|SZL|eswatini|5 6 7 8 9|40/105/260|Mbabane|Swazi lilangeni, South African rand accepted|Swazi and English
+L A small mountain kingdom with big traditions and easy wildlife parks.
+F Emasi with maize, grilled beef and roasted corn.
+M Be respectful when you speak about the royal family.
+J Umhlanga, the Reed Dance, is held in late August or September.
+G Cycle among zebras in Mlilwane;Walk to rhinos in Mkhaya
+*Lobamba|-26.44,31.19,14|Mlilwane Wildlife Sanctuary~w~Walk or cycle among zebras~Mlilwane|Mantenga Cultural Village~c~Dance and beehive huts~Mantenga|National Museum~m~Royal and everyday life~Eswatini National Museum;Swaziland National Museum|King Sobhuza II Memorial Park~s~The king who led independence~Sobhuza|Swazi Candles~k~Candle and craft workshops~Swazi Candles Centre
+*Mbabane|-26.32,31.14,10|Sibebe Rock~h~A huge granite dome to climb~Sibebe|Mbabane Market~k~Crafts and vegetables~Swazi Market
+=ethiopia|Ethiopia|Africa|ETB|ethiopia|10 11 12 1 2 3|40/100/230|Addis Ababa|Ethiopian birr|Amharic, Oromo and others|!3
+L Rock-hewn churches, coffee's birthplace and highlands full of wildlife.
+F Injera with spicy wot, and a full coffee ceremony.
+M Eat with your right hand, and take shoes off in churches.
+J Timkat, the celebration of Epiphany, falls on January 19.
+G Learn a coffee ceremony in Addis Ababa;Trek in the Bale Mountains
+*Addis Ababa|9.02,38.76,11|National Museum of Ethiopia~m~Home of the fossil Lucy~National Museum|Holy Trinity Cathedral~t~Resting place of Haile Selassie~Holy Trinity|Merkato~k~A vast open-air market. Watch your bag~Mercato;Addis Merkato|Entoto Park~h~Eucalyptus trails above the city~Entoto|Ethnological Museum~m~Crafts in a former palace~Ethnological|Unity Park~p~Palace grounds and gardens~Unity Park
+*Lalibela|12.03,39.045,9|Church of Saint George~t~A cross-shaped church cut from rock~Bete Giyorgis;Biete Ghiorgis;St. George Church|Bete Maryam~t~Painted ceilings in the northern group~Biete Mariam;Bet Maryam|Rock-Hewn Churches of Lalibela~s~Eleven medieval churches~Lalibela Churches;Rock Hewn
+=gabon|Gabon|Africa|XAF|gabon|6 7 8 9|85/210/480|Libreville|Central African CFA franc|French and Fang
+L Rainforest that runs to the sea, where elephants walk on the beach.
+F Smoked chicken nyembwe with palm nut sauce, and grilled carp.
+M Greet the oldest person first.
+J Independence celebrations take over Libreville on August 16 and 17.
+G See elephants and hippos on the beach in Loango;Track gorillas in Lopé
+*Libreville|0.40,9.45,11|St. Michael's Church~t~Dozens of carved wooden pillars~Saint-Michel;Église Saint Michel|National Museum of Arts~m~Masks and music~Musée National des Arts;Musée National|Mont-Bouët Market~k~The city's biggest market~Mont Bouet;Mont-Bouët|Arboretum Raponda Walker~h~Forest paths near the sea~Raponda Walker|Pointe Denis~b~Quiet beaches across the bay by boat~Pointe-Denis
+=the-gambia|The Gambia|Africa|GMD|the-gambia|11 12 1 2 3 4|35/85/200|Banjul|Gambian dalasi|English, Mandinka and Wolof
+L A slim river country with golden beaches and hundreds of birds.
+F Benachin rice, domoda peanut stew and grilled barracuda.
+M Start with "How is the family?" before anything else.
+J The Roots homecoming festival is held in some years.
+G Birdwatch from a canoe at Makasutu;Take a boat up the Gambia River
+*Serekunda|13.45,-16.70,9|Kachikally Crocodile Pool~w~Sacred pool with calm crocodiles~Kachikally|Bijilo Forest Park~w~Monkeys and coastal paths~Monkey Park;Bijilo|Kotu Beach~b~Wide sand and birdwatching~Kotu|Serekunda Market~k~Loud, colourful and huge~Serrekunda Market|Senegambia Craft Market~k~Carvings and cloth~Craft Market
+*Banjul|13.455,-16.58,5|Arch 22~v~White arch with a view~Arch 22|National Museum of The Gambia~m~History and instruments~National Museum|Albert Market~k~Fabric and food by the river~Royal Albert Market
+=ghana|Ghana|Africa|GHS|ghana|11 12 1 2 3|40/100/250|Accra|Ghanaian cedi|English, Twi and others
+L Music, bright cloth and big welcomes, with powerful history on the coast.
+F Jollof rice, waakye, kelewele and grilled tilapia with banku.
+M Use your right hand to give, eat and greet.
+J Accra fills up for Detty December and its concerts.
+G Cross the canopy walkway in Kakum;Climb to Wli Falls
+*Accra|5.57,-0.19,11|Kwame Nkrumah Memorial Park~s~Mausoleum of the first president~Kwame Nkrumah Mausoleum;Nkrumah Memorial|Makola Market~k~Fabric, beads and noise~Makola|Jamestown Lighthouse~v~Views over the fishing harbour~Jamestown|Labadi Beach~b~Music and horses on the sand~La Pleasure Beach|National Museum of Ghana~m~Gold weights and royal stools~National Museum|Arts Centre~k~Craft stalls. Bargain hard~Centre for National Culture
+*Cape Coast|5.11,-1.25,9|Cape Coast Castle~s~A moving tour of a slave trade fort|Oasis Beach~b~Beach bar with drumming~Oasis|Fort William~v~Old lighthouse with views|Assin Manso Ancestral Slave River Site~s~The last bath before the coast~Assin Manso
+*Kumasi|6.69,-1.622,9|Manhyia Palace Museum~m~Home of the Asante kings~Manhyia|Kejetia Market~k~One of West Africa's biggest markets~Kejetia;Kumasi Central Market|Kumasi Fort and Military Museum~m~Red fort in the centre~Armed Forces Museum;Military Museum|National Cultural Centre~c~Craft workshops~Centre for National Culture
+=guinea|Guinea|Africa|GNF|guinea|11 12 1 2|40/100/220|Conakry|Guinean franc, cash only|French, Pular, Malinké and Susu
+L The green Fouta Djallon hills, full of waterfalls and friendly villages.
+F Rice with cassava leaf or peanut sauce, and grilled fish.
+M Shake hands and ask after the family.
+J Independence Day is October 2.
+G Trek between waterfalls in the Fouta Djallon;Take a boat to the Îles de Los
+*Conakry|9.545,-13.67,13|Grand Mosque of Conakry~t~One of West Africa's largest~Grande Mosquée;Mosquée Fayçal|Sandervalia National Museum~m~Masks and instruments~Musée National de Sandervalia;Sandervalia|Marché Madina~k~The city's biggest market~Madina|Conakry Botanical Garden~p~Shady kapok trees~Jardin Botanique;Camayenne|Îles de Los~b~Beaches a short boat ride away~Iles de Los;Kassa
+=guinea-bissau|Guinea-Bissau|Africa|XOF|guinea-bissau|12 1 2 3 4|45/110/260|Bissau|West African CFA franc|Portuguese and Kriol|!3
+L The Bijagós Islands, with sacred villages, turtles and saltwater hippos.
+F Caldo de mancarra peanut stew, oysters and grilled fish.
+M Ask village elders before visiting sacred places.
+J Bissau's Carnival brings masks from every region.
+G Sail out to the Bijagós Islands;See hippos on Orango
+*Bissau|11.86,-15.585,8|Fortaleza de São José da Amura~s~Old star-shaped fort~Fortaleza d'Amura;Amura|Bissau Velho~a~Faded Portuguese streets~Bissau Velho|Bandim Market~k~The city's largest market~Mercado de Bandim;Bandim|National Ethnographic Museum~m~Masks and carvings~Museu Etnográfico
+=lesotho|Lesotho|Africa|LSL|lesotho|3 4 5 9 10 11|40/95/220|Maseru|Lesotho loti, South African rand accepted|Sesotho and English
+L A kingdom in the clouds with pony treks and deep blue winter skies.
+F Papa with moroho greens, and grilled trout.
+M Greet people you pass on the trail with "Lumela".
+J Morija hosts an arts and culture festival in spring.
+G Ride a Basotho pony to a waterfall;Abseil beside Maletsunyane Falls
+*Maseru|-29.33,27.50,16|Thaba Bosiu~s~Mountain fortress of the first king~Thaba-Bosiu|Our Lady of Victories Cathedral~t~Twin-towered sandstone church~Cathedral|Basotho Hat~k~Crafts in a hat-shaped shop~Mokorotlo|Lesotho National Museum~m~The story of the Basotho~National Museum
+*Semonkong|-29.845,28.05,12|Maletsunyane Falls~v~A single drop of about 190 metres~Maletsunyane|Semonkong Lodge~f~Pony treks and abseiling
+=liberia|Liberia|Africa|LRD|liberia|12 1 2 3|50/120/250|Monrovia|Liberian dollar, US dollars accepted|English and local languages
+L Surf towns, rainforest and a history unlike any other in West Africa.
+F Cassava leaf stew, jollof and pepper soup.
+M Learn the finger-snap handshake.
+J Independence Day is July 26.
+G Surf the point breaks at Robertsport;Hike Mount Nimba
+*Monrovia|6.31,-10.80,11|National Museum of Liberia~m~The country's story in an old court building~National Museum|Providence Island~s~Where the first settlers landed~Providence|Waterside Market~k~Bright cloth and crowds~Waterside|Ducor Palace~v~Ruined hotel with city views. Go with a guide~Ducor Hotel;Ducor|Silver Beach~b~Beach with a restaurant~Silver
+=libya|Libya|Africa|LYD|libya|3 4 10 11|60/150/300|Tripoli|Libyan dinar, cash only|Arabic|!4
+L Some of the finest Roman ruins anywhere, between desert and sea.
+F Bazin, couscous and lamb soup.
+M Dress modestly. Alcohol is illegal.
+J The Ghadames festival fills the old desert town in autumn.
+G See the Roman theatre at Sabratha;Walk the streets of Leptis Magna
+*Tripoli|32.89,13.18,9|Red Castle Museum~m~Mosaics and statues by the harbour~Red Castle;السراي الحمراء|Arch of Marcus Aurelius~s~Roman arch in the old town~Marcus Aurelius;قوس ماركوس|Gurgi Mosque~t~Tiled Ottoman mosque~جامع قرجي;Gurji|Tripoli Medina~a~Old walled town and markets~المدينة القديمة;Old City
+=madagascar|Madagascar|Africa|MGA|madagascar|4 5 6 7 8 9 10 11|40/105/300|Antananarivo|Malagasy ariary|Malagasy and French
+L Lemurs, baobabs and animals found nowhere else on Earth.
+F Romazava stew, zebu skewers and vanilla everything.
+M Ask about local fady, or taboos, before visiting villages and tombs.
+J Donia brings music to Nosy Be around May or June.
+G Find lemurs in Andasibe;See the Avenue of the Baobabs at sunset
+*Antananarivo|-18.915,47.525,11|Rova of Antananarivo~s~Royal hilltop palace~Rova;Queen's Palace;Palais de la Reine|Lemurs' Park~w~Nine kinds of lemur in a riverside park~Lemurs Park;Lemur's Park|Analakely Market~k~Busy market in the lower town~Analakely|Andafiavaratra Palace~m~Royal treasures in a pink palace~Andafiavaratra|Lake Anosy~a~Heart-shaped lake with a war memorial~Lac Anosy
+*^Nosy Be|-13.37,48.23,17|Lokobe National Park~w~Black lemurs and chameleons~Lokobe;Réserve de Lokobe|Mont Passot~v~Crater lakes at sunset~Mont Passot|Andilana Beach~b~The island's best-known beach~Andilana|Nosy Komba~o~Boat trip to a lemur island~Nosy Komba
+=malawi|Malawi|Africa|MWK|malawi|5 6 7 8 9 10|35/95/300|Lilongwe|Malawian kwacha|English and Chichewa
+L The warm heart of Africa, wrapped around a lake full of bright fish.
+F Grilled chambo fish with nsima, and fresh mangoes.
+M Greetings matter. Ask "Muli bwanji?" first.
+J The Lake of Stars music festival is held in some years.
+G Kayak and snorkel at Cape Maclear;Hike Mount Mulanje
+*Lilongwe|-13.965,33.775,11|Lilongwe Wildlife Centre~w~Rescued animals and forest trails~Lilongwe Wildlife|Kamuzu Mausoleum~s~Memorial to the first president~Kamuzu Banda Mausoleum|Old Town Market~k~Food, tools and bicycle parts~Lilongwe Market;Central Market|Kumbali Cultural Village~c~Dance and drumming~Kumbali
+*Cape Maclear|-14.025,34.845,9|Lake Malawi National Park~o~Snorkel among cichlid fish~Lake Malawi|Otter Point~o~Clear water off smooth rocks~Otter Point|Thumbi Island~o~Kayak to a small island~Thumbi West
+=mali|Mali|Africa|XOF|mali|11 12 1 2|35/80/180|Bamako|West African CFA franc|Bambara, French and others|!4
+L Mud-brick mosques, the Niger River and some of the world's great music.
+F Tiguadèguèna peanut stew, rice and grilled capitaine.
+M Joke about family names, as everyone does.
+J The Festival sur le Niger brings music to Ségou in February.
+G Hear live kora in Bamako;See the Great Mosque of Djenné
+*Bamako|12.635,-8.00,10|National Museum of Mali~m~Textiles and archaeology in a garden~Musée National du Mali;Musée National|Point G Hill~v~Views and rock art above the city~Point G|Artisans' Market~k~Leather, silver and carvings~Maison des Artisans;Marché Artisanal|Grand Mosque~t~Two tall minarets~Grande Mosquée|Bamako Zoo~w~Riverside city zoo~Parc Zoologique;Parc National
+=mauritania|Mauritania|Africa|MRU|mauritania|11 12 1 2 3|40/100/210|Nouakchott|Mauritanian ouguiya, cash only|Arabic, French and others|!3
+L Desert libraries, endless dunes and one of the world's longest trains.
+F Thieboudienne, camel meat and three glasses of mint tea.
+M Dress modestly. Alcohol is illegal.
+J The Ancient Cities Festival visits an old desert town each winter.
+G Watch the iron ore train at Choum;Sleep in the dunes near Chinguetti
+*Nouakchott|18.09,-15.975,11|Port de Pêche~k~Hundreds of painted fishing boats. Best in the late afternoon~Port de Peche;Marché aux poissons|National Museum~m~Desert life and archaeology~Musée National|Saudi Mosque~t~The central landmark~Mosquée Saoudienne;Grande Mosquée|Marché Capitale~k~The main market~Marché Capital;Grand Marché
+=mauritius|Mauritius|Africa|MUR|mauritius|5 6 7 8 9 10 11|65/170/480|Port Louis|Mauritian rupee|Mauritian Creole, French and English|1
+L Lagoons, green peaks and a kitchen that mixes India, China, Africa and France.
+F Dholl puri, vindaye fish and rum from local cane.
+M Take off your shoes at temples, and dress modestly there.
+J Thaipoosam Cavadee and Diwali are celebrated across the island.
+G Hike Le Morne Brabant with a guide;Swim with care near wild dolphins at Tamarin
+*Grand Baie|-20.01,57.585,9|Trou aux Biches~b~Calm, clear and good for families~Trou-aux-Biches|Mont Choisy Beach~b~Long sand backed by trees~Mon Choisy|Cap Malheureux~s~Red-roofed church by the sea~Notre Dame Auxiliatrice|Grand Baie Bazaar~k~Clothes and spices~Grand Bay Bazaar|La Cuvette Beach~b~Small sheltered bay~La Cuvette
+*Port Louis|-20.165,57.50,9|Aapravasi Ghat~s~Where indentured workers landed~Aapravasi|Central Market~k~Spices, fruit and street food~Port Louis Market|Blue Penny Museum~m~Rare stamps and island history~Blue Penny|Fort Adelaide~v~Citadel views over the harbour~Citadel|Sir Seewoosagur Ramgoolam Botanical Garden~p~Giant water lilies~Pamplemousses;SSR Botanic Garden
+*Flic en Flac|-20.29,57.37,10|Flic en Flac Beach~b~Long west-coast beach for sunsets~Flic-en-Flac|Casela Nature Parks~f~Zip lines and animals~Casela|Tamarin Bay~o~Surf and paddleboards~Tamarin
+=mozambique|Mozambique|Africa|MZN|mozambique|5 6 7 8 9 10|45/120/400|Maputo|Mozambican metical|Portuguese and others|!P
+L Turquoise archipelagos, manta rays and seafood by the bucket.
+F Piri-piri prawns, matapa and pão straight from the oven.
+M Carry a certified copy of your passport in town.
+J The Azgo festival brings music to Maputo in May.
+G Sail a dhow in the Bazaruto Archipelago;Dive with manta rays at Tofo
+*Maputo|-25.965,32.59,9|Maputo Railway Station~s~Domed station from 1916~Estação Central;CFM|Natural History Museum~m~Animals in a wedding-cake building~Museu de História Natural|FEIMA~k~Craft market in a park~Feira de Artesanato|Fish Market~e~Choose your seafood and have it grilled~Mercado do Peixe|Maputo Fortress~s~Red stone fort~Fortaleza de Maputo;Fortaleza|Iron House~s~An all-metal house~Casa de Ferro
+*Vilanculos|-22.00,35.315,10|Vilanculos Beach~b~Dhows on wide sands~Vilankulo Beach|Bazaruto Archipelago~o~Snorkelling and dunes. A full day trip~Bazaruto|Vilanculos Market~k~Baskets and fresh fruit~Mercado Municipal
+=namibia|Namibia|Africa|NAD|namibia|5 6 7 8 9 10|60/150/460|Windhoek|Namibian dollar, South African rand accepted|English, Oshiwambo, Afrikaans and others
+L Red dunes, ghost towns and star-filled skies over a huge empty land.
+F Kapana street barbecue, game steaks and apple strudel.
+M Drive slowly on gravel, and never after dark.
+J Windhoek's own Oktoberfest pours in late October.
+G Climb the dunes at Sossusvlei for sunrise;Watch wildlife at an Etosha waterhole
+*Windhoek|-22.565,17.08,9|Christuskirche~t~Sandstone church on a traffic island~Christ Church|Independence Memorial Museum~m~The road to independence~Independence Memorial|Namibia Craft Centre~k~Baskets and jewellery~Craft Centre|Oshetu Market~e~Kapana grills in Katutura~Single Quarters|Daan Viljoen Game Reserve~w~Easy walks with zebras~Daan Viljoen
+*Swakopmund|-22.68,14.53,10|Swakopmund Jetty~a~Walk above the Atlantic surf~Jetty|Swakopmund Museum~m~Desert and colonial history|National Marine Aquarium~w~Small aquarium by the beach~Aquarium|Swakopmund Lighthouse~s~Red and white tower~Lighthouse|Kristall Galerie~m~Giant quartz crystals~Kristall
+=niger|Niger|Africa|XOF|niger|11 12 1 2|35/85/180|Niamey|West African CFA franc|French, Hausa, Zarma and others|!4
+L The old desert city of Agadez, dinosaur fossils and West Africa's last giraffes.
+F Dambou, grilled mutton and dates.
+M Dress modestly and accept the third glass of tea.
+J The Cure Salée gathers herders at In-Gall around September.
+G See wild giraffes at Kouré;Visit the mud-brick minaret of Agadez
+*Niamey|13.515,2.11,9|Boubou Hama National Museum~m~Dinosaurs, crafts and a zoo~Musée National Boubou Hama;Musée National|Grand Mosque~t~Tall minaret you can climb~Grande Mosquée|Petit Marché~k~Food stalls in the centre~Petit Marche|Kennedy Bridge~v~Sunset over the Niger River~Pont Kennedy
+=nigeria|Nigeria|Africa|NGN|nigeria|11 12 1 2 3|45/120/300|Abuja|Nigerian naira|English, Hausa, Yoruba, Igbo and others|!3
+L Afrobeats, film, fashion and food with real fire.
+F Jollof rice, suya, pepper soup and pounded yam with egusi.
+M Greet elders first, with a slight bow or bob.
+J Lagos lights up in December with concerts and beach parties.
+G Dance at the New Afrika Shrine;Climb Olumo Rock in Abeokuta
+*Lagos|6.45,3.43,13|Nike Art Gallery~m~Floors of Nigerian art~Nike Art|Lekki Conservation Centre~h~Long canopy walkway and monkeys~Lekki Conservation|Tarkwa Bay~b~Beach reached by boat~Tarkwa Bay Beach|Freedom Park~c~Music and food in a former prison~Freedom Park|New Afrika Shrine~n~Afrobeat nights with the Kuti family~Afrika Shrine|Lekki Arts and Crafts Market~k~Carvings and beads~Lekki Market
+*Abuja|9.06,7.47,12|Aso Rock~v~Giant rock above the city~Aso|Abuja National Mosque~t~Gold dome and four minarets~National Mosque|Jabi Lake~a~Lakeside walks and cafés~Jabi Lake Park|Millennium Park~p~The city's largest park~Millennium|National Christian Centre~t~Modern Gothic church~National Church
+=rwanda|Rwanda|Africa|RWF|rwanda|6 7 8 9 12 1 2|55/160/650|Kigali|Rwandan franc|Kinyarwanda, English, French and Swahili|!3
+L A thousand green hills, mountain gorillas and one of Africa's tidiest capitals.
+F Brochettes, isombe and strong local coffee.
+M Plastic bags are banned. Leave them at home.
+J Kwita Izina, the gorilla naming ceremony, is in September.
+G Meet mountain gorillas in Volcanoes National Park;Cycle the Congo Nile Trail
+*Kigali|-1.95,30.075,10|Kigali Genocide Memorial~m~A moving and important visit~Genocide Memorial|Inema Arts Centre~m~Studios and live music~Inema|Kimironko Market~k~Fabric, fruit and tailors~Kimironko|Nyandungu Eco-Park~p~Wetland paths and birds~Nyandungu|Kandt House Museum~m~Natural history in an old villa~Kandt House
+*Gisenyi|-1.70,29.26,10|Lake Kivu Beach~b~Palm-lined lakeside promenade~Public Beach;Gisenyi Beach|Rubona Hot Springs~o~Warm springs by the lake~Hot Springs|Gisenyi Market~k~Fresh fish and avocados~Gisenyi Modern Market
+=sao-tome-and-principe|São Tomé and Príncipe|Africa|STN|sao-tome-and-principe|6 7 8 9 12 1 2|50/130/380|São Tomé|São Tomé dobra, euros accepted|Portuguese and Creoles
+L Two rainforest islands on the equator, with cocoa estates and empty beaches.
+F Calulu stew, grilled fish and dark local chocolate.
+M "Leve-leve" means take it easy. Do.
+J São Tomé Day falls on December 21.
+G Hike Pico de São Tomé;Watch turtles nest between November and February
+*São Tomé|0.34,6.73,9|Fort São Sebastião~m~National museum in a harbour fort~Museu Nacional;Forte de São Sebastião|Claudio Corallo Chocolate~e~Chocolate tastings with the maker~Claudio Corallo|CACAU~c~Exhibitions and food~Cacau|Cathedral of São Tomé~t~One of the oldest churches in the region~Sé Catedral;Catedral|Lagoa Azul~o~Clear snorkelling cove~Blue Lagoon
+=senegal|Senegal|Africa|XOF|senegal|11 12 1 2 3 4 5|45/115/260|Dakar|West African CFA franc|French and Wolof
+L Teranga hospitality, surf, sabar drums and island history.
+F Thieboudienne, yassa chicken and bissap juice.
+M Say "Salaam aleikum" and shake hands.
+J The Saint-Louis Jazz Festival is held around May.
+G Surf at Ngor and Yoff;Float in the salty pink lake near Dakar
+*Dakar|14.71,-17.46,11|Gorée Island~s~House of Slaves and quiet lanes. Take the ferry~Île de Gorée;Maison des Esclaves;Goree|African Renaissance Monument~v~A giant bronze statue on a hill~Monument de la Renaissance|Museum of Black Civilisations~m~Art from across Africa~Musée des Civilisations Noires|Soumbédioune Market~k~Crafts and evening fish market~Soumbedioune|Ngor Island~b~Small island beach by canoe~Île de Ngor;Ile de Ngor|IFAN Museum~m~Masks and textiles~Musée Théodore Monod;IFAN
+*Saint-Louis|16.02,-16.50,8|Faidherbe Bridge~s~Iron bridge to the old town~Pont Faidherbe|Island of Saint-Louis~a~Balconies and colonial streets~Île de Saint-Louis|Guet Ndar~a~Painted fishing boats~Guet N'Dar|Langue de Barbarie~w~Birds on a long sandbar~Langue de Barbarie
+=seychelles|Seychelles|Africa|SCR|seychelles|4 5 9 10 11|85/240/850|Victoria|Seychellois rupee|Seychellois Creole, English and French
+L Granite boulders, giant tortoises and beaches that look unreal.
+F Grilled red snapper, octopus curry and breadfruit chips.
+M Leave shells, coral and coco de mer where they are, unless licensed.
+J The Creole Festival fills October with music and food.
+G Cycle around La Digue;Hike to Anse Major
+*Victoria|-4.62,55.45,10|Beau Vallon Beach~b~Long, calm bay with evening food stalls~Beau Vallon|Sir Selwyn Selwyn-Clarke Market~k~Fish, spices and fruit~Victoria Market|Seychelles National Botanical Gardens~p~Giant tortoises and coco de mer palms~Botanical Gardens|Clock Tower~s~A small silver clock in the centre~Victoria Clock Tower|Morne Seychellois National Park~h~Cloud forest trails~Morne Seychellois;Morne Blanc
+*^Praslin|-4.32,55.74,9|Vallée de Mai~p~Palm forest where coco de mer grow~Vallee de Mai|Anse Lazio~b~Often ranked among the world's best beaches|Anse Volbert~b~Soft sand and shallow water~Cote d'Or
+*^La Digue|-4.36,55.835,5|Anse Source d'Argent~b~Pink granite and shallow water|Grand Anse~b~Wild beach. Strong currents~Grande Anse|L'Union Estate~s~Old coconut plantation with tortoises~Union Estate
+=sierra-leone|Sierra Leone|Africa|SLE|sierra-leone|11 12 1 2 3 4|45/110/240|Freetown|Sierra Leonean leone|English and Krio
+L White beaches below green mountains, and rare chimpanzees in the forest.
+F Cassava leaf stew, groundnut soup and fresh lobster.
+M "How di body?" is the way to say hello in Krio.
+J Lantern parades and beach parties mark Easter and December.
+G Meet the chimps at Tacugama;Relax on River No. 2 Beach
+*Freetown|8.46,-13.24,12|Tacugama Chimpanzee Sanctuary~w~Rescued chimps in the forest~Tacugama|Lumley Beach~b~Long city beach with bars~Lumley|Sierra Leone Peace Museum~m~The story of the civil war~Peace Museum|Sierra Leone National Museum~m~Carvings and masks~National Museum|River No. 2 Beach~b~White sand run by the village~River Number 2;River No 2|Big Market~k~Crafts and baskets~Big Market
+=somalia|Somalia|Africa|SOS|somalia|12 1 2 3|90/200/380|Mogadishu|Somali shilling, US dollars widely used|Somali and Arabic|!4
+L The longest coastline in mainland Africa, ancient rock art and a deep love of poetry.
+F Bariis rice with goat, canjeero and sweet spiced tea.
+M Dress very modestly, and ask before any photo.
+J Independence Day is July 1.
+G See the Laas Geel cave paintings in Somaliland;Swim at Berbera
+*Hargeisa|9.56,44.065,11|MiG Monument~s~Fighter jet memorial in the centre~War Memorial;Hargeisa War Memorial|Livestock Market~k~Camels and goats, busiest in the morning~Livestock;Camel Market|Hargeysa Cultural Center~c~Books, poetry and music~Hargeysa Cultural Centre;Redsea
+=south-sudan|South Sudan|Africa|SSP|south-sudan|12 1 2|85/180/330|Juba|South Sudanese pound, bring US dollars|English and many local languages|!4
+L The White Nile, vast wetlands and one of the greatest animal migrations on Earth.
+F Kisra bread, okra stew and Nile perch.
+M You need a permit for photography. Ask first.
+J Independence Day is July 9.
+G See the Boma antelope migration;Visit a Mundari cattle camp with a guide
+*Juba|4.85,31.59,9|John Garang Mausoleum~s~Memorial to the independence leader~Garang|White Nile~a~Riverside restaurants~Nile River|Konyo Konyo Market~k~The city's main market~Konyo Konyo;Konyokonyo|Jebel Kujur~v~Rocky hill above the city~Jebel
+=sudan|Sudan|Africa|SDG|sudan|11 12 1 2|45/110/220|Khartoum|Sudanese pound, cash only|Arabic and English|!4
+L More pyramids than Egypt, and the meeting of the two Niles.
+F Ful medames, kisra and tea from roadside tea ladies.
+M Dress modestly. Alcohol is illegal.
+J Sufi dancers used to gather in Omdurman every Friday.
+G See the pyramids of Meroë;Dive the Red Sea near Port Sudan
+*Port Sudan|19.615,37.215,10|Port Sudan Corniche~a~Evening walk by the Red Sea~Corniche|Suakin~s~Ruined coral city down the coast|Port Sudan Market~k~Spices, coffee and fish~السوق;Souq
+=tanzania|Tanzania|Africa|TZS|tanzania|6 7 8 9 10 1 2|50/170/620|Dodoma|Tanzanian shilling|Swahili and English
+L The Serengeti, Kilimanjaro and the spice-scented lanes of Zanzibar.
+F Zanzibar pizza, ugali with grilled fish and pilau.
+M Say "Shikamoo" to elders, and cover up in Stone Town.
+J Sauti za Busara brings music to Stone Town in February.
+G Climb Kilimanjaro with a licensed guide;Go on safari in the Serengeti
+*Arusha|-3.375,36.685,12|Arusha National Park~w~Giraffes and Mount Meru. A full day trip~Arusha NP|Natural History Museum~m~Human origins in an old fort~Arusha Museum;Boma|Maasai Market~k~Beads and blankets~Masai Market;Maasai Craft Market|Cultural Heritage Centre~m~African art and crafts~Cultural Heritage|Lake Duluti~o~Canoeing on a crater lake~Duluti
+*^Stone Town|-6.162,39.195,7|House of Wonders~s~Landmark palace on the seafront. Check if it's open~Beit al-Ajaib;Beit el Ajaib|Old Fort~s~Omani fort with craft stalls~Ngome Kongwe|Forodhani Gardens~e~Evening food stalls by the sea~Forodhani|Darajani Market~k~Spices and seafood~Darajani|Old Slave Market~s~A sobering memorial and church~Slave Market;Anglican Cathedral|Prison Island~w~Giant tortoises by boat~Changuu
+*Dar es Salaam|-6.80,39.27,12|National Museum of Tanzania~m~Early human fossils~National Museum|Kivukoni Fish Market~k~Busiest early in the morning~Ferry Fish Market;Magogoni|Village Museum~c~Traditional houses and dance~Makumbusho|Coco Beach~b~Local beach for sunset snacks~Oyster Bay
+=togo|Togo|Africa|XOF|togo|11 12 1 2|35/85/180|Lomé|West African CFA franc|French, Ewe and Kabiyé|!P
+L A slim country of beaches, green hills and earth-tower villages.
+F Fufu, grilled fish and spicy peanut sauce.
+M Greet everyone in the room, not just the host.
+J Evala wrestling takes place in Kara in July.
+G See the earth towers of Koutammakou;Hike to waterfalls near Kpalimé
+*Lomé|6.135,1.225,9|Grand Marché~k~Known for its wax-print cloth~Grand Marche;Assigamé|Akodessawa Fetish Market~k~A market for traditional medicine~Marché des Féticheurs;Fetish Market|Lomé Beach~b~Coconut palms and weekend music. Strong currents~Plage de Lomé|Independence Monument~s~A figure cut from concrete~Monument de l'Indépendance|Palais de Lomé~m~Art in a restored palace~Palais de Lome
+*Kpalimé|6.90,0.63,10|Mount Kloto~h~Forest walks among butterflies~Mont Kloto;Kloto|Kpimé Falls~o~Waterfall outside town~Cascade de Kpimé;Kpime|Artisan Centre~k~Wood carving and batik~Centre Artisanal
+=tunisia|Tunisia|Africa|TND|tunisia|4 5 6 9 10 11|35/85/190|Tunis|Tunisian dinar|Arabic and French
+L Blue-and-white villages, Roman arenas and the start of the Sahara.
+F Brik with egg, lablabi and harissa with everything.
+M Dress modestly at mosques and in small towns.
+J The Carthage Festival fills a Roman theatre in July and August.
+G Camp in the dunes near Douz;Explore the El Djem amphitheatre
+*Tunis|36.82,10.21,16|Medina of Tunis~a~A maze of souks and old doors~Médina de Tunis;Medina|Bardo National Museum~m~A superb mosaic collection~Musée National du Bardo;Bardo Museum|Carthage~s~Ruins of a great ancient city~Site Archéologique de Carthage;Antonine Baths;Thermes d'Antonin|Sidi Bou Said~a~Blue-and-white village above the sea~Sidi Bou Saïd|Zitouna Mosque~t~The heart of the old city~Zaytuna;Mosquée Zitouna
+*Sousse|35.83,10.635,9|Ribat of Sousse~v~Fortress tower with a view~Ribat|Sousse Archaeological Museum~m~Mosaics in the old kasbah~Musée Archéologique de Sousse|Medina of Sousse~k~Walled old town and souks~Médina de Sousse;Medina|Boujaffar Beach~b~The city beach~Bou Jaafar;Plage Boujaafar
+=uganda|Uganda|Africa|UGX|uganda|6 7 8 12 1 2|40/130/520|Kampala|Ugandan shilling|English, Swahili and Luganda|!4
+L The source of the Nile, mountain gorillas and misty crater lakes.
+F Rolex, a rolled egg chapati, and matoke with peanut sauce.
+M Dress modestly, and greet before you ask.
+J The Nyege Nyege music festival is held near Jinja.
+G Track gorillas in Bwindi;Raft the Nile at Jinja
+*Kampala|0.315,32.58,10|Kasubi Tombs~s~Burial place of the Buganda kings~Kasubi|Uganda Museum~m~Music, history and huts~Uganda Museum|Uganda National Mosque~v~Climb the minaret for views~Gaddafi Mosque|Owino Market~k~Huge and crowded. Watch your bag~St. Balikuddembe;Owino|Namugongo Martyrs Shrine~t~A major place of pilgrimage~Uganda Martyrs|Ndere Cultural Centre~c~Dance and drumming evenings~Ndere
+*Jinja|0.45,33.20,10|Source of the Nile~o~Boat to where the river begins~Source of River Nile;Speke Monument|Nile Rafting~f~White water below the source~Nalubale;Adrift|Jinja Central Market~k~Everyday market~Central Market
+=zambia|Zambia|Africa|ZMW|zambia|5 6 7 8 9 10|50/145/600|Lusaka|Zambian kwacha|English and many local languages
+L Victoria Falls and the home of the walking safari.
+F Nshima with relish, grilled bream and munkoyo.
+M Greet with a slight bow and a clap or handshake.
+J Kuomboka, a royal river procession, follows the rains around April.
+G See Victoria Falls from the Zambian side;Walk with a guide in South Luangwa
+*Livingstone|-17.87,25.86,10|Victoria Falls~v~Wettest and loudest from March to May~Mosi-oa-Tunya;Victoria Falls Zambia|Livingstone Museum~m~The country's oldest museum|Mukuni Village~c~A long-settled village with crafts~Mukuni|Mosi-oa-Tunya National Park~w~Rhinos and zebras near the river~Mosi-oa-Tunya|Zambezi River~o~Sunset cruises above the falls~Zambezi Cruise
+*Lusaka|-15.41,28.31,11|Lusaka National Museum~m~Art and history~National Museum|Kabwata Cultural Village~k~Carvers and craft stalls~Kabwata|Lilayi Elephant Nursery~w~Orphaned elephants at feeding time~Elephant Nursery|Munda Wanga~w~Gardens and rescued wildlife~Munda Wanga Environmental Park
+=zimbabwe|Zimbabwe|Africa|USD|zimbabwe|5 6 7 8 9 10|55/160/520|Harare|US dollars and ZiG|English, Shona, Ndebele and others
+L Victoria Falls, balancing rocks and the stone city of Great Zimbabwe.
+F Sadza with relish, grilled beef and mazoe orange.
+M Clap your hands softly to say thank you.
+J The Harare arts festival, HIFA, is held in some years.
+G Raft the Zambezi below the falls;Explore the ruins of Great Zimbabwe
+*Victoria Falls|-17.93,25.835,8|Victoria Falls National Park~v~Rainforest paths facing the falls~Victoria Falls Rainforest;Victoria Falls|Victoria Falls Bridge~f~Bungee jumps and views~Falls Bridge|Elephant's Walk~k~Shops and a small museum~Elephants Walk|Big Tree~s~A giant old baobab~The Big Tree|Zambezi National Park~w~Riverside game drives~Zambezi NP
+*Harare|-17.82,31.05,11|National Gallery of Zimbabwe~m~Shona sculpture and more~National Gallery|Mbare Musika~k~Huge market. Go with a guide~Mbare|Chapungu Sculpture Park~m~Stone sculpture outdoors~Chapungu|Balancing Rocks~s~Rocks once shown on the banknotes~Epworth;Domboshawa|Harare Gardens~p~Green space in the centre
+=reunion|Réunion|Africa|EUR|reunion|5 6 7 8 9 10 11|85/185/400|Saint-Denis|Euro|French and Réunion Creole
+L A volcano, green cirques and wild hiking on a French island in the Indian Ocean.
+F Rougail saucisse, cari and vanilla from Bras-Panon.
+M Swim only inside the lagoon or netted beaches because of sharks.
+J Dipavali lights up the island in autumn.
+G Hike into the roadless Cirque de Mafate;Walk the Piton de la Fournaise
+*Saint-Denis|-20.885,55.45,10|Jardin de l'État~p~Tropical garden and museum~Jardin de l'Etat|Villa Carrère~s~Creole mansion~Maison Carrère;Maison Carrere|Petit Marché~k~Fruit, spices and flowers~Petit Marché|Le Barachois~a~Seafront walk with cannons~Barachois|Léon Dierx Museum~m~Modern art in a villa~Musée Léon Dierx
+*Saint-Gilles-les-Bains|-21.05,55.225,9|Hermitage Beach~b~Calm lagoon behind the reef~Plage de l'Hermitage;Hermitage|Jardin d'Eden~p~Themed tropical garden~Jardin d'Eden|Saint-Paul Market~k~Friday and Saturday by the sea~Marché Forain;Marché de Saint-Paul|Boucan Canot~b~Lively beach. Swim only where allowed~Boucan-Canot|Kelonia~w~Sea turtle care centre
+=mayotte|Mayotte|Africa|EUR|mayotte|5 6 7 8 9 10|80/175/320|Mamoudzou|Euro|French, Shimaore and Kibushi
+L A huge coral lagoon with turtles, dolphins and visiting whales.
+F Mabawa chicken wings, grilled fish and coconut cassava leaves.
+M Cover shoulders and knees in villages.
+J Humpback whales visit from about July to October.
+G Snorkel with turtles at N'Gouja;Climb Mont Choungui
+*Mamoudzou|-12.78,45.23,12|Mamoudzou Market~k~Spices and fruit by the ferry~Marché de Mamoudzou;Marché Couvert|Musée de Mayotte~m~Island life in an old fort area~MuMA|Moya Beach~b~Turtles nest on this beach~Plage de Moya;Moya|Dziani Dzaha~v~A green crater lake~Lac Dziani
+=st-helena|St. Helena|Africa|SHP|st-helena-ascension-and-tristan-da-cunha|1 2 3 4 11 12|80/160/280|Jamestown|St. Helena pound|English|1
+L Napoleon's remote island of exile, with whale sharks and a famous 699-step ladder.
+F Fishcakes, tuna plo and some of the rarest coffee in the world.
+M Wave at every car. Everyone does.
+J St. Helena's Day is May 21.
+G Climb Jacob's Ladder;Swim near whale sharks from January to March
+*Jamestown|-15.94,-5.71,11|Jacob's Ladder~v~699 steps up the valley wall~Jacobs Ladder|Longwood House~m~Napoleon's last home~Longwood|Plantation House~s~Home of Jonathan, a giant tortoise~Plantation|Museum of Saint Helena~m~Shipwrecks and island life~St Helena Museum;Saint Helena Museum|Diana's Peak~h~Cloud forest at the island's top~Dianas Peak
+=western-sahara|Western Sahara|Africa|MAD|western-sahara|3 4 5 9 10 11|45/100/220|Laayoune (largest city)|Moroccan dirham|Arabic|!W
+L Lagoons, wind and wide desert along a quiet Atlantic coast.
+F Fresh oysters, camel tagine and strong green tea.
+M The territory is disputed, so keep politics out of small talk.
+J Kitesurfers gather at the Dakhla lagoon for competitions.
+G Kitesurf the Dakhla lagoon;Visit the White Dune at low tide
+*Dakhla|23.71,-15.935,30|Dakhla Lagoon~o~Flat water and steady wind~Lagune de Dakhla;Lagoon|White Dune~v~A dune in the lagoon~Dune Blanche|Dakhla Souk~k~Everyday market~Souk;Marché|Dakhla Corniche~a~Evening walk by the water~Corniche

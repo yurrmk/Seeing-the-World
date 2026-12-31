@@ -1,0 +1,316 @@
+Philipsburg|Rockland Estate|18.040,-63.056
+Philipsburg|Sint Maarten Museum|18.024,-63.045
+Simpson Bay|Karakter Beach Bar|18.037,-63.103
+Grand Case|Pinel Island|18.105,-63.017
+Grand Case|Grand Case Beach|18.105,-63.055
+St. John's|Heritage Quay|17.121,-61.850
+St. John's|St. John's Cathedral|17.122,-61.843
+Noord|Butterfly Farm|12.568,-70.045
+Noord|Alto Vista Chapel|12.576,-70.011
+San Nicolas|Rodger's Beach|12.417,-69.884
+San Nicolas|Boca Grandi|12.438,-69.870
+George Town|Stocking Island|23.533,-75.773
+Harbour Island|Dunmore Town|25.500,-76.638
+Bridgetown|Nidhe Israel Synagogue|13.099,-59.614
+Bridgetown|Pebbles Beach|13.079,-59.611
+Bridgetown|Cheapside Market|13.098,-59.621
+Holetown|St. James Parish Church|13.189,-59.638
+Holetown|Harrison's Cave|13.185,-59.574
+Havana|El Morro|23.150,-82.357
+Trinidad|Museo Romántico|21.806,-79.985
+Santiago de Cuba|Parque Céspedes|20.021,-75.829
+Westpunt|Cas Abao|12.228,-69.092
+Westpunt|Playa Porto Mari|12.218,-69.085
+Roseau|Botanical Garden|15.300,-61.382
+Roseau|Champagne Reef|15.245,-61.373
+Roseau|Titou Gorge|15.332,-61.332
+Roseau|Old Market|15.297,-61.388
+Roseau|Wotten Waven|15.323,-61.342
+Santo Domingo|Museo de las Casas Reales|18.476,-69.883
+Santo Domingo|Calle Las Damas|18.474,-69.882
+St. George's|Fort George|12.049,-61.754
+St. George's|Annandale Falls|12.087,-61.718
+Carriacou|Sandy Island|12.485,-61.483
+Carriacou|Carriacou Museum|12.480,-61.456
+Cap-Haïtien|Citadelle Laferrière|19.573,-72.244
+Kingston|Bob Marley Museum|18.020,-76.780
+Kingston|Lime Cay|17.918,-76.820
+Montego Bay|Doctor's Cave Beach|18.488,-77.928
+Negril|Negril Lighthouse|18.250,-78.361
+Basseterre|Brimstone Hill|17.347,-62.837
+Basseterre|Independence Square|17.294,-62.723
+Basseterre|Timothy Hill|17.279,-62.683
+Charlestown|Museum of Nevis History|17.139,-62.625
+Charlestown|Botanical Gardens of Nevis|17.118,-62.602
+Charlestown|Oualie Beach|17.199,-62.614
+Soufrière|Anse Chastanet|13.864,-61.077
+Gros Islet|Friday Night Street Party|14.080,-60.953
+Kingstown|Botanical Gardens|13.166,-61.236
+Kingstown|Villa Beach|13.133,-61.198
+Bequia|Belmont Walkway|13.008,-61.240
+Union Island|Chatham Bay|12.603,-61.451
+Union Island|Happy Island|12.594,-61.408
+Port of Spain|Ariapita Avenue|10.662,-61.525
+Scarborough|Nylon Pool|11.170,-60.851
+Venice|Peggy Guggenheim Collection|45.431,12.331
+Nice|Musée Marc Chagall|43.709,7.270
+Lyon|Les Halles de Lyon|45.763,4.851
+Marrakech|Jardin Majorelle|31.641,-8.003
+Fez|Chouara Tannery|34.066,-4.971
+Rabat|Musée Mohammed VI|34.014,-6.835
+Nairobi|Nairobi National Museum|-1.274,36.814
+Bangkok|Bangkok National Museum|13.758,100.492
+Bangkok|Wat Saket|13.754,100.507
+Chiang Mai|Lanna Folklife Museum|18.790,98.988
+Krabi|Khao Khanab Nam|8.078,98.922
+Cusco|Catedral del Cusco|-13.516,-71.978
+Mexico City|Torre Latinoamericana|19.434,-99.141
+Mérida|Mercado Lucas de Gálvez|20.963,-89.620
+Mérida|Casa de Montejo|20.966,-89.624
+Mérida|Parque de Santa Lucía|20.971,-89.621
+Santorini|Museum of Prehistoric Thera|36.416,25.432
+Santorini|Oia Castle|36.460,25.373
+Heraklion|Natural History Museum|35.342,25.127
+Heraklion|Agios Titos|35.340,25.134
+Salvador|Igreja de São Francisco|-12.974,-38.510
+Lisbon|Museu Calouste Gulbenkian|38.737,-9.154
+Lagos|Museu Municipal|37.101,-8.672
+Ubud|Campuhan Ridge|-8.500,115.255
+Cairns|Reef Fleet Terminal|-16.919,145.781
+Wellington|Weta Workshop|-41.306,174.824
+Cairo|Ibn Tulun|30.029,31.249
+Aswan|Botanical Garden|24.094,32.887
+Chicago|Garfield Park Conservatory|41.886,-87.717
+London|Ronnie Scott's|51.513,-0.131
+Bath|Thermae Bath Spa|51.381,-2.362
+Jaipur|Raj Mandir|26.915,75.810
+Kochi|Cherai Beach|10.142,76.178
+Abu Dhabi|Ferrari World|24.484,54.607
+Vík|Icelandic Lava Show|63.419,-19.011
+Busan|Spa Land|35.169,129.130
+Malé|Hukuru Miskiy|4.178,73.512
+Malé|Islamic Centre|4.177,73.510
+Buenos Aires|MALBA|-34.577,-58.403
+Buenos Aires|El Ateneo Grand Splendid|-34.596,-58.394
+Mendoza|Bodega Catena Zapata|-33.045,-68.920
+Mendoza|Museo del Área Fundacional|-32.881,-68.829
+Mendoza|Termas Cacheuta|-33.014,-69.117
+El Calafate|Avenida del Libertador|-50.338,-72.264
+San José|Museo Nacional de Costa Rica|9.933,-84.071
+La Fortuna|Tabacón|10.488,-84.722
+Pokhara|Bindhyabasini|28.238,83.984
+Vancouver|Capilano Suspension Bridge|49.343,-123.115
+Chiang Mai|Huay Kaew|18.812,98.945
+Nice|Cours Saleya|43.695,7.276
+Malé|Fish Market|4.178,73.508
+Cabarete|Playa Sosúa|19.759,-70.519
+El Calafate|Perito Moreno|-50.469,-73.030
+Jacmel|Bassin Bleu|18.285,-72.567
+Jacmel|Raymond les Bains|18.207,-72.470
+algeria/Oran|Palace of the Bey|35.704,-0.651
+angola/Luanda|Agostinho Neto Mausoleum|-8.823,13.219
+angola/Lubango|Cristo Rei|-14.947,13.507
+angola/Lubango|Tundavala Gap|-14.817,13.383
+benin/Cotonou|Fondation Zinsou|6.354,2.410
+benin/Ouidah|Door of No Return|6.323,2.090
+benin/Ouidah|Python Temple|6.360,2.086
+benin/Ouidah|Sacred Forest of Kpassè|6.369,2.087
+cameroon/Douala|La Nouvelle Liberté|4.064,9.705
+cameroon/Kribi|Lobé Falls|2.882,9.898
+comoros/Moroni|Old Friday Mosque|-11.703,43.253
+comoros/Moroni|Moroni Medina|-11.704,43.254
+republic-of-the-congo/Brazzaville|Nabemba Tower|-4.274,15.290
+republic-of-the-congo/Brazzaville|Congo River Rapids|-4.312,15.229
+republic-of-the-congo/Pointe-Noire|Côte Sauvage|-4.806,11.846
+republic-of-the-congo/Pointe-Noire|Pointe-Noire Station|-4.793,11.849
+democratic-republic-of-the-congo/Kinshasa|Lola ya Bonobo|-4.487,15.266
+democratic-republic-of-the-congo/Kinshasa|Académie des Beaux-Arts|-4.317,15.279
+ivory-coast/Grand-Bassam|Quartier France|5.196,-3.737
+ivory-coast/Grand-Bassam|Grand-Bassam Beach|5.193,-3.735
+djibouti/Djibouti City|Hamoudi Mosque|11.596,43.148
+djibouti/Djibouti City|Place Menelik|11.596,43.146
+djibouti/Djibouti City|Central Market|11.594,43.149
+equatorial-guinea/Malabo|Santa Isabel Cathedral|3.757,8.783
+eritrea/Asmara|Fiat Tagliero Building|15.328,38.927
+eritrea/Asmara|Medebar Market|15.344,38.947
+ethiopia/Lalibela|Bete Maryam|12.032,39.044
+gabon/Libreville|Arboretum Raponda Walker|0.573,9.328
+the-gambia/Banjul|National Museum of The Gambia|13.455,-16.578
+ghana/Cape Coast|Fort William|5.108,-1.245
+guinea/Conakry|Îles de Los|9.500,-13.790
+guinea-bissau/Bissau|Fortaleza de São José da Amura|11.857,-15.580
+guinea-bissau/Bissau|Bissau Velho|11.857,-15.582
+malawi/Cape Maclear|Otter Point|-14.035,34.820
+mali/Bamako|National Museum of Mali|12.655,-7.999
+mali/Bamako|Point G Hill|12.667,-7.995
+mali/Bamako|Artisans' Market|12.648,-8.000
+mozambique/Vilanculos|Vilanculos Beach|-21.998,35.323
+mozambique/Vilanculos|Vilanculos Market|-22.000,35.315
+mozambique/Vilanculos|Bazaruto Archipelago|-21.850,35.440
+nigeria/Lagos|New Afrika Shrine|6.622,3.357
+rwanda/Kigali|Nyandungu Eco-Park|-1.955,30.145
+rwanda/Gisenyi|Rubona Hot Springs|-1.735,29.275
+sao-tome-and-principe/São Tomé|Fort São Sebastião|0.346,6.739
+senegal/Saint-Louis|Island of Saint-Louis|16.028,-16.504
+senegal/Saint-Louis|Guet Ndar|16.023,-16.509
+sierra-leone/Freetown|River No. 2 Beach|8.337,-13.187
+somalia/Hargeisa|MiG Monument|9.561,44.065
+south-sudan/Juba|John Garang Mausoleum|4.858,31.600
+south-sudan/Juba|Konyo Konyo Market|4.833,31.607
+sudan/Port Sudan|Port Sudan Corniche|19.617,37.222
+tanzania/Arusha|Natural History Museum|-3.367,36.696
+tanzania/Stone Town|Prison Island|-6.119,39.166
+togo/Lomé|Akodessawa Fetish Market|6.157,1.249
+togo/Lomé|Lomé Beach|6.121,1.220
+togo/Lomé|Independence Monument|6.131,1.216
+togo/Kpalimé|Mount Kloto|6.945,0.575
+reunion/Saint-Gilles-les-Bains|Kelonia|-21.150,55.284
+st-helena/Jamestown|Plantation House|-15.951,-5.728
+st-helena/Jamestown|Museum of Saint Helena|-15.925,-5.717
+st-helena/Jamestown|Diana's Peak|-15.970,-5.700
+western-sahara/Dakhla|Dakhla Lagoon|23.850,-15.860
+western-sahara/Dakhla|Dakhla Corniche|23.705,-15.930
+bhutan/Thimphu|National Memorial Chorten|27.466,89.637
+kyrgyzstan/Karakol|Karakol Animal Market|42.508,78.397
+kyrgyzstan/Karakol|Przhevalsky Museum|42.570,78.327
+kyrgyzstan/Karakol|Holy Trinity Cathedral|42.489,78.395
+laos/Luang Prabang|Wat Xieng Thong|19.898,102.143
+north-korea/Pyongyang|Grand People's Study House|39.022,125.748
+pakistan/Lahore|Shalimar Gardens|31.586,74.382
+iran/Isfahan|Naqsh-e Jahan Square|32.657,51.678
+iran/Isfahan|Chehel Sotoun|32.657,51.672
+iraq/Erbil|Qaysari Bazaar|36.189,44.009
+iraq/Erbil|Kurdish Textile Museum|36.191,44.010
+jordan/Amman|Jordan Museum|31.945,35.926
+oman/Muscat|Mutrah Souq|23.619,58.565
+saudi-arabia/Jeddah|King Fahd's Fountain|21.516,39.145
+syria/Damascus|National Museum of Damascus|33.512,36.290
+syria/Damascus|Azm Palace|33.510,36.307
+albania/Berat|Onufri Museum|40.709,19.946
+albania/Berat|Ethnographic Museum|40.707,19.950
+azerbaijan/Sheki|Palace of Shaki Khans|41.204,47.197
+azerbaijan/Baku|Flame Towers|40.360,49.827
+belarus/Minsk|National Library|53.931,27.646
+belgium/Brussels|Magritte Museum|50.842,4.359
+belgium/Brussels|Belgian Comic Strip Center|50.851,4.360
+bosnia-and-herzegovina/Sarajevo|Gazi Husrev-beg Mosque|43.859,18.429
+bosnia-and-herzegovina/Mostar|Old Bazaar Kujundžiluk|43.338,17.816
+cyprus/Nicosia|Shacolas Tower|35.171,33.362
+czechia/Brno|Ossuary at St. James|49.196,16.608
+czechia/Brno|Green Market|49.192,16.609
+denmark/Aarhus|Moesgaard Museum|56.087,10.247
+finland/Helsinki|Löyly|60.152,24.930
+georgia/Batumi|Ali and Nino|41.656,41.643
+georgia/Kutaisi|Green Bazaar|42.271,42.703
+georgia/Kutaisi|Prometheus Cave|42.377,42.601
+ireland/Dublin|Guinness Storehouse|53.342,-6.287
+ireland/Galway|Spanish Arch|53.270,-9.054
+kosovo/Pristina|National Library of Kosovo|42.657,21.162
+latvia/Sigulda|Sigulda Cable Car|57.166,24.843
+lithuania/Vilnius|Gediminas Tower|54.687,25.291
+lithuania/Vilnius|Halės Market|54.675,25.286
+lithuania/Trakai|Karaim Ethnographic Museum|54.648,24.935
+luxembourg/Vianden|Victor Hugo House|49.935,6.208
+north-macedonia/Ohrid|Bay of Bones|40.997,20.802
+north-macedonia/Skopje|Stone Bridge|41.997,21.433
+north-macedonia/Skopje|Matka Canyon|41.952,21.298
+norway/Oslo|Oslo Opera House|59.907,10.753
+poland/Warsaw|Palace of Culture and Science|52.232,21.006
+poland/Gdańsk|European Solidarity Centre|54.361,18.649
+romania/Bucharest|Stavropoleos Church|44.432,26.099
+san-marino/San Marino|Palazzo Pubblico|43.937,12.446
+san-marino/San Marino|Basilica of San Marino|43.937,12.447
+slovenia/Bled|Bled Island|46.362,14.090
+sweden/Gothenburg|Botanical Garden|57.682,11.952
+sweden/Kiruna|Icehotel|67.849,20.594
+isle-of-man/Douglas|Great Laxey Wheel|54.239,-4.407
+jersey/St. Helier|Elizabeth Castle|49.176,-2.125
+belize/Caye Caulker|Hol Chan Marine Reserve|17.865,-87.972
+el-salvador/San Salvador|Metropolitan Cathedral|13.699,-89.191
+guatemala/Flores|ARCAS Wildlife Rescue|16.945,-89.860
+honduras/Copán Ruinas|Copán Sculpture Museum|14.838,-89.141
+nicaragua/Granada|Granada Cathedral|11.930,-85.953
+nicaragua/Granada|La Merced Church|11.929,-85.957
+panama/Boquete|Mi Jardín es Su Jardín|8.790,-82.432
+greenland/Ilulissat|Icefjord Centre|69.209,-51.099
+bermuda/St. George's|St. Peter's Church|32.381,-64.677
+bermuda/St. George's|Crystal Cave|32.347,-64.713
+bermuda/St. George's|King's Square|32.380,-64.677
+st-pierre-and-miquelon/Saint-Pierre|L'Arche Museum|46.783,-56.171
+st-pierre-and-miquelon/Saint-Pierre|Les Salines|46.782,-56.171
+bolivia/La Paz|Museo Nacional de Etnografía|-16.495,-68.134
+bolivia/La Paz|San Francisco Church|-16.496,-68.137
+bolivia/Sucre|Mercado Central|-19.047,-65.261
+chile/San Pedro de Atacama|El Tatio|-22.332,-68.012
+suriname/Paramaribo|Neveh Shalom Synagogue|5.828,-55.157
+uruguay/Colonia del Sacramento|Portuguese Museum|-34.472,-57.853
+falkland-islands/Stanley|1982 Liberation Memorial|-51.692,-57.863
+anguilla/The Valley|Rendezvous Bay|18.180,-63.110
+bonaire/Kralendijk|Donkey Sanctuary|12.123,-68.265
+british-virgin-islands/Road Town|J.R. O'Neal Botanic Gardens|18.425,-64.622
+british-virgin-islands/Spanish Town|Gorda Peak|18.483,-64.402
+british-virgin-islands/Spanish Town|Savannah Bay|18.465,-64.423
+guadeloupe/Pointe-à-Pitre|Guadeloupe Aquarium|16.224,-61.529
+guadeloupe/Pointe-à-Pitre|Gosier Islet|16.200,-61.490
+guadeloupe/Terre-de-Haut|Le Chameau|15.859,-61.601
+martinique/Fort-de-France|Schoelcher Library|14.605,-61.070
+montserrat/Brades|Rendezvous Beach|16.808,-62.205
+montserrat/Brades|Little Bay|16.801,-62.207
+montserrat/Brades|Runaway Ghaut|16.763,-62.213
+saba/Windwardside|Harry L. Johnson Museum|17.629,-63.232
+saba/Windwardside|The Ladder|17.627,-63.257
+st-barths/Gustavia|Wall House Museum|17.897,-62.853
+st-eustatius/Oranjestad|The Quill|17.476,-62.960
+st-eustatius/Oranjestad|Fort Oranje|17.481,-62.986
+st-eustatius/Oranjestad|Zeelandia Beach|17.507,-62.981
+st-eustatius/Oranjestad|Honen Dalim Synagogue|17.482,-62.984
+us-virgin-islands/Charlotte Amalie|St. Thomas Synagogue|18.344,-64.933
+fiji/Suva|Colo-i-Suva Forest Park|-18.066,178.460
+marshall-islands/Majuro|Alele Museum|7.090,171.381
+micronesia/Colonia|Yap Living History Museum|9.514,138.124
+solomon-islands/Honiara|National Museum|-9.431,159.955
+solomon-islands/Honiara|Guadalcanal American Memorial|-9.440,159.962
+solomon-islands/Honiara|Bonegi Beach|-9.390,159.880
+tonga/Nukuʻalofa|Mapu'a Vaea Blowholes|-21.169,-175.297
+tonga/Nukuʻalofa|Ha'amonga 'a Maui|-21.137,-175.048
+tonga/Nukuʻalofa|Pangaimotu|-21.124,-175.161
+tonga/Neiafu|Mount Talau|-18.650,-173.994
+tonga/Neiafu|Swallows' Cave|-18.681,-174.046
+tonga/Neiafu|Port of Refuge|-18.655,-173.988
+tuvalu/Funafuti|Funafuti Conservation Area|-8.545,179.080
+tuvalu/Funafuti|Philatelic Bureau|-8.525,179.196
+tuvalu/Funafuti|Funafuti Lagoon|-8.520,179.190
+vanuatu/Port Vila|Port Vila Market|-17.739,168.312
+vanuatu/Port Vila|Mele Cascades|-17.680,168.262
+vanuatu/Port Vila|Hideaway Island|-17.699,168.263
+american-samoa/Pago Pago|Fatu ma Futi|-14.291,-170.680
+cook-islands/Arutanga|Aitutaki Lagoon|-18.920,-159.760
+cook-islands/Arutanga|One Foot Island|-18.932,-159.725
+cook-islands/Arutanga|Ootu Beach|-18.845,-159.757
+french-polynesia/Papeete|Musée de Tahiti et des Îles|-17.622,-149.613
+french-polynesia/Papeete|Notre-Dame Cathedral|-17.541,-149.566
+new-caledonia/Nouméa|Amédée Lighthouse|-22.477,166.469
+new-caledonia/Nouméa|Port Moselle Market|-22.277,166.438
+niue/Alofi|Limu Pools|-18.974,-169.888
+niue/Alofi|Togo Chasm|-19.105,-169.812
+niue/Alofi|Talava Arches|-18.957,-169.871
+niue/Alofi|Matapa Chasm|-18.956,-169.880
+niue/Alofi|Avaiki Cave|-18.996,-169.902
+northern-mariana-islands/Saipan|Managaha Island|15.241,145.713
+norfolk-island/Kingston|Mount Pitt|-29.014,167.937
+wallis-and-futuna/Mata Utu|Mata Utu Cathedral|-13.283,-176.174
+wallis-and-futuna/Mata Utu|Lake Lalolalo|-13.301,-176.234
+christmas-island/Flying Fish Cove|Flying Fish Cove Beach|-10.430,105.669
+christmas-island/Flying Fish Cove|The Blowholes|-10.515,105.624
+cocos-islands/West Island|Direction Island|-12.092,96.880
+cocos-islands/West Island|Home Island Museum|-12.118,96.895
+tokelau/Fakaofo|Fakaofo Lagoon|-9.370,-171.230
+tokelau/Fakaofo|Tui Tokelau|-9.385,-171.250
+pitcairn-islands/Adamstown|Pitcairn Island Museum|-25.068,-130.106
+pitcairn-islands/Adamstown|St. Paul's Pool|-25.074,-130.080
+pitcairn-islands/Adamstown|Christian's Cave|-25.066,-130.110
+pitcairn-islands/Adamstown|John Adams' Grave|-25.067,-130.105
+antarctica/Antarctic Peninsula|Paradise Harbour|-64.850,-62.900
+antarctica/Antarctic Peninsula|Lemaire Channel|-65.080,-63.980
+antarctica/Antarctic Peninsula|Neko Harbour|-64.844,-62.533
+antarctica/Antarctic Peninsula|Petermann Island|-65.173,-64.137

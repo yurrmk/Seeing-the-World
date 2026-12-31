@@ -7,6 +7,7 @@ COPY index.html ./
 COPY css ./css
 COPY js ./js
 COPY photos ./photos
+COPY places ./places
 COPY server ./server
 RUN mkdir -p data/backups && chown -R node:node data
 USER node

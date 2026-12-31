@@ -39,6 +39,7 @@ On Render, `render.yaml` does steps 1 to 4.
 | `SMTP_URL`, `MAIL_FROM` | all emails, and so registration | to open to customers |
 | `BACKUP_S3_ENDPOINT`, `_BUCKET`, `_REGION`, `_ACCESS_KEY_ID`, `_SECRET_ACCESS_KEY` | cloud backups | strongly advised |
 | `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` | card payments | optional |
+| `DUFFEL_ACCESS_TOKEN`, `LITEAPI_KEY` | live flight and hotel prices in the trip planner, see [the guide](INTEGRATIONS.md) | optional |
 | `BUSINESS_TIMEZONE`, `BACKUP_HOUR`, `BACKUP_KEEP_DAYS`, `BUSINESS_NAME` | preferences | optional |
 
 **Email.** Use any SMTP service. Verify your own domain with it, or messages land in spam. Then open Emails in the dashboard and use "Send me the saved version".

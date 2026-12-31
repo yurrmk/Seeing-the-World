@@ -1,0 +1,48 @@
+cameroon/Kribi|DLA
+democratic-republic-of-the-congo/Kinshasa|FIH
+ethiopia/Lalibela|LLI
+liberia/Monrovia|ROB
+rwanda/Gisenyi|KGL
+malawi/Cape Maclear|LLW
+namibia/Windhoek|WDH
+namibia/Swakopmund|WVB
+tanzania/Arusha|JRO
+zimbabwe/Victoria Falls|VFA
+eswatini/Mbabane|SHO
+cambodia/Kampot|KTI
+china/Shanghai|PVG
+malaysia/Kuala Lumpur|KUL
+sri-lanka/Colombo|CMB
+sri-lanka/Kandy|CMB
+sri-lanka/Galle|CMB
+pakistan/Islamabad|ISB
+taiwan/Taipei|TPE
+iran/Tehran|IKA
+jordan/Amman|AMM
+jordan/Petra|AQJ
+palestine/Bethlehem|AMM
+albania/Sarandë|TIA
+azerbaijan/Sheki|GYD
+belgium/Bruges|BRU
+cyprus/Nicosia|LCA
+czechia/Český Krumlov|PRG
+finland/Helsinki|HEL
+andorra/Andorra la Vella|BCN
+liechtenstein/Vaduz|ZRH
+switzerland/Interlaken|ZRH
+montenegro/Budva|TIV
+romania/Bucharest|OTP
+russia/Moscow|SVO
+san-marino/San Marino|BLQ
+slovenia/Piran|LJU
+sweden/Stockholm|ARN
+vatican-city/Vatican City|FCO
+el-salvador/San Salvador|SAL
+honduras/Copán Ruinas|SAP
+guyana/Georgetown|GEO
+suriname/Paramaribo|PBM
+uruguay/Colonia del Sacramento|MVD
+uruguay/Punta del Este|MVD
+anguilla/The Valley|AXA
+antarctica/Antarctic Peninsula|USH
+puerto-rico/Rincón|BQN

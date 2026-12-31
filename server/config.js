@@ -27,6 +27,8 @@ export const config = {
   smtp: { url: env.SMTP_URL || "", from: env.MAIL_FROM || "" },
   stripe: { key: env.STRIPE_SECRET_KEY || "", webhook: env.STRIPE_WEBHOOK_SECRET || "", host: env.STRIPE_API_HOST || "" },
   s3: { ...s3, on: s3set === 4 },
+  // Live search partners. Each one is off until its key is set
+  travel: { duffel: env.DUFFEL_ACCESS_TOKEN || "", duffelHost: env.DUFFEL_API_HOST || "https://api.duffel.com", liteapi: env.LITEAPI_KEY || "", liteapiHost: env.LITEAPI_HOST || "https://api.liteapi.travel" },
   backupDir: env.BACKUP_DIR || "data/backups",
   backupHour: Math.min(23, Math.max(0, +(env.BACKUP_HOUR ?? 3))),
   backupKeepDays: Math.max(1, +(env.BACKUP_KEEP_DAYS || 30)),

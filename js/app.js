@@ -3,7 +3,7 @@ const app=document.getElementById("app"),calm=matchMedia("(prefers-reduced-motio
 let timers=[],watcher;
 const toast=m=>{const t=document.getElementById("toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("on"),2600)};
 const go=h=>{if(location.hash==="#"+h)render();else location.hash=h};
-const NAV={explore:/^(explore|place)/,flights:/^flights/,stays:/^stays/,experiences:/^(experiences|luxury|backpacking|balanced)/,planner:/^planner/,guides:/^(guide|tools)/,signin:/^(signin|saved|account|booking|request|register|forgot|verify|reset)/,home:/^(home)?$/};
+const NAV={explore:/^(explore|place)/,flights:/^flights/,stays:/^stays/,experiences:/^(experiences|luxury|backpacking|balanced)/,planner:/^(plan|trips)/,guides:/^(guide|tools)/,signin:/^(signin|saved|account|booking|request|register|forgot|verify|reset)/,home:/^(home)?$/};
 function html(route){
 if(route.startsWith("place-"))return pages.place(route.slice(6));
 if(route.startsWith("guide-"))return pages.guide(route.slice(6));
@@ -25,7 +25,7 @@ else{watcher=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.
 if(route==="home")home();
 if(route==="flights")fill(flightResults);
 if(route==="stays")fill(stayResults);
-accountDrawn(route);
+accountDrawn(route);planDrawn(route);
 }
 const current=()=>location.hash.slice(1)||"home";
 function render(keep){
@@ -62,7 +62,8 @@ region(b){ex={...ex,region:b.dataset.id,q:"",max:""}},
 goto(b){store.set("search",{...lastSearch(),to:b.dataset.id})},
 usestyle(b){store.set("search",{...lastSearch(),style:b.dataset.id,to:""});go("finder")},
 cheaper(){store.set("search",{...lastSearch(),style:"backpacking"});refresh()},
-surprise(){const l=DESTINATIONS.filter(d=>!d.avoid&&!POPULAR.includes(d.id)&&d.id!==acts.last),d=l[Math.floor(Math.random()*l.length)];acts.last=d.id;document.getElementById("surprise").innerHTML=`<a class="postcard" href="#place-${d.id}">${pic(d.id)}<span><b>${esc(d.name)}</b>${esc(d.line)}</span></a>`},
+showall(){ex.all=true;document.getElementById("results").innerHTML=exResults()},
+surprise(){const l=DESTINATIONS.filter(d=>suggest(d)&&!d.care&&!POPULAR.includes(d.id)&&d.id!==acts.last),d=l[Math.floor(Math.random()*l.length)];acts.last=d.id;document.getElementById("surprise").innerHTML=`<a class="postcard" href="#place-${d.id}">${pic(d.id)}<span><b>${esc(d.name)}</b>${esc(d.line)}</span></a>`},
 compare(b){let c=picked(),id=b.dataset.id;if(c.includes(id))c=c.filter(x=>x!==id);else if(c.length>3)return toast("You can compare up to four places");else c.push(id);store.set("compare",c);if(current()==="compare")return refresh();const on=c.includes(id);b.setAttribute("aria-pressed",on);b.textContent=on?"Added to compare":"Compare";document.getElementById("tray").innerHTML=compareTray()},
 clearcompare(){store.set("compare",[]);refresh()},
 plan(b){newTrip([b.dataset.id]);go("planner");toast("Trip started")},
@@ -95,8 +96,10 @@ spend(f,o){store.set("spent",[...store.get("spent",[]),{t:o.t,k:o.k,usd:convert(
 spendbudget(f,o){store.set("spendbudget",convert(+o.n||0,currency,"USD"));refresh()}};
 document.addEventListener("submit",e=>{const f=e.target.closest("form");if(!f)return;e.preventDefault();forms[f.dataset.form]?.(f,Object.fromEntries(new FormData(f)))});
 const live={explore(o){ex=o;document.getElementById("results").innerHTML=exResults();app.querySelectorAll("#results .reveal").forEach(x=>x.classList.add("in"))},flights(o){fl=o;fill(flightResults)},stays(o){st=o;fill(stayResults)},acts(o){ac=o;document.getElementById("results").innerHTML=actResults()},convert(o){cv=o;document.getElementById("converted").innerHTML=cvOut()}};
-document.addEventListener("input",e=>{const f=e.target.closest("[data-live]");if(f)live[f.dataset.live](Object.fromEntries(new FormData(f)))});
+document.addEventListener("input",e=>{const f=e.target.closest("[data-live]");if(f)live[f.dataset.live](Object.fromEntries(new FormData(f)),f)});
+document.addEventListener("focusin",e=>planFocus(e.target));
 document.addEventListener("change",e=>{const x=e.target,d=x.dataset;
+if(d.tripcmp)return tripTick(x);if(planChange(x))return;
 if(x.id==="cur"){const old=currency;currency=x.value;store.set("currency",currency);const s=lastSearch(),near=n=>{const v=convert(+n,old,currency),r=v>2000?50:5;return Math.round(v/r)*r};store.set("search",{...s,budget:near(s.budget)});store.set("trips",trips().map(t=>t.budget?{...t,budget:near(t.budget)}:t));return refresh()}
 if(d.change==="sort"){sortBy=x.value;return refresh()}
 if(d.pack!==undefined){const p=store.get("packed",{});x.checked?p[d.pack]=1:delete p[d.pack];store.set("packed",p);const n=Object.values(PACKING).flat();document.getElementById("packcount").textContent=`${n.filter(i=>p[i]).length} of ${n.length} packed`;return}
@@ -108,8 +111,8 @@ addEventListener("hashchange",()=>render());
 addEventListener("scroll",()=>document.body.classList.toggle("scrolled",scrollY>40),{passive:true});
 document.getElementById("cur").innerHTML=opts(Object.keys(RATES.r).sort(),currency);
 document.getElementById("motion").addEventListener("click",e=>{const off=document.body.classList.toggle("still");e.target.setAttribute("aria-pressed",off);e.target.textContent=off?"Play motion":"Pause motion"});
-Object.assign(acts,accountActs);Object.assign(forms,accountForms);
+Object.assign(acts,tapPlan,accountActs);Object.assign(forms,planForms,accountForms);Object.assign(live,planLive);
 render();
-accountStart();
+accountStart();planStart();
 // Ask for today's exchange rates. The saved ones stay in place if this fails.
 fetch("https://open.er-api.com/v6/latest/USD").then(r=>r.json()).then(j=>{if(j.result!=="success")return;for(const k in RATES.r)if(j.rates[k])RATES.r[k]=j.rates[k];RATES.when=new Date(j.time_last_update_unix*1000).toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});RATES.live=true}).catch(()=>{});
