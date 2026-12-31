@@ -7,11 +7,37 @@ test("every destination has places, a known airport and whole links", () => {
   assert.equal(ids.length, E.DESTINATIONS.length);
   for (const d of E.DESTINATIONS) for (const c of d.cities) {
     const p = places(d.id)[c]; assert.ok(p, d.id + " " + c); assert.ok(air(p.air), p.air);
-    assert.ok(p.see.length && p.stay.length, c);
-    for (const x of [...p.see, ...p.eat, ...p.stay]) { assert.ok(x.n && Math.abs(x.la) <= 90 && Math.abs(x.lo) <= 180, c); if (x.w) assert.match(x.w, /^https:\/\/[^\s"'<>]+$/); }
+    assert.ok(p.see.length && (p.stay.length || d.ship), d.id + " " + c);
+    for (const x of [...p.see, ...p.eat, ...p.stay]) { assert.ok(x.n && (Math.abs(x.la) <= 90 && Math.abs(x.lo) <= 180 || x.approx && x.la === undefined && x.lo === undefined), c); if (x.w) assert.match(x.w, /^https:\/\/[^\s"'<>]+$/); }
     for (const x of p.see) assert.ok(E.PLACE_KINDS[x.k], x.n + " " + x.k); for (const x of p.stay) assert.ok(E.STAY_RATE[x.k], x.n);
   }
   assert.equal(new Set(airports.map(a => a[0])).size, airports.length);
+});
+// The 193 members of the United Nations, its two observers, Kosovo and Taiwan, by the ids this site uses
+const COUNTRIES = `afghanistan albania algeria andorra angola antigua-and-barbuda argentina armenia australia austria azerbaijan the-bahamas bahrain bangladesh barbados belarus belgium belize benin bhutan bolivia bosnia-and-herzegovina botswana brazil brunei bulgaria burkina-faso burundi cambodia cameroon canada cape-verde central-african-republic chad chile china colombia comoros costa-rica croatia cuba cyprus czechia democratic-republic-of-the-congo denmark djibouti dominica dominican-republic ecuador egypt el-salvador equatorial-guinea eritrea estonia eswatini ethiopia fiji finland france gabon the-gambia georgia germany ghana greece grenada guatemala guinea guinea-bissau guyana haiti honduras hungary iceland india indonesia iran iraq ireland israel italy ivory-coast jamaica japan jordan kazakhstan kenya kiribati kosovo kuwait kyrgyzstan laos latvia lebanon lesotho liberia libya liechtenstein lithuania luxembourg madagascar malawi malaysia maldives mali malta marshall-islands mauritania mauritius mexico micronesia moldova monaco mongolia montenegro morocco mozambique myanmar namibia nauru nepal netherlands new-zealand nicaragua niger nigeria north-korea north-macedonia norway oman pakistan palau palestine panama papua-new-guinea paraguay peru philippines poland portugal qatar republic-of-the-congo romania russia rwanda st-kitts-and-nevis st-lucia st-vincent-and-the-grenadines samoa san-marino sao-tome-and-principe saudi-arabia senegal serbia seychelles sierra-leone singapore slovakia slovenia solomon-islands somalia south-africa south-korea south-sudan spain sri-lanka sudan suriname sweden switzerland syria taiwan tajikistan tanzania thailand timor-leste togo tonga trinidad-and-tobago tunisia turkey turkmenistan tuvalu uganda ukraine united-arab-emirates united-kingdom united-states uruguay uzbekistan vanuatu vatican-city venezuela vietnam yemen zambia zimbabwe`.split(" ");
+test("every country and continent is here, with what a page needs", () => {
+  const have = new Set(ids), missing = COUNTRIES.filter(c => !have.has(c));
+  assert.equal(COUNTRIES.length, 197); assert.deepEqual(missing, []);
+  assert.deepEqual([...new Set(E.DESTINATIONS.map(d => d.region))].sort(), ["Africa", "Antarctica", "Asia", "Caribbean", "Europe", "Middle East", "North America", "Oceania", "South America"]);
+  assert.equal(new Set(E.DESTINATIONS.map(d => d.id)).size, E.DESTINATIONS.length);
+  for (const d of E.DESTINATIONS) {
+    for (const k of ["name", "port", "capital", "money", "lang", "when", "line", "food", "manners"]) assert.ok(d[k], `${d.id} ${k}`);
+    assert.ok(E.RATES.r[d.cur] > 0, d.id + " " + d.cur); assert.ok(d.cost.length === 3 && d.cost[0] < d.cost[1] && d.cost[1] < d.cost[2], d.id);
+    assert.ok(d.acts.length >= 6 && d.stay.length === 3, d.id); assert.ok(!d.avoid || d.warn, d.id);
+    for (const c of d.apart || []) assert.ok(d.cities.includes(c), d.id + " " + c);
+  }
+});
+test("places reached by ship get days at sea, and are never suggested", () => {
+  const t = make({ to: "antarctica", nights: 12, usd: 20000 }), l = t.smart.itin;
+  assert.equal(l.length, 13); assert.deepEqual([1, 2, 10, 11].map(n => l[n].m.rest), Array(4).fill("At sea")); assert.ok(names(t).length >= 4);
+  const r = E.findTrips({ from: E.origin("New York"), to: "", budget: 1e6, month: 1, people: 2, nights: 10, style: "luxury" });
+  for (const x of [...r.fits, ...r.over]) assert.ok(!x.d.ship && !x.d.avoid, x.d.id);
+});
+test("towns that share a name stay on their own islands", () => {
+  const p = places("chile"), at = n => ({ n, la: p[n].la, lo: p[n].lo });
+  assert.equal(E.hop(E.byId("chile"), at("Santiago"), at("Hanga Roa"), { move: "public" }, 1).by, "flight");
+  const m = places("malaysia"), mt = n => ({ n, la: m[n].la, lo: m[n].lo });
+  assert.equal(E.hop(E.byId("malaysia"), mt("Kuala Lumpur"), mt("George Town"), { move: "public" }, 1).by, "train or bus");
 });
 test("the parts always add up, and the percentages and budget agree with them", () => {
   for (const id of ids) for (const style of styles) {

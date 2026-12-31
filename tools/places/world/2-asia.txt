@@ -1,0 +1,286 @@
+=afghanistan|Afghanistan|Asia|AFN|afghanistan|4 5 6 9 10|40/100/220|Kabul|Afghan afghani, cash only|Dari and Pashto|!4
+L The blue lakes of Band-e Amir and centuries of Silk Road history.
+F Kabuli pulao, mantu dumplings and fresh naan.
+M Rules on dress, music and women's travel are strict and can change.
+J Nowruz, the spring new year, falls around March 21.
+G See the Band-e Amir lakes;Visit the empty Buddha niches at Bamiyan
+*Kabul|34.525,69.17,10|Gardens of Babur~p~Terraced garden and an emperor's tomb~Bagh-e Babur;Babur Garden;باغ بابر|National Museum of Afghanistan~m~Treasures of the Silk Road~National Museum;موزیم ملی|Kabul Zoo~w~Riverside city zoo~باغ وحش|Bird Market~k~Old lanes of songbirds~Ka Faroshi
+=bangladesh|Bangladesh|Asia|BDT|bangladesh|11 12 1 2|25/65/190|Dhaka|Bangladeshi taka|Bengali|!P
+L River life, tea hills and the mangrove home of the Bengal tiger.
+F Hilsa fish curry, kacchi biryani and pitha rice cakes.
+M Eat with your right hand and dress modestly.
+J Pohela Boishakh, Bengali New Year, fills the streets on April 14.
+G Cruise the Sundarbans mangroves;Cycle through the tea gardens of Srimangal
+*Dhaka|23.75,90.40,11|Lalbagh Fort~s~Unfinished Mughal fort~Lalbagh Kella;লালবাগ|Ahsan Manzil~m~Pink palace on the river~Pink Palace;আহসান মঞ্জিল|Sadarghat~a~The river port at full speed~Sadarghat Launch Terminal;সদরঘাট|Liberation War Museum~m~How the country won independence~মুক্তিযুদ্ধ জাদুঘর|Star Mosque~t~Covered in blue mosaic stars~Tara Masjid;তারা মসজিদ|New Market~k~Clothes and crafts~নিউ মার্কেট
+*Cox's Bazar|21.435,91.985,12|Cox's Bazar Beach~b~One of the longest sandy beaches anywhere~Laboni Beach;Kolatoli Beach;Sugandha Beach|Himchari~v~Hills, a waterfall and sea views~Himchori|Inani Beach~b~Quieter, with coral stones~Inani
+=bhutan|Bhutan|Asia|BTN|bhutan|3 4 5 9 10 11|170/260/900|Thimphu|Bhutanese ngultrum, Indian rupee accepted|Dzongkha and English
+L Cliffside monasteries, pine valleys and a country that measures happiness.
+F Ema datshi, a fiery chilli and cheese stew, and red rice.
+M Walk clockwise around stupas, and dress modestly in dzongs.
+J Tshechu festivals fill the dzongs with masked dances in spring and autumn.
+G Hike up to Tiger's Nest;Raft the Mo Chhu in Punakha
+*Paro|27.43,89.415,9|Tiger's Nest~h~Cliffside monastery. Start early~Paro Taktsang;Taktsang;Tigers Nest|Rinpung Dzong~t~White fortress over the river~Paro Dzong|National Museum of Bhutan~m~Masks and scrolls in a watchtower~National Museum;Ta Dzong|Kyichu Lhakhang~t~One of the country's oldest temples~Kyichu
+*Thimphu|27.475,89.64,9|Buddha Dordenma~v~Giant golden Buddha over the valley~Buddha Point|Tashichho Dzong~t~Seat of government. Opens to visitors late in the day~Tashichhodzong|National Memorial Chorten~t~Locals circle it with prayer beads~Memorial Chorten|Centenary Farmers' Market~k~Best at the weekend~Centenary Farmers|Simply Bhutan~c~Archery, dress and food~Simply Bhutan Museum
+=brunei|Brunei|Asia|BND|brunei|1 2 3 6 7|50/120/320|Bandar Seri Begawan|Brunei dollar, Singapore dollar accepted|Malay and English
+L Golden domes, a village on stilts and untouched rainforest.
+F Ambuyat, nasi katok and satay.
+M Dress modestly. Selling alcohol is banned, and laws are strict.
+J The palace opens to visitors for a few days after Ramadan.
+G Walk the canopy in Ulu Temburong;Spot proboscis monkeys from a river boat
+*Bandar Seri Begawan|4.895,114.94,8|Omar Ali Saifuddien Mosque~t~Gold dome beside a lagoon~Omar Ali Saifuddin;Masjid Omar Ali Saifuddien|Kampong Ayer~a~A whole town on stilts. Take a water taxi~Kampung Ayer|Royal Regalia Museum~m~Crowns, gifts and a chariot~Royal Regalia|Jame' Asr Hassanil Bolkiah Mosque~t~Twenty-nine golden domes~Jame Asr;Masjid Jame|Gadong Night Market~e~Evening food stalls~Pasar Malam Gadong|Tasek Lama Park~h~Easy forest trails and a waterfall~Tasek Lama
+=cambodia|Cambodia|Asia|KHR|cambodia|11 12 1 2 3|28/70/230|Phnom Penh|Cambodian riel, US dollars accepted|Khmer|!B
+L Angkor's temples, river towns and warm island beaches.
+F Fish amok, lok lak and Kampot pepper crab.
+M Cover shoulders and knees at temples.
+J The Water Festival brings boat races to Phnom Penh in autumn.
+G Cycle around the temples of Angkor;Snorkel off Koh Rong
+*Siem Reap|13.38,103.86,13|Angkor Wat~s~The world's most famous temple, best at sunrise~អង្គរវត្ត|Bayon~s~Giant stone faces~Bayon Temple;Prasat Bayon|Ta Prohm~s~Tree roots wrapped around ruins~Ta Phrom|Angkor National Museum~m~Statues and stories of the Khmer empire|Pub Street~n~Noisy, bright and fun|Phare Circus~c~Acrobatics and storytelling most evenings~Phare, The Cambodian Circus;Phare|Old Market~k~Spices, scarves and snacks~Phsar Chas
+*Phnom Penh|11.56,104.92,8|Royal Palace~s~Golden roofs and the Silver Pagoda~Royal Palace of Cambodia|National Museum of Cambodia~m~Khmer sculpture in a red building~National Museum|Tuol Sleng Genocide Museum~m~A hard but important visit~S21;S-21|Central Market~k~Art Deco dome full of stalls~Phsar Thmey|Wat Phnom~t~The hilltop temple that named the city|Sisowath Quay~a~Riverfront walk at dusk~Riverside
+*Kampot|10.61,104.18,9|Kampot Night Market~k~Snacks and pepper by the river~Night Market|Old French Bridge~a~Sunset by the river~Old Bridge;Entanou|La Plantation~e~Pepper farm visits and tastings~La Plantation;Pepper Farm
+=china|China|Asia|CNY|china|4 5 9 10|40/105/300|Beijing|Chinese yuan|Mandarin and many others|!C
+L Great Wall sunrises, noodle alleys and cities that never slow down.
+F Peking duck, xiaolongbao, hotpot and hand-pulled noodles.
+M Set up a payment app before you go. Many places prefer it to cash.
+J Chinese New Year falls in January or February.
+G Hike a wild stretch of the Great Wall;See the Terracotta Army near Xi'an
+*Beijing|39.915,116.40,10|Forbidden City~s~Vast imperial palace. Book ahead~故宫博物院;The Palace Museum;Palace Museum|Temple of Heaven~t~Morning tai chi and a round blue temple~天坛公园;天坛|Summer Palace~p~Lakeside gardens and pavilions~颐和园|Lama Temple~t~Incense and a towering Buddha~雍和宫;Yonghe Temple|Jingshan Park~v~Classic view over the palace roofs~景山公园|798 Art District~m~Galleries in old factories~798艺术区;798|Nanluoguxiang~a~Busy old hutong lane~南锣鼓巷
+*Xi'an|34.26,108.945,9|Xi'an City Wall~s~Cycle all the way around~西安城墙;City Wall|Muslim Quarter~e~Street food after dark~回民街;Muslim Street|Great Mosque of Xi'an~t~A mosque in Chinese style~化觉巷清真大寺;Great Mosque|Giant Wild Goose Pagoda~t~Tang dynasty tower~大雁塔|Bell Tower~s~The city's centre, lit at night~钟楼;西安钟楼|Shaanxi History Museum~m~A thousand years of capital treasures~陕西历史博物馆
+*Shanghai|31.23,121.475,9|The Bund~a~Riverfront walk, best after dark~外滩;Bund|Yu Garden~p~Classical garden in the old town~豫园;Yuyuan|Shanghai Museum~m~Bronzes and ceramics~上海博物馆|Shanghai Tower~v~One of the tallest views anywhere~上海中心大厦|Tianzifang~a~Tiny shops in old lanes~田子坊|Jade Buddha Temple~t~White jade statues~玉佛寺;玉佛禅寺|Nanjing Road~S~Neon shopping street~南京路;南京东路
+=timor-leste|Timor-Leste|Asia|USD|timor-leste|5 6 7 8 9 10 11|45/110/230|Dili|US dollar|Tetum and Portuguese
+L Bright reefs, misty mountains and one of the world's youngest nations.
+F Ikan pepes, batar da'an and home-grown coffee.
+M Ask before you enter a sacred house or take photos.
+J Independence is restored and celebrated on May 20.
+G Dive or snorkel off Atauro Island;Climb Mount Ramelau for sunrise
+*Dili|-8.555,125.575,10|Cristo Rei of Dili~v~Steps to a giant statue and two beaches~Cristo Rei|Timorese Resistance Museum~m~The fight for independence~Resistance Archive;Resistência Timorense|Chega! Exhibition~m~Stories from a former prison~Chega;Balide|Tais Market~k~Handwoven cloth~Tais|Areia Branca Beach~b~Sunset cafés by the sea~Areia Branca
+=kazakhstan|Kazakhstan|Asia|KZT|kazakhstan|5 6 7 8 9|35/90/230|Astana|Kazakhstani tenge|Kazakh and Russian
+L Snowy peaks above apple-tree cities, red canyons and endless steppe.
+F Beshbarmak, plov and fermented mare's milk if you're brave.
+M Never step on bread or throw it away.
+J Nauryz brings yurts and music to the streets in late March.
+G Hike in Charyn Canyon;Camp beside the Kolsai Lakes
+*Almaty|43.24,76.93,11|Ascension Cathedral~t~A bright wooden cathedral~Zenkov Cathedral;Вознесенский собор;Вознесенский кафедральный собор|Kok-Tobe~v~Cable car to a hilltop park~Кок-Тобе;Kok Tobe|Green Bazaar~k~Dried fruit, cheese and spices~Зелёный базар;Зеленый базар;Көк базар|Medeu~f~High mountain ice rink~Медеу;Medeo|Central State Museum~m~Golden warrior and nomad life~Центральный государственный музей|Panfilov Park~p~Trees and war memorial~Парк имени 28 гвардейцев-панфиловцев;Panfilov
+*Astana|51.14,71.42,10|Baiterek Tower~v~The golden egg above the city~Байтерек;Bayterek|National Museum of Kazakhstan~m~Gold and nomad history~Национальный музей|Khan Shatyr~S~A giant tent full of shops~Хан Шатыр|Hazrat Sultan Mosque~t~White marble and wide domes~Хазрет Султан;Hazret Sultan|Nur Alem~m~A glass sphere about energy~Нур Алем;Expo
+=kyrgyzstan|Kyrgyzstan|Asia|KGS|kyrgyzstan|6 7 8 9|28/65/170|Bishkek|Kyrgyzstani som|Kyrgyz and Russian
+L Horse treks, felt yurts and high lakes ringed by snow.
+F Laghman noodles, manti dumplings and round loaves of bread.
+M Accept bread and tea when a family offers them.
+J The World Nomad Games celebrate riding and wrestling in some years.
+G Ride to Song-Köl and sleep in a yurt;Trek to Ala-Kul Lake
+*Bishkek|42.875,74.60,9|Ala-Too Square~a~Flags, fountains and the main museum~Ала-Тоо;Ala-Too|Osh Bazaar~k~Spices, bread and hats~Ошский рынок;Ошский базар|State History Museum~m~From nomads to now~Исторический музей;Государственный исторический музей|Oak Park~p~Shady sculpture park~Дубовый парк;Panfilov Park
+*Karakol|42.49,78.39,9|Dungan Mosque~t~Wooden mosque built without nails~Дунганская мечеть|Holy Trinity Cathedral~t~Timber Russian church~Свято-Троицкий собор;Holy Trinity|Karakol Animal Market~k~Sunday livestock market, best early~Скотный рынок;Animal Market|Przhevalsky Museum~m~The explorer and the lake~Музей Пржевальского;Przhevalsky
+=laos|Laos|Asia|LAK|laos|11 12 1 2|28/65/220|Vientiane|Lao kip|Lao
+L Mekong sunsets, saffron-robed mornings and a slower kind of travel.
+F Laap, sticky rice, papaya salad and khao soi.
+M Watch the alms round quietly and from a distance.
+J Boun Pi Mai, Lao New Year, is a water fight in mid-April.
+G Kayak the river at Vang Vieng;Take the slow boat down the Mekong
+*Luang Prabang|19.89,102.135,9|Wat Xieng Thong~t~Low sweeping roofs and glass mosaics~Vat Xieng Thong|Mount Phousi~v~Climb at sunset~Phousi;Phou Si;Phu Si|Royal Palace Museum~m~The last kings' home~Royal Palace;Haw Kham|Luang Prabang Night Market~k~Textiles and paper lamps~Night Market|Utopia~n~Riverside garden bar~Utopia|TAEC~m~Clothing and crafts of many peoples~Traditional Arts and Ethnology Centre
+*Vientiane|17.965,102.61,8|Pha That Luang~t~Golden national symbol~That Luang|Patuxai~v~A Lao take on the triumphal arch~Patuxay;Victory Gate|COPE Visitor Centre~m~The legacy of unexploded bombs~COPE|Wat Si Saket~t~Thousands of small Buddhas~Sisaket;Vat Sisaket|Vientiane Night Market~k~Riverside stalls at sunset~Night Market
+*Vang Vieng|18.925,102.445,10|Tham Phu Kham~o~Blue lagoon below a cave~Blue Lagoon|Nam Xay Viewpoint~h~Steep climb to a famous view~Nam Xay;Namxay|Tham Chang Cave~s~Cave with river views~Tham Jang;Chang Cave|Pha Ngern~h~Short, steep hike~Pha Ngeun;Pha Ngern View Point
+=malaysia|Malaysia|Asia|MYR|malaysia|1 2 3 5 6 7 8|32/80/230|Kuala Lumpur|Malaysian ringgit|Malay, English, Chinese and Tamil|!B
+L Food courts, tea hills, orangutans and skyscrapers in one easy trip.
+F Nasi lemak, char kway teow, laksa and roti canai.
+M Use your right hand, and take shoes off at homes and temples.
+J Thaipusam draws huge crowds to Batu Caves in January or February.
+G Climb Mount Kinabalu;See orangutans at Sepilok
+*Kuala Lumpur|3.15,101.70,9|Petronas Twin Towers~v~Book the skybridge ahead~Petronas|Batu Caves~t~Rainbow steps to a cave temple|Jalan Alor~e~Street food after dark~Jalan Alor Food Street|Islamic Arts Museum~m~Beautiful craft from many lands~Islamic Arts Museum Malaysia|Central Market~k~Crafts and snacks~Pasar Seni|KL Forest Eco Park~h~Canopy walk in the city~KL Forest;Bukit Nanas|Petaling Street~k~The heart of Chinatown~Chinatown
+*George Town|5.415,100.325,8|Kek Lok Si~t~Hillside temple with a pagoda~Kek Lok Si Temple|Penang Hill~v~Ride the funicular up~Bukit Bendera|Clan Jetties~a~Wooden houses over the water~Chew Jetty|Cheong Fatt Tze Mansion~s~The famous blue house~Blue Mansion|Gurney Drive~e~Hawker stalls in the evening~Gurney Drive Hawker Centre|Pinang Peranakan Mansion~m~Lavish family home
+*^Kota Kinabalu|5.98,116.075,11|Tunku Abdul Rahman Park~o~Island hopping and snorkelling~Tunku Abdul Rahman Marine Park;Jesselton Point|Kota Kinabalu City Mosque~t~White mosque over water~City Mosque;Masjid Bandaraya|Sabah State Museum~m~Peoples of Borneo~Sabah Museum|Filipino Market~k~Pearls, crafts and grilled fish~Handicraft Market|Signal Hill~v~Views over the bay~Signal Hill Observatory
+=mongolia|Mongolia|Asia|MNT|mongolia|6 7 8 9|40/110/320|Ulaanbaatar|Mongolian tögrög|Mongolian
+L Wide-open steppe, eagle hunters and nights in a felt ger.
+F Buuz dumplings, khuushuur and salty milk tea.
+M Step over a ger's threshold, never on it.
+J Naadam brings wrestling, archery and horse racing in July.
+G Stay with a herding family;Climb the singing dunes in the Gobi
+*Ulaanbaatar|47.915,106.92,10|Gandan Monastery~t~Chanting monks and a tall gold statue~Gandantegchinlen;Гандан|National Museum of Mongolia~m~From the Stone Age to today~National Museum;Монголын Үндэсний Музей|Sükhbaatar Square~a~The heart of the city~Sukhbaatar Square;Сүхбаатарын талбай|Zaisan Memorial~v~Hilltop mosaic and city views~Zaisan;Зайсан|Bogd Khan Palace Museum~m~The last khan's winter home~Bogd Khaan;Богд хаан|Choijin Lama Temple~t~Masks and dark carved halls~Choijin
+=myanmar|Myanmar|Asia|MMK|myanmar|11 12 1 2|35/90/230|Naypyidaw|Burmese kyat, bring clean US dollars|Burmese|!4
+L Thousands of temples at Bagan and golden Shwedagon at dusk.
+F Mohinga noodle soup, tea leaf salad and Shan noodles.
+M Take off shoes and socks at every pagoda.
+J Thingyan, the water festival, falls in mid-April.
+G See the temples of Bagan;Glide across Inle Lake by boat
+*Yangon|16.80,96.155,9|Shwedagon Pagoda~t~Golden, glowing and best at dusk~Shwedagon|Bogyoke Aung San Market~k~Fabrics and jade~Bogyoke;Scott Market|Sule Pagoda~t~Golden landmark in the centre~Sule|Kandawgyi Park~p~Lake with a golden barge~Kandawgyi|National Museum~m~The Lion Throne~National Museum of Myanmar
+=north-korea|North Korea|Asia|KPW|north-korea|5 6 9 10|140/220/350|Pyongyang|Visitors must use euros, dollars or yuan|Korean|!4K
+L One of the most closed countries on Earth, seen only on guided tours when it's open.
+F Pyongyang cold noodles, kimchi and grilled clams.
+M You're with a guide at all times. Follow every instruction.
+J Large state holidays fall on April 15 and September 9.
+G Ride the deep Pyongyang metro with a guide;See Mount Paektu on a tour
+*Pyongyang|39.025,125.755,10|Juche Tower~v~Tall stone tower by the river~주체사상탑|Kim Il Sung Square~s~The city's great parade ground~김일성광장|Arch of Triumph~s~Larger than the one in Paris~개선문|Grand People's Study House~s~Giant national library~인민대학습당
+=pakistan|Pakistan|Asia|PKR|pakistan|4 5 6 9 10|25/65/190|Islamabad|Pakistani rupee|Urdu, English and others|!3
+L K2, Mughal mosques, truck art and hospitality that can overwhelm you.
+F Nihari, seekh kebab, biryani and endless chai.
+M Dress modestly, and use your right hand to eat.
+J Basant kites, Eid and Sufi nights light up Lahore.
+G Drive the Karakoram Highway to Hunza;Trek towards K2 Base Camp
+*Lahore|31.57,74.33,9|Badshahi Mosque~t~Vast red sandstone mosque~Badshahi|Lahore Fort~s~Mughal palaces and mirrors~Shahi Qila|Lahore Museum~m~The fasting Buddha and more|Shalimar Gardens~p~Mughal water garden~Shalimar Bagh|Fort Road Food Street~e~Dinner with a mosque view~Food Street|Wazir Khan Mosque~t~Covered in tiles~Wazir Khan
+*Islamabad|33.70,73.06,11|Faisal Mosque~t~A giant tent-like mosque below the hills~Faisal Masjid|Daman-e-Koh~v~Hill viewpoint over the city~Daman e Koh|Lok Virsa Museum~m~Folk crafts and music~Lok Virsa|Pakistan Monument~s~Petal-shaped monument at sunset|Margalla Hills Trail 3~h~Popular forest climb~Trail 3
+=philippines|Philippines|Asia|PHP|philippines|12 1 2 3 4 5|35/85/260|Manila|Philippine peso|Filipino, English and many others|!P
+L Seven thousand islands of white sand, limestone and karaoke.
+F Adobo, sinigang, lechon and halo-halo.
+M Say "po" to elders to show respect.
+J Sinulog fills Cebu with drums and dance in January.
+G Island hop around El Nido;Walk the Banaue rice terraces
+*Manila|14.585,120.98,8|Intramuros~a~Walled Spanish old town|Fort Santiago~s~Riverside fort and gardens|National Museum of Fine Arts~m~Free and full of great art~National Museum|San Agustin Church~t~The oldest stone church in the country|Binondo~e~Eat through an old Chinatown~Chinatown|Rizal Park~p~Wide city park~Luneta
+*^Cebu City|10.31,123.895,10|Magellan's Cross~s~Small chapel in the centre~Magellans Cross|Basilica del Santo Niño~t~The oldest church in the islands~Santo Niño;Santo Nino|Fort San Pedro~s~Small Spanish fort|Temple of Leah~v~Hilltop building with views|Carbon Market~k~The city's oldest market~Carbon
+*^El Nido|11.185,119.41,12|Bacuit Bay~o~Lagoons and islands by boat~El Nido Boat Tours;Big Lagoon|Nacpan Beach~b~Long golden beach~Nacpan|Las Cabanas Beach~b~Sunsets and a zip line~Las Cabañas;Marimegmeg|Taraw Cliff~h~Canopy walk above town~Taraw
+=singapore|Singapore|Asia|SGD|singapore|2 3 4 7 8|80/210/600|Singapore|Singapore dollar|English, Malay, Mandarin and Tamil|1
+L A garden city with some of the best cheap meals on Earth.
+F Chicken rice, chilli crab, laksa and kaya toast.
+M Don't jaywalk, litter or bring in chewing gum. Fines are real.
+J The Grand Prix lights up the streets in autumn.
+G Walk the Southern Ridges;Cycle around Pulau Ubin
+*Singapore|1.29,103.845,9|Gardens by the Bay~p~Supertrees and cool domes, with an evening light show|Marina Bay Sands SkyPark~v~High view of the bay~Marina Bay Sands;SkyPark|Maxwell Food Centre~e~Famous hawker stalls~Maxwell|Singapore Botanic Gardens~p~Orchids and lawns, free to enter~Botanic Gardens|National Gallery Singapore~m~Southeast Asian art~National Gallery|Buddha Tooth Relic Temple~t~Red temple in Chinatown|Little India~a~Flowers, spices and colour~Tekka Centre|Sentosa~f~Beaches and theme parks~Universal Studios Singapore;Sentosa Island
+=sri-lanka|Sri Lanka|Asia|LKR|sri-lanka|12 1 2 3 4 7 8|28/75/280|Sri Jayawardenepura Kotte and Colombo|Sri Lankan rupee|Sinhala, Tamil and English
+L Tea hills by train, leopards, surf and ancient rock fortresses.
+F Rice and curry, hoppers and kottu roti.
+M Never turn your back to a Buddha statue for a photo.
+J The Esala Perahera brings drummers and elephants to Kandy in July or August.
+G Climb Sigiriya rock;Ride the hill train to Ella
+*Colombo|6.92,79.86,9|Gangaramaya Temple~t~A temple full of curious treasures~Gangaramaya|Galle Face Green~a~Kites and street snacks at sunset~Galle Face|Colombo National Museum~m~Royal throne and old masks~National Museum|Pettah Market~k~Loud, packed and fun~Pettah|Jami Ul-Alfar Mosque~t~The red-striped mosque~Red Mosque;Jami Ul Alfar
+*Kandy|7.29,80.635,9|Temple of the Tooth~t~The island's holiest temple~Sri Dalada Maligawa;Temple of the Sacred Tooth Relic;Temple Of Tooth|Kandy Lake~a~Easy walk around the water|Royal Botanical Gardens~p~Orchids and giant bamboo~Peradeniya|Bahirawakanda Temple~v~Big white Buddha above town~Bahirawakanda|Udawatta Kele~h~Forest reserve behind the temple~Udawattakele
+*Galle|6.03,80.225,9|Galle Fort~a~Walk the walls at sunset~Galle Dutch Fort|Jungle Beach~b~Small sheltered cove|Galle Lighthouse~s~White lighthouse on the ramparts~Lighthouse|Unawatuna Beach~b~Swimming and beach cafés~Unawatuna|Japanese Peace Pagoda~v~White dome above the sea~Peace Pagoda
+=tajikistan|Tajikistan|Asia|TJS|tajikistan|6 7 8 9|32/75/180|Dushanbe|Tajikistani somoni|Tajik and Russian
+L The Pamir Highway, turquoise lakes and mountain villages.
+F Qurutob, plov and fresh flatbread.
+M Take off shoes at the door and accept tea.
+J Navruz welcomes spring around March 21.
+G Drive the Pamir Highway;Trek among the Fann Mountains
+*Dushanbe|38.565,68.78,9|National Museum of Tajikistan~m~A huge reclining Buddha is nearby at the Antiquities museum~National Museum;Национальный музей|Rudaki Park~p~Roses and a poet's statue~Парк Рудаки;Rudaki|Hisor Fortress~s~Old gate and mosques outside town~Hissar;Гиссарская крепость|Mehrgon Market~k~Dried fruit and bread~Мехргон;Mehrgon|Navruz Palace~s~Carved wood and mirrored halls~Кохи Навруз;Kokhi Navruz
+=turkmenistan|Turkmenistan|Asia|TMT|turkmenistan|4 5 9 10|90/170/280|Ashgabat|Turkmenistani manat, bring US dollars|Turkmen and Russian
+L A burning gas crater, white marble streets and Silk Road ruins.
+F Plov, shashlik and sweet melons.
+M Most visitors need a guide. Don't photograph official buildings.
+J Melon Day is celebrated in August.
+G Camp beside the Darvaza gas crater;Visit the ruins of Merv
+*Ashgabat|37.93,58.37,12|Turkmenistan Independence Monument~s~Tall tower in a park of statues~Independence Monument;Монумент Независимости|National Museum of Turkmenistan~m~Ivory drinking horns and carpets~National Museum;Национальный музей|Carpet Museum~m~Giant hand-knotted rugs~Музей ковра|Neutrality Monument~v~A three-legged tower~Арка Нейтралитета;Arch of Neutrality|Russian Bazaar~k~Caviar, fruit and spices~Гулистан;Gulistan
+=uzbekistan|Uzbekistan|Asia|UZS|uzbekistan|4 5 9 10|28/70/190|Tashkent|Uzbekistani som|Uzbek, Russian and Tajik
+L The blue-tiled heart of the Silk Road.
+F Plov, samsa and shashlik with green tea.
+M Greet with a hand on your heart.
+J Navruz in March and the Silk and Spices festival in Bukhara.
+G Walk Bukhara's old town at dusk;Sleep in a yurt in the Kyzylkum Desert
+*Samarkand|39.655,66.97,8|Registan~s~Three tiled madrasas around a square~Регистан;Registon|Shah-i-Zinda~t~A lane of blue tombs~Шахи Зинда;Shohi Zinda|Gur-e-Amir~s~Tamerlane's tomb~Гур Эмир;Gur Emir;Amir Temur|Bibi-Khanym Mosque~t~Once among the largest mosques~Биби Ханым;Bibi Khanym|Siab Bazaar~k~Bread, halva and fruit~Сиабский базар;Siyob
+*Bukhara|39.775,64.42,7|Ark of Bukhara~s~Fortress of the emirs~Арк;Ark Fortress|Kalyan Minaret~t~Tall brick tower and mosque~Калян;Po-i-Kalyan;Kalon|Lyab-i Hauz~a~Tea under mulberry trees~Ляби Хауз;Lyabi House;Lyab-i Hauz|Chor Minor~s~Four little blue towers~Чор Минор
+*Tashkent|41.315,69.265,10|Chorsu Bazaar~k~Spices under a blue dome~Чорсу|Hazrati Imam Complex~t~Holds a very old Quran~Хазрати Имам;Khast Imam;Hazrat Imam|State Museum of History~m~From Buddhas to Bolsheviks~Музей истории|Tashkent TV Tower~v~City views~Телебашня
+=taiwan|Taiwan|Asia|TWD|taiwan|10 11 12 3 4|45/105/290|Taipei|New Taiwan dollar|Mandarin, Taiwanese and Hakka
+L Night markets, marble gorges and hot springs, all linked by easy trains.
+F Beef noodle soup, soup dumplings, bubble tea and stinky tofu.
+M Don't eat or drink on the metro.
+J The Lantern Festival lights the sky early in the year.
+G Cycle around Sun Moon Lake;Soak in the Beitou hot springs
+*Taipei|25.045,121.53,9|Taipei 101~v~Fast lift to a famous view~台北101|Chiang Kai-shek Memorial Hall~s~Wide square and changing of the guard~中正紀念堂|Longshan Temple~t~Incense and carved dragons~龍山寺;艋舺龍山寺|National Palace Museum~m~Imperial Chinese treasures~國立故宮博物院|Elephant Mountain~h~Short climb to a skyline view~象山;Xiangshan|Raohe Night Market~k~One long street of snacks~饒河街觀光夜市;Raohe|Ximending~S~Neon, shops and street style~西門町
+*Tainan|22.995,120.20,8|Anping Old Fort~s~Dutch fort by the harbour~安平古堡;Anping Fort|Chihkan Tower~s~Old fort and pavilions~赤崁樓;Chikan|Confucius Temple~t~Red walls and calm courtyards~臺南孔子廟;台南孔廟|Shennong Street~a~Old houses and small bars~神農街|Garden Night Market~k~Open on set nights only~花園夜市
+=hong-kong|Hong Kong|Asia|HKD|hong-kong|10 11 12 1 3|65/185/550|Hong Kong|Hong Kong dollar|Cantonese and English|1
+L Skyscrapers, ferries, dim sum and wild hills right behind the city.
+F Dim sum, roast goose, wonton noodles and egg tarts.
+M Stand on the right on escalators and queue for everything.
+J The Cheung Chau Bun Festival is held in April or May.
+G Hike the Dragon's Back;Take a junk boat to Sai Kung's beaches
+*Hong Kong|22.295,114.17,8|Victoria Peak~v~The view. Go before sunset~The Peak;太平山頂;Peak Tower|Star Ferry~o~A short classic harbour crossing~天星小輪|Temple Street Night Market~k~Snacks and stalls after dark~廟街夜市;Temple Street|Man Mo Temple~t~Hanging coils of incense~文武廟|M+~m~Big museum of visual culture~M+博物館;M Plus|Tian Tan Buddha~v~Giant bronze Buddha by cable car. A full day trip~天壇大佛|Mong Kok~S~Sneakers, flowers and crowds~旺角;Ladies Market;Ladies' Market
+=macau|Macau|Asia|MOP|macao|10 11 12 3|70/190/550|Macau|Macanese pataca, Hong Kong dollar accepted|Cantonese and Portuguese|1!3
+L Portuguese squares, egg tarts and glittering casino towers.
+F Egg tarts, African chicken and pork chop buns.
+M Drones and photos aren't allowed inside casinos.
+J The Macau Grand Prix races through the streets in November.
+G Walk the coast at Hac Sa;Bungee from Macau Tower
+*Macau|22.185,113.55,8|Ruins of St. Paul's~s~The famous church front~大三巴牌坊;Ruins of Saint Paul's;Ruínas de São Paulo|Senado Square~a~Wave-patterned paving~議事亭前地;Largo do Senado|A-Ma Temple~t~Older than the city~媽閣廟|Monte Fort~v~Cannons and city views~大炮台;Fortaleza do Monte|Macau Tower~f~Views, skywalks and a huge bungee~澳門旅遊塔|Taipa Village~a~Food streets and old houses~官也街;Rua do Cunha;Taipa
+=bahrain|Bahrain|Middle East|BHD|bahrain|11 12 1 2 3|65/160/400|Manama|Bahraini dinar|Arabic and English|1!3G
+L Pearl-diving history, ancient forts and an easygoing island pace.
+F Machboos, halwa and strong coffee with cardamom.
+M Dress modestly in souks and mosques.
+J The Formula 1 Grand Prix is usually in spring.
+G Dive for pearls;See the Tree of Life in the desert
+*Manama|26.225,50.58,11|Bahrain National Museum~m~Burial mounds and island life~National Museum|Al Fateh Grand Mosque~t~Free guided visits~Al-Fateh Grand Mosque;Ahmed Al Fateh|Bahrain Fort~s~Layers of ancient cities by the sea~Qal'at al-Bahrain;Bahrain Fort Museum|Manama Souq~k~Spices, gold and tea~Bab Al Bahrain;Manama Souk|Block 338~n~Restaurants, bars and galleries~Adliya
+=iran|Iran|Middle East|IRR|iran|3 4 5 9 10 11|30/80/190|Tehran|Iranian rial, foreign cards don't work|Persian|!4
+L Tiled mosques, desert cities and poetry read at a poet's tomb.
+F Chelo kebab, ghormeh sabzi and saffron ice cream.
+M Dress rules are enforced by law. Learn them first.
+J Nowruz, the Persian new year, begins around March 20.
+G Explore the ruins of Persepolis;Walk Isfahan's bridges at dusk
+*Isfahan|32.655,51.675,8|Naqsh-e Jahan Square~s~One of the largest squares in the world~Naghsh-e Jahan;میدان نقش جهان|Shah Mosque~t~Blue tiles and echoes~Imam Mosque;مسجد امام;مسجد شاه|Si-o-se-pol~a~Bridge of thirty-three arches, lovely at dusk~سی‌وسه‌پل;Si-o-se Pol|Chehel Sotoun~s~Garden palace with murals~چهلستون|Vank Cathedral~t~Painted Armenian church~کلیسای وانک
+*Tehran|35.71,51.41,11|Golestan Palace~s~Mirrors and royal rooms~کاخ گلستان|Grand Bazaar~k~Miles of covered lanes~بازار بزرگ تهران;Tehran Grand Bazaar|Milad Tower~v~City and mountain views~برج میلاد|National Museum of Iran~m~Thousands of years of history~موزه ملی ایران
+=iraq|Iraq|Middle East|IQD|iraq|3 4 10 11|50/125/280|Baghdad|Iraqi dinar, cash only|Arabic and Kurdish|!4
+L Babylon, the southern marshes and the mountains of Kurdistan.
+F Masgouf river fish, dolma and cardamom tea.
+M Dress modestly, and always ask before taking photos of people.
+J Nowruz bonfires climb the hills of Akre in March.
+G Boat through the Mesopotamian Marshes;Hike in the Kurdish mountains
+*Erbil|36.19,44.01,9|Erbil Citadel~s~One of the oldest lived-in places on Earth~Citadel;قلعة أربيل;Hawler Castle|Qaysari Bazaar~k~Honey, cheese and cloth~Qaisari;Qaysariyah|Sami Abdulrahman Park~p~Lakes and rose gardens~Sami Abdul Rahman|Jalil Khayat Mosque~t~Painted domes~Jalil Khayat|Kurdish Textile Museum~m~Rugs inside the citadel~Textile Museum
+=israel|Israel|Middle East|ILS|israel|3 4 5 10 11|85/210/480|Jerusalem (status disputed)|Israeli new shekel|Hebrew and Arabic|!3I
+L Holy cities, Bauhaus beachfronts and the lowest shore on Earth.
+F Hummus, sabich, shakshuka and grilled fish.
+M Most things close from Friday afternoon to Saturday evening.
+J Tel Aviv Pride draws crowds in June.
+G Float in the Dead Sea;Hike up to Masada at sunrise
+*Jerusalem|31.778,35.225,7|Western Wall~t~Sacred to Jews. Dress modestly~הכותל המערבי;Kotel|Church of the Holy Sepulchre~t~Among Christianity's holiest sites~Holy Sepulchre|Mahane Yehuda Market~k~Food by day, bars by night~שוק מחנה יהודה;Machane Yehuda|Yad Vashem~m~The Holocaust memorial. Free, book ahead~יד ושם|Israel Museum~m~Home of the Dead Sea Scrolls~מוזיאון ישראל|Tower of David~s~Citadel by the Jaffa Gate~מגדל דוד;Tower Of David Museum
+*Tel Aviv|32.07,34.77,8|Old Jaffa~a~Ancient port and artists' lanes~יפו העתיקה;Jaffa;Jaffa Port|Carmel Market~k~Snacks, fruit and noise~שוק הכרמל|Tel Aviv Museum of Art~m~Modern building, modern art~מוזיאון תל אביב לאמנות|Gordon Beach~b~Volleyball and sunsets~חוף גורדון|Rothschild Boulevard~a~Bauhaus buildings and cafés~שדרות רוטשילד
+=jordan|Jordan|Middle East|JOD|jordan|3 4 5 9 10 11|45/120/330|Amman|Jordanian dinar|Arabic and English|!3
+L Rose-red Petra, Mars-like Wadi Rum and the salty Dead Sea.
+F Mansaf, maqluba, falafel and mint lemonade.
+M Accept a cup of tea. It's part of the visit.
+J The Jerash Festival fills Roman ruins with music in summer.
+G Sleep under the stars in Wadi Rum;Dive the reefs at Aqaba
+*Amman|31.955,35.925,8|Amman Citadel~s~Ruins and views over seven hills~Citadel;جبل القلعة|Roman Theatre~s~Climb to the top row~Roman Theater;المدرج الروماني|Rainbow Street~a~Cafés and craft shops~شارع الرينبو|Jordan Museum~m~Very old statues with staring eyes~The Jordan Museum;متحف الأردن|King Abdullah I Mosque~t~Large blue dome~Blue Mosque;مسجد الملك عبدالله
+*Petra|30.32,35.47,8|The Treasury~s~Petra's great rock front. Go early in the morning~Al-Khazneh;Treasury;الخزنة|The Monastery~h~Hundreds of steps to a giant temple~Ad Deir;Al-Deir;Monastery|Siq~a~The narrow gorge into the city~The Siq|Little Petra~s~A smaller, quieter canyon~Siq al-Barid|Petra Museum~m~A good first stop
+*Aqaba|29.53,35.00,11|Aqaba Fort~s~Old fort by the sea~Aqaba Castle;قلعة العقبة|South Beach~o~Snorkel right from the shore~Aqaba Marine Park;South Beach|Ayla~b~Lagoon with beach clubs~Ayla Oasis
+=kuwait|Kuwait|Middle East|KWD|kuwait|11 12 1 2 3|65/160/380|Kuwait City|Kuwaiti dinar|Arabic and English|!3G
+L Skyline towers, old souks and long evenings by the Gulf.
+F Machboos, mutabbaq samak and tea in the souk.
+M Alcohol is banned, and dress is modest.
+J National and Liberation Days fall on February 25 and 26.
+G Take a boat to Failaka Island;Walk the Gulf seafront at sunset
+*Kuwait City|29.36,47.985,10|Kuwait Towers~v~The blue-sequinned icon~أبراج الكويت|Souq Al-Mubarakiya~k~The old market, lively in the evening~Souk Al-Mubarakiya;المباركية;Mubarakiya|Grand Mosque~t~Free guided visits~المسجد الكبير;Grand Mosque of Kuwait|Tareq Rajab Museum~m~Jewellery, manuscripts and costume~Tareq Rajab|Al Shaheed Park~p~Gardens and small museums~حديقة الشهيد;Shaheed Park
+=lebanon|Lebanon|Middle East|LBP|lebanon|4 5 6 9 10|55/140/330|Beirut|Lebanese pound, US dollars used widely|Arabic, French and English|!4
+L Cedars, Roman temples and a food scene people dream about.
+F Mezze, manakish, fattoush and arak.
+M Dress is relaxed in Beirut and modest elsewhere.
+J The Baalbek and Byblos festivals run in summer when conditions allow.
+G Hike the Qadisha Valley;Explore Jeita Grotto by boat
+*Beirut|33.892,35.505,8|National Museum of Beirut~m~Phoenician treasures~المتحف الوطني;National Museum|Pigeon Rocks~v~Sea arches at sunset~Raouche;الروشة|Mohammad Al-Amin Mosque~t~Blue domes in the centre~Mohammad Al Amin;جامع محمد الأمين|Sursock Museum~m~Modern art in a white villa~Sursock|Corniche Beirut~a~Seaside walk with everyone~Corniche|Mar Mikhael~n~Bars and small restaurants~Gemmayzeh
+=oman|Oman|Middle East|OMR|oman|10 11 12 1 2 3|55/150/480|Muscat|Omani rial|Arabic and English|!3
+L Wadis, forts, dunes and turtles, with some of the kindest hosts in Arabia.
+F Shuwa lamb, mashuai and dates with kahwa coffee.
+M Cover shoulders and knees, and drive politely.
+J The khareef turns Salalah green from June to September.
+G Swim in Wadi Shab;Camp in the Wahiba Sands
+*Muscat|23.605,58.52,17|Sultan Qaboos Grand Mosque~t~Vast carpet and chandelier. Mornings only~جامع السلطان قابوس الأكبر|Mutrah Souq~k~Frankincense and silver~Muttrah Souq;سوق مطرح|Royal Opera House Muscat~c~Tours by day, concerts by night~دار الأوبرا السلطانية|National Museum of Oman~m~Boats, forts and silver~المتحف الوطني;National Museum|Al Jalali Fort~s~Clifftop fort by the palace~Jalali;قلعة الجلالي|Qurum Beach~b~Long sandy city beach~Qurm;شاطئ القرم
+*Nizwa|22.93,57.53,10|Nizwa Fort~s~Huge round tower~قلعة نزوى|Nizwa Souq~k~Pottery and silver. Goat market on Friday~سوق نزوى;Nizwa Souk|Falaj Daris~p~Ancient water channel~فلج دارس
+=palestine|Palestine|Middle East|ILS|palestine|3 4 5 10 11|50/120/260|Ramallah (administrative centre)|Israeli new shekel|Arabic|!4P
+L Bethlehem's old streets, terraced olive hills and deep roots.
+F Musakhan, knafeh from Nablus and maqluba.
+M Dress modestly at holy sites and accept coffee when offered.
+J Christmas in Bethlehem is celebrated on three different dates.
+G Walk part of the Palestinian Heritage Trail;Help with the autumn olive harvest
+*Bethlehem|31.705,35.205,6|Church of the Nativity~t~One of the oldest churches still in use~كنيسة المهد;Nativity|Manger Square~a~The centre of town~ساحة المهد|Milk Grotto~t~Small white chapel~مغارة الحليب|Walled Off Hotel~m~Museum and street art by the wall~Walled-Off
+=qatar|Qatar|Middle East|QAR|qatar|11 12 1 2 3|65/180/600|Doha|Qatari riyal|Arabic and English|!3G
+L Bold museums, desert dunes and an old souk that comes alive at night.
+F Machboos, shawarma and karak tea.
+M Dress modestly, and don't show affection in public.
+J National Day is December 18.
+G Drive the dunes to the Inland Sea;Kayak the Al Thakira mangroves
+*Doha|25.30,51.52,10|Museum of Islamic Art~m~Superb building and collection~متحف الفن الإسلامي|Souq Waqif~k~Best in the evening~سوق واقف|National Museum of Qatar~m~Shaped like a desert rose~متحف قطر الوطني|Katara Cultural Village~c~Galleries, food and a beach~Katara;كتارا|The Corniche~a~Bayside walk with skyline views~Doha Corniche;الكورنيش|The Pearl~S~Marinas and shops~The Pearl-Qatar;اللؤلؤة
+=saudi-arabia|Saudi Arabia|Middle East|SAR|saudi-arabia|11 12 1 2 3|60/165/550|Riyadh|Saudi riyal|Arabic|!3G
+L Rock-cut tombs, coral towns and a desert opening up to the world.
+F Kabsa, mutabbaq and dates with coffee.
+M Alcohol is mostly banned, and dress is modest. Only Muslims may enter Mecca.
+J Riyadh Season runs through the winter.
+G See the tombs of Hegra at AlUla;Dive the Red Sea
+*Jeddah|21.52,39.165,12|Al-Balad~a~Old town of coral houses~البلد;Historic Jeddah;Al Balad|Jeddah Corniche~a~Sea breeze and sculptures~كورنيش جدة;Corniche|King Fahd's Fountain~v~A very tall jet of water, best after dark~نافورة الملك فهد|Al Rahmah Mosque~t~The floating mosque~مسجد الرحمة|Souq Al Alawi~k~Old spice market~سوق العلوي
+*Riyadh|24.69,46.70,15|Masmak Fortress~s~Mud-brick fort where the kingdom began~Al Masmak;قصر المصمك|National Museum~m~A clear walk through Arabian history~المتحف الوطني|Diriyah~s~Restored mud-brick capital~الدرعية;At-Turaif;Bujairi|Kingdom Centre~v~Sky bridge views~برج المملكة;Kingdom Centre Tower|Souq Al Zal~k~Rugs, incense and antiques~سوق الزل
+*AlUla|26.62,37.92,18|Hegra~s~Nabataean tombs. Book ahead~Madain Saleh;الحجر|Elephant Rock~v~Best at sunset~جبل الفيل;Jabal AlFil|AlUla Old Town~a~Restored lanes below the fort~البلدة القديمة|Maraya~c~A mirrored concert hall~مرايا
+=syria|Syria|Middle East|SYP|syria|4 5 9 10|40/110/240|Damascus|Syrian pound, cash only|Arabic|!4
+L Damascus and Aleppo, among the oldest cities people still live in.
+F Muhammara, kibbeh and pistachio ice cream.
+M Dress modestly, and don't photograph checkpoints.
+J Damascus rose season is in May.
+G Walk the souks of old Damascus;See the castle of Krak des Chevaliers
+*Damascus|33.512,36.30,7|Umayyad Mosque~t~One of the world's oldest great mosques~الجامع الأموي;جامع بني أمية الكبير|Al-Hamidiyah Souq~k~Covered market with famous ice cream~سوق الحميدية;Hamidiyah|Azm Palace~s~Striped stone courtyards~قصر العظم|National Museum of Damascus~m~An ancient alphabet and more~المتحف الوطني
+=yemen|Yemen|Middle East|YER|yemen|10 11 12 1 2 3|60/150/280|Sana'a|Yemeni rial, cash only|Arabic|!4
+L Tower houses, honey and the dragon blood trees of Socotra.
+F Saltah, mandi and wild honey.
+M Dress very modestly, and ask before photos.
+J Honey harvest and Eid are the big shared moments.
+G See the dragon blood trees of Socotra;Snorkel off Socotra's beaches
+*Hadibo|12.65,54.02,22|Socotra Folk Museum~m~Island life in a small house~Folk Museum|Hadibo Market~k~Honey and resin~السوق;Souq

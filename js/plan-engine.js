@@ -18,12 +18,11 @@ const ACTIVITIES={tours:["Guided tours",["tour"]],walks:["Easy walks and viewpoi
 // kind: name, hours it usually takes, price as a share of a comfortable day's cost, when it works (m, a, e)
 const PLACE_KINDS={museum:["Museum",2,.09,"ma"],sight:["Landmark",1.5,.08,"ma"],temple:["Religious site",1,.02,"ma"],park:["Park or garden",1.5,.02,"ma"],beach:["Beach",2.5,0,"ma"],market:["Market",1.5,0,"ma"],view:["Viewpoint",1,.04,"ae"],hike:["Hike or nature walk",3,.02,"m"],wildlife:["Wildlife",2.5,.15,"ma"],water:["On the water",2.5,.22,"ma"],night:["Evening out",2,.12,"e"],area:["Neighbourhood walk",1.5,0,"ae"],shop:["Shopping",1.5,0,"a"],fun:["Adventure",3,.28,"ma"],culture:["Culture",1.5,.1,"ae"],food:["Food and drink",1.5,.08,"ae"],tour:["Guided tour",3,.28,"ma"]};
 const SLOTS={m:["Morning",9.5],a:["Afternoon",14],e:["Evening",18.5]};
-// Cities on their own island, so getting there means a boat or a flight
-const ISLES={"George Town":1,"Harbour Island":2,"Carriacou":3,"Charlestown":4,"Bequia":5,"Union Island":6,"Scarborough":7,"Santorini":8,"Heraklion":9,"Maafushi":10,"Lamu":11,"Ubud":12,"Queenstown":13};
-const ONE_ISLAND=["st-maarten","antigua-and-barbuda","aruba","barbados","curacao","dominica","grenada","st-kitts-and-nevis","st-lucia"];
+// Towns on another island, so getting there means a boat or a flight. "" is the main island.
+const isleOf=(d,city)=>d.apart?.includes(city)?city:"";
 
 // Countries where fast trains link the main cities
-const FAST_RAIL=["japan","france","spain","italy","south-korea"];
+const FAST_RAIL=["japan","france","spain","italy","south-korea","china","germany","taiwan"];
 // A few experiences cost far more than others of their kind, wherever they are
 const PRICEY=[[/balloon/i,170],[/helicopter|skydiv/i,250],[/bungy|kawarau|shotover/i,130],[/paraglid/i,90],[/universal studios|ferrari world/i,85],[/great barrier reef|perito moreno/i,130],[/lagoon|tabac[oó]n/i,70,/iceland|costa-rica/],[/burj khalifa|disney/i,60]];
 const LEAST={fun:22,water:12,tour:15};
@@ -45,7 +44,7 @@ function flightEach(d,smart,plan,month){return flightCost({lat:smart.air[3],lon:
 // Getting from one city to the next
 function hop(d,a,b,plan,people){
 const dist=away(a,b);if(!dist||a.n===b.n)return null;
-const level=clamp(d.cost[1]/130,.5,1.6),water=(ISLES[a.n]||0)!==(ISLES[b.n]||0);
+const level=clamp(d.cost[1]/130,.5,1.6),water=isleOf(d,a.n)!==isleOf(d,b.n);
 if(water&&dist<130)return{by:"boat",h:dist/28+1,cost:Math.round((14+.35*dist)*people),km:dist};
 if(water||dist>650)return{by:"flight",h:dist/700+3,cost:Math.round((45+.07*Math.min(dist,3000))*(plan.move==="private"?1.8:1)*people),km:dist};
 const road=dist*1.3;
@@ -55,16 +54,16 @@ if(plan.move==="private")return{by:"private driver",h:road/70,cost:Math.round((4
 return{by:"train or bus",h:road/60+.5,cost:Math.round((3+.08*road)*level*(plan.move==="mixed"?1.3:1)*people),km:dist}}
 function transportDay(d,plan,people){return plan.move==="car"?d.cost[1]*.3*Math.ceil(people/5):atLevel(d,2,{public:0,mixed:.9,private:2}[plan.move])*people}
 function split(cities,nights){const n=Math.min(cities.length,nights),each=Math.floor(nights/n);return cities.slice(0,n).map((c,i)=>({n:c,nights:each+(i<nights-each*n?1:0)}))}
-const citiesFor=(nights,id)=>ONE_ISLAND.includes(id)||nights<4?1:nights<9?2:3;
+const citiesFor=(nights,id)=>byId(id)?.one||nights<4?1:nights<9?2:3;
 
 const NO_TICKET=/^(Fushimi Inari|Sensō-ji|Meiji Jingu|Kyoto Imperial Palace|Notre-Dame|Central Park)$/; // entry costs nothing
 const placePrice=(d,x,level)=>{if(x.p!==undefined)return x.p;if(NO_TICKET.test(x.n)||/\bfree\b/i.test(x.d||""))return 0;const more=PRICEY.find(([r,,only])=>r.test(x.n+" "+(x.d||""))&&(!only||only.test(d.id)));if(more)return more[1];return Math.round(Math.max(PLACE_KINDS[x.k][2]*Math.min(180,d.cost[1])*(level>=1.6?2:level<.6?.9:1),LEAST[x.k]||0))};
 // Things to do in a city: map places first, then our own notes for the country
 function choices(d,places,city){
-const near=ONE_ISLAND.includes(d.id)?Object.keys(places||{}).filter(x=>(ISLES[x]||0)===(ISLES[city]||0)):[city],out=near.flatMap(x=>places?.[x]?.see||[]).map(x=>({...x})),named=out.map(x=>plain(x.n).replace(/ (beach|falls|national park)$/,""));
+const near=d.one?Object.keys(places||{}).filter(x=>isleOf(d,x)===isleOf(d,city)):[city],out=near.flatMap(x=>places?.[x]?.see||[]).map(x=>({...x})),named=out.map(x=>plain(x.n).replace(/ (beach|falls|national park)$/,""));
 for(const a of d.acts){const t=plain(a[1]),text=t+" "+plain(a[2]);
 if(/^(taste your way|slow down like|catch a celebration)/.test(t)||named.some(n=>n.length>4&&(text.includes(n)||(n.length>8&&text.includes(n.slice(0,8))))))continue;
-if(!ONE_ISLAND.includes(d.id)&&!text.includes(plain(city)))continue;
+if(!d.one&&!text.includes(plain(city)))continue;
 const k=a[0]==="eat"?"food":a[0]==="see"?(/beach|bay\b/.test(t)?"beach":"sight"):a[0]==="join"?(/slow day/.test(t)?"beach":/night|music|party|carnival/.test(text)?"night":"culture"):/hik|walk|trail|climb|pic /.test(text)?"hike":/snorkel|dive|surf|sail|kayak|paddle|yacht|swim/.test(text)?"water":"fun";
 out.push({n:a[1],d:a[2]||"",k,ours:1,top:.6,...(/carnival|festival|regatta|week\b|in (january|february|march|april|may|june|july|august|september|october|november|december)|tuesday/.test(text)?{seasonal:1}:{})})}
 return out}
@@ -96,7 +95,7 @@ const table=x=>({n:x.n,k:x.k,la:x.la,lo:x.lo,...(x.w?{w:x.w}:{})});
 function makeDays(t,places,plan=t.smart.plan){
 const s=t.smart,d=byId(t.stops[0].id),used=new Set(),days=[],want=wanted(s.prefs),must=(s.prefs.must||"").split(/[,;\n]/).map(plain).filter(x=>x.length>2);
 const far=flightHours({lat:s.air[3],lon:s.air[4]},gateway(d,s)),count={};let n=0,prev=null;
-const total=s.cities.reduce((a,c)=>a+c.nights,0),lists={},fed=new Set();
+const sea=d.ship==="cruise"?2:d.ship?1:0,total=s.cities.reduce((a,c)=>a+c.nights,0),lists={},fed=new Set();
 for(const c of s.cities)lists[c.n]=choices(d,places,c.n);
 const centre=c=>places?.[c]?{n:c,la:places[c].la,lo:places[c].lo}:{n:c};
 function take(city,slot,near,dow,o={}){
@@ -110,6 +109,9 @@ s.cities.forEach((c,ci)=>{
 const last=ci===s.cities.length-1,here=centre(c.n);
 for(let i=0;i<c.nights+(last?1:0);i++,n++){
 const date=addDays(t.date,n),dow=new Date(date+"T12:00:00Z").getUTCDay(),day={c:c.n},arrive=n===0,home=n===total,move=i===0&&ci>0;let near=here;
+if(sea){if(arrive){days.push({c:c.n,t:"arrive",e:{rest:d.ship==="cruise"?"Board your ship":"Wait for your ship, or board it"}});continue}
+if(home){days.push({c:c.n,t:"home",m:{rest:"Back in port"}});continue}
+if(n<=sea||n>=total-sea){days.push({c:c.n,m:{rest:"At sea"},a:{rest:"At sea"},e:{rest:"At sea"}});continue}}
 if(arrive)day.t=far<4.5?"arrive":"arrive-late";else if(home)day.t="home";
 if(move){const from=s.cities[ci-1].n;day.t="move";day.go={...hop(d,centre(from),here,plan,1),from,to:c.n};delete day.go.cost;delete day.go.km}
 if(home&&s.cities.length>1){const g=hop(d,here,centre(s.cities[0].n),plan,1);if(g){day.go={by:g.by,h:g.h,from:c.n,to:s.cities[0].n}}}
@@ -124,6 +126,10 @@ if(!home){day.r=eat(c.n,near);if(day.r)near=day.r;day.e=take(c.n,"e",near,dow,{l
 for(const k of["m","a","l","r","e"])if(!day[k])delete day[k];
 days.push(day)}});
 return days}
+// Ships and homestays don't have hostels and hotels, so the same price levels get other names
+const CABINS_AT_SEA=["Shared cabin","Cabin with a window","Suite"];
+const stayName=(d,k)=>d.ship==="cruise"?CABINS_AT_SEA[STAY_RATE[k][0]]:d.ship?"Homestay":STAY_TYPES[k].name;
+const stayOpts=d=>d.ship==="cruise"?["hostel","hotel3","hotel5"]:d.ship?["guesthouse"]:STAY_ORDER;
 // Which "don't miss" wishes made it in
 function missed(t){const all=t.smart.itin.flatMap(x=>["m","a","e"].map(k=>plain(x[k]?.n||"")));return(t.smart.prefs.must||"").split(/[,;\n]/).map(x=>x.trim()).filter(x=>plain(x).length>2&&!all.some(n=>n&&(n.includes(plain(x))||plain(x).includes(n))))}
 // Other places that fit one slot, best first
@@ -191,7 +197,7 @@ if(now.nights>2){let n=now.nights-1;while(n>2&&tally(t,{nights:n,itin:null,plan:
 return out.sort((a,b)=>b.save-a.save)}
 // Other countries where the same trip fits the budget
 function elsewhere(t){const s=t.smart,now=tally(t),month=+t.date.slice(5,7),here=t.stops[0].id;
-return DESTINATIONS.filter(d=>d.id!==here&&!d.avoid&&!(d.id==="cuba"&&s.air[2]==="US")&&km({lat:s.air[3],lon:s.air[4]},d)>150).map(d=>({d,c:tally(t,{d,plan:s.plan,itin:null}),good:d.months.includes(month)})).filter(x=>!x.c.over&&x.c.total<now.total).map(x=>({...x,score:(x.good?.4:0)+(x.d.region===byId(here).region?.3:0)+x.c.total/now.budget})).sort((a,b)=>b.score-a.score).slice(0,3)}
+return DESTINATIONS.filter(d=>d.id!==here&&suggest(d)&&!d.care&&km({lat:s.air[3],lon:s.air[4]},d)>150).map(d=>({d,c:tally(t,{d,plan:s.plan,itin:null}),good:d.months.includes(month)})).filter(x=>!x.c.over&&x.c.total<now.total).map(x=>({...x,score:(x.good?.4:0)+(x.d.region===byId(here).region?.3:0)+x.c.total/now.budget})).sort((a,b)=>b.score-a.score).slice(0,3)}
 // Applies savings one at a time, gentlest first, until the trip fits. Says so if it can't.
 function squeeze(t,places){
 let x=structuredClone(t);const did=new Map(),order=["fare","move","food","cabin","stay","fun"];

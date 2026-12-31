@@ -13,7 +13,7 @@ Customer accounts, bookings, accounting, backups and the business dashboard run 
 - `js/plan-engine.js`: the trip planner's budget, savings, three plans and day by day itinerary, with no page code in it
 - `js/plan-pages.js` and `js/plan-saved.js`: the trip form, trip page, saved trips, PDF and budget export
 - `js/pdf.js`: writes the PDF in the browser
-- `places/`: real places to stay, see and eat for 48 countries, plus airports. `tools/places/` rebuilds them
+- `places/`: real places to stay, see and eat for all 244 places (every country, many island territories and Antarctica), plus airports. `tools/places/` rebuilds them
 - `js/account.js` and `js/server.js`: accounts and bookings, only on when the server runs the site
 - `server/`: the server, its database steps, the dashboard and the tests
 

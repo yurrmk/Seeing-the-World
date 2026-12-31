@@ -1,0 +1,5 @@
+lesotho/Semonkong|Semonkong Lodge|guesthouse|-29.843,28.046
+st-eustatius/Oranjestad|The Old Gin House|hotel3|17.479,-62.988
+st-eustatius/Oranjestad|Golden Rock Resort|resort|17.470,-62.965
+yemen/Hadibo|Summerland Hotel|hotel3|12.651,54.018
+yemen/Hadibo|Taj Socotra Hotel|hotel3|12.649,54.016

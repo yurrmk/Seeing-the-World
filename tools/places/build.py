@@ -1,5 +1,6 @@
 import pyarrow.parquet as pq,pyarrow.compute as pc,json,re,math,unicodedata,collections,sys,os
-from cities import C
+from cities import C,HOME
+from world import read
 def norm(s):
     s=unicodedata.normalize("NFKD",s.replace("đ","d").replace("Đ","D").replace("ı","i").replace("ø","o").replace("’","'"));s="".join(c for c in s if not unicodedata.combining(c)).lower()
     return re.sub(r"[^\w]+"," ",s).strip()
@@ -8,8 +9,9 @@ for f in("seeds1.txt","seeds2.txt","seeds3.txt"):
     for l in open(f):
         l=l.strip()
         if l.startswith("@"): city=l[1:]
-        elif l: p=l.split("|");seeds[city].append((p[0],p[1],p[2],[p[0]]+(p[3].split(";") if len(p)>3 else [])))
-names={n for l in C.values() for n,*_ in l};print("seed city unknown",set(seeds)-names,"none",names-set(seeds))
+        elif l: p=l.split("|");seeds[(HOME[city],city)].append((p[0],p[1],p[2],[p[0]]+(p[3].split(";") if len(p)>3 else [])))
+for x in read():
+    for c in x["cities"]: seeds[(x["id"],c["n"])]=c["see"]
 import numpy as np,concurrent.futures as cf
 KEEP={"cultural_and_historic","arts_and_entertainment","geographic_entities","sports_and_recreation","travel_and_transportation","community_and_government","food_and_drink","shopping","lodging"}
 import pickle

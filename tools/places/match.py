@@ -23,12 +23,12 @@ def one(a):
                 s+=r["c"]*.6+min(r["src"],3)*.12+(.15 if r["w"] else 0)
                 if best is None or s>best[0]: best=(s,r)
         if best and best[0]>1.9: got.append((name,kind,note,best[1],round(best[0],2)))
-        else: miss.append((n,name,best and (round(best[0],2),best[1]["n"],best[1]["t"])))
+        else: miss.append((id+'/'+n,name,best and (round(best[0],2),best[1]["n"],best[1]["t"])))
     return (id,n),got,miss
 if __name__=="__main__":
     seeds,rows=pickle.load(open("rows.pkl","rb"));res={};miss=[]
     with cf.ProcessPoolExecutor(4) as e:
-        for k,g,m in e.map(one,[(k,R,seeds[k[1]]) for k,R in rows.items()]): res[k]=g;miss+=m
+        for k,g,m in e.map(one,[(k,R,seeds[k]) for k,R in rows.items()]): res[k]=g;miss+=m
     pickle.dump(res,open("match.pkl","wb"))
     print(sum(map(len,res.values())),"matched",len(miss),"missed")
     for x in miss: print(x)

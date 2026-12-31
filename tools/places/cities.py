@@ -48,3 +48,9 @@ C={
 "costa-rica":[("San José",9.935,-84.085,9),("La Fortuna",10.47,-84.66,11),("Tamarindo",10.30,-85.835,11)],
 "croatia":[("Dubrovnik",42.647,18.09,8),("Split",43.508,16.45,7),("Zagreb",45.81,15.975,6)],
 "nepal":[("Kathmandu",27.71,85.325,9),("Pokhara",28.215,83.965,9)]}
+# Every other country is in world/*.txt. Set PLACES=world to build only those, or PLACES=first for only the ones above.
+import os
+from world import read
+W={x["id"]:[(c["n"],c["la"],c["lo"],c["r"]) for c in x["cities"]] for x in read()}
+FIRST=C;C=W if os.environ.get("PLACES")=="world" else C if os.environ.get("PLACES")=="first" else {**C,**W}
+HOME={n:id for id,l in FIRST.items() for n,*_ in l} # which country each of the first cities is in

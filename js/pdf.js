@@ -2,7 +2,7 @@
 const PDF_W=[278,278,355,556,556,889,667,191,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,278,278,584,584,584,556,1015,667,667,722,722,667,611,778,722,278,500,667,556,833,722,778,667,778,722,667,611,722,667,944,667,667,611,278,278,278,469,556,333,556,556,500,556,556,278,556,556,222,222,500,222,833,556,556,556,556,333,500,278,556,500,722,500,500,500,334,260,334,584];
 const PDF_MAP={"–":"\x96","—":"\x97","‘":"\x91","’":"\x92","“":"\x93","”":"\x94","•":"\x95","€":"\x80","Š":"\x8a","š":"\x9a","Ž":"\x8e","ž":"\x9e","Œ":"\x8c","œ":"\x9c","Ÿ":"\x9f","…":"\x85"};
 // The built-in PDF fonts know Western European letters. Others lose their accents, so Hội An prints as Hoi An.
-const pdfText=s=>[...String(s).replace(/[\u202f\u2009\u00a0]/g," ")].map(c=>{const n=c.codePointAt(0);if(n===10||(n>=32&&n<127)||(n>=161&&n<256))return c;if(PDF_MAP[c])return PDF_MAP[c];const x={"đ":"d","Đ":"D","ı":"i","ł":"l","Ł":"L","₹":"INR ","₩":"KRW ","₫":"VND "}[c];if(x)return x;const p=c.normalize("NFKD").replace(/[\u0300-\u036f]/g,"");return /^[\x20-\xff]+$/.test(p)?p:"?"}).join("");
+const pdfText=s=>[...String(s).replace(/[\u202f\u2009\u00a0]/g," ")].map(c=>{const n=c.codePointAt(0);if(n===10||(n>=32&&n<127)||(n>=161&&n<256))return c;if(PDF_MAP[c])return PDF_MAP[c];const x={"đ":"d","Đ":"D","ı":"i","ʻ":"'","ʼ":"'","ə":"a","Ə":"A","ħ":"h","Ħ":"H","ł":"l","Ł":"L","₹":"INR ","₩":"KRW ","₫":"VND "}[c];if(x)return x;const p=c.normalize("NFKD").replace(/[\u0300-\u036f]/g,"");return /^[\x20-\xff]+$/.test(p)?p:"?"}).join("");
 const pdfWide=(s,size,bold)=>[...s].reduce((a,c)=>a+(PDF_W[c.charCodeAt(0)-32]??556),0)/1000*size*(bold?1.07:1);
 function makePdf(title,footer){
 const pages=[],W=595,H=842,M=52;let y=0,cur=null;
